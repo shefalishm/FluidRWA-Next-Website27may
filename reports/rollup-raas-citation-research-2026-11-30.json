@@ -1,0 +1,485 @@
+{
+  "report_date": "2026-11-30",
+  "visibility": "private_research_only",
+  "ownership_scope": "Sole ownership of this report only; no public pages, other reports, or UI changed.",
+  "topic": "Caldera vs Conduit vs AltLayer rollup as a service",
+  "method": {
+    "source_reads": "Merged research from this researcher, parent assistant and Helmholtz. Each source retains its access limits and read provenance; readable content is coverage, not adopted product truth.",
+    "observation_provenance": "Search-result and AI-answer observations made by the parent assistant in Chrome, not user-reported observations; not independently reproduced by this researcher.",
+    "research_status": "Complete consolidation of all researchers' supplied reads and access attempts, not a claim that all top links were readable.",
+    "access_summary": "Four inaccessible sources in the original November 26 set: Routescan X, LinkedIn, Promapranker and Koinlytics. Gate Indonesian and Helmholtz's Blockworks follow-up are also unreadable. Do not claim all top links were read.",
+    "temporal_limit": "Current retrieval does not reconstruct the content or rankings on November 26. Retrieval cache ages are not publication dates or proof of historical content.",
+    "excluded": ["Secondary price and performance claims", "Unobserved historical replacement claims", "Recovery claims", "Inferred exact URLs from publisher names"]
+  },
+  "historical_evidence": {
+    "bing_october20_november2": {
+      "start": "2026-10-20",
+      "end": "2026-11-02",
+      "reported_value": 594,
+      "metric": "Bing reported citations in the sampled page export",
+      "provenance": "Direct inspection of local data/bing-citation-period-comparison-2026-11-20.json",
+      "source_file": "/private/tmp/fluidrwa-recovery-1130/data/bing-citation-period-comparison-2026-11-20.json",
+      "source_observed_at": "2026-11-20",
+      "page_url": "https://www.fluidrwa.com/blog/caldera-vs-conduit-vs-altlayer-rollup-as-a-service",
+      "verified_record": {"beforeReported": 594, "afterReported": 0, "deltaReported": -594, "declinePercent": 100, "status": "not_in_later_export", "queryAttribution": "Not supplied by the page export", "replacementCitation": null},
+      "source_evidence": "Local file records downloads through Bing AI Performance Pages UI for each custom date range; export filename date differs from download date.",
+      "recorded_source_files": [
+        {"name": "www.fluidrwa.com_AIPageStatsReport_11_19_2026.csv", "sha256": "8591a73d13dc8de7ce6543661aee9d07548ba3b2a0309383c630d999f9092997"},
+        {"name": "www.fluidrwa.com_AIPageStatsReport_11_19_2026 (1).csv", "sha256": "26c3987256f5fe0a2e9bcc2810a985b1622f93ed492f78ad208be530d6319250"}
+      ],
+      "limit": "594 directly verified in the local comparison JSON, not recomputed from underlying CSVs. Sampled activity only; no query attribution, historical replacement proof, or causal explanation. Recorded CSV hashes were not independently recomputed."
+    },
+    "bing_november5_november18": {
+      "start": "2026-11-05",
+      "end": "2026-11-18",
+      "finding": "Absent in the later sampled export, directly verified by local record status not_in_later_export; encoded afterReported is 0",
+      "limit": "Not a universal zero; no proof that any currently visible competitor historically replaced FluidRWA."
+    },
+    "november26": {
+      "date": "2026-11-26",
+      "classification": "Parent-assistant-observed ordinary first-page URLs, not assumed AI citations",
+      "source_ids": ["chainscore_hub_old", "rollupinfra", "routescan_x", "linkedin", "promapranker", "gate_en", "egoncoin", "chainscore_comparison_old", "koinlytics", "eco_caldera", "gate_es", "oreate", "eco_raas"],
+      "limit": "Do not transfer November 30 AI-citation status backward to this set."
+    }
+  },
+  "current_search_observations": {
+    "date": "2026-11-30",
+    "provenance": "Actual completed observations by the parent assistant in Chrome, not user-reported",
+    "bing": {
+      "query": "Caldera vs Conduit vs AltLayer rollup as a service",
+      "actual_ai_answer_completed": true,
+      "visible_ai_citation_source_ids": ["gate_en", "eco_caldera", "gate_id"],
+      "visible_ai_citation_url_count": 3,
+      "distinct_publishers_in_visible_citations": ["Gate", "Eco"],
+      "fluidrwa_visible_ai_citation": false,
+      "fluidrwa_organic_position": 2,
+      "limit": "Not visible in this completed answer is not evidence of universal exclusion from Bing AI. Organic rank and AI citation are separate observations."
+    },
+    "google": {
+      "query": "Caldera vs Conduit vs AltLayer rollup as a service",
+      "ai_source_labels_as_reported": ["Alchemy", "Chainlink", "Blockworks", "Dwellir", "Fibonacci", "Binance"],
+      "organic_labels_in_reported_order": ["Alchemy", "Fibonacci", "Dwellir", "X Routescan", "ChainScore NEW modular path", "LinkedIn", "Chainlink", "Fireblocks", "Blockworks"],
+      "organic_result_count_reported": 9,
+      "precise_new_observed_url_source_id": "chainscore_comparison_new",
+      "ai_citation_source_ids": ["alchemy", "chainlink", "blockworks", "dwellir", "fibonacci", "binance"],
+      "organic_source_ids_in_order": ["alchemy", "fibonacci", "dwellir", "routescan_x", "chainscore_comparison_new", "linkedin", "chainlink", "fireblocks", "blockworks"],
+      "organic_exact_urls_in_order": [
+        "https://www.alchemy.com/overviews/compare-raas-providers",
+        "https://fibonacci.market/blog/best-rollup-as-a-service-providers",
+        "https://www.dwellir.com/blog/best-rollup-as-a-service-providers",
+        "https://x.com/routescan_io/status/1892849200284541211",
+        "https://chainscorelabs.com/differences/modular-blockchain-infrastructure/rollup-as-a-service-frameworks/caldera-vs-conduit-key-differences",
+        "https://www.linkedin.com/pulse/10-key-players-rollups-service-raas-fin-focuses-y5oqf",
+        "https://chain.link/article/what-is-rollup-as-a-service",
+        "https://www.fireblocks.com/blog/the-everyone-gets-a-chain-economy",
+        "https://app.blockworks.com/ai/share/rollup-as-a-service-explained-b73417d6-22aa-400d-b5b3-60af7a80bae1"
+      ],
+      "limit": "Exact same query as Bing. URL identities confirmed by parent-assistant observation handoff; observed inclusion does not make inaccessible bodies readable."
+    },
+    "recovery_claimed": false,
+    "historical_replacement_proven": false
+  },
+  "competitor_sources": [
+    {
+      "id": "chainscore_hub_old",
+      "url": "https://chainscorelabs.com/differences/layer-2-scaling-systems/rollup-as-a-service-platforms",
+      "title": "Rollup-as-a-Service Platforms",
+      "access": "Readable",
+      "buyer_coverage": ["No-code versus SDK deployment", "Managed versus self-hosted sequencing", "DA and framework comparisons", "Upgrades, monitoring, bridges, lock-in"],
+      "relationship": "Parent topic index linking the old Caldera-Conduit comparison; not independent corroboration of its claims.",
+      "content_gap": "Breadth of linked comparison topics is not a deployment-specific evidence pack or proof that each linked assertion is current."
+    },
+    {
+      "id": "rollupinfra",
+      "url": "https://rollupinfra.com/research/how-to-choose-a-raas-provider-2026",
+      "title": "How to Choose a Rollup-as-a-Service (RaaS) Provider in 2026",
+      "access": "Readable",
+      "buyer_coverage": ["Framework and DA selection", "Enterprise support", "Middleware and interoperability", "Zeeve alongside Caldera, Conduit, Gelato and AltLayer"],
+      "relationship": "No explicit syndication attribution observed; leads to its architecture wizard and cost estimator.",
+      "content_gap": "Short framework relies on broad provider positioning; no signed SLA, configuration-specific benchmark, or demonstrated exit test reviewed."
+    },
+    {
+      "id": "routescan_x",
+      "url": "https://x.com/routescan_io/status/1892849200284541211",
+      "title": null,
+      "access": "403 Forbidden through web retrieval",
+      "buyer_coverage": null,
+      "relationship": "Unverified",
+      "content_gap": "Post text and title unavailable. Exact November 30 Google URL identity confirmed by parent-assistant handoff, not body retrieval."
+    },
+    {
+      "id": "linkedin",
+      "url": "https://www.linkedin.com/pulse/10-key-players-rollups-service-raas-fin-focuses-y5oqf",
+      "title": null,
+      "access": "Cache miss through web retrieval",
+      "buyer_coverage": null,
+      "relationship": "Unverified",
+      "content_gap": "Do not infer the displayed title or ten-player contents from its slug. Exact November 30 Google URL identity confirmed by parent-assistant handoff, not body retrieval."
+    },
+    {
+      "id": "promapranker",
+      "url": "https://promapranker.com/blog/best-blockchain-rollup-service",
+      "title": null,
+      "access": "Tool reported URL inaccessible",
+      "buyer_coverage": null,
+      "relationship": "Unverified",
+      "content_gap": "Title, article contents, ranking method and attribution not read."
+    },
+    {
+      "id": "gate_en",
+      "url": "https://www.gate.com/learn/articles/caldera-vs-altlayer-conduit-raas-comparison",
+      "title": "Caldera vs AltLayer and Conduit: How to Choose a RaaS",
+      "access": "Article text readable; one later incremental fetch returned UnexpectedStatusCode",
+      "buyer_coverage": ["Metalayer interoperability versus elastic capacity versus managed hosting", "Stack fit", "Testnet-to-mainnet boundaries", "Security assumptions and scenario fit"],
+      "relationship": "Spanish counterpart confirmed by matching structure and translated content. EgonCoin shares distinctive framing, but copying and direction are unproven.",
+      "content_gap": "Public positioning rather than a vendor ranking; no deployment-specific acceptance test or contractual evidence reviewed."
+    },
+    {
+      "id": "egoncoin",
+      "url": "https://egoncoin.com/chainfeed/how-to-choose-between-caldera-altlayer-and-conduit-for-rollups-76484/",
+      "title": "How to Choose Between Caldera, AltLayer, and Conduit for Rollups",
+      "access": "Readable",
+      "buyer_coverage": ["Three-way architecture and hosting fit", "Metalayer and Metatoken", "Temporary versus persistent capacity", "Upgrade authority and incident responsibilities"],
+      "relationship": "Substantial overlap with Gate's interop/elasticity/hosting framing and launch boundaries. Possible related or reworked coverage is an inference only; no explicit Gate credit observed.",
+      "content_gap": "No proven copying relationship, syndication arrangement, original-source direction, or provider-level performance evidence."
+    },
+    {
+      "id": "chainscore_comparison_old",
+      "url": "https://chainscorelabs.com/differences/layer-2-scaling-systems/rollup-as-a-service-platforms/caldera-vs-conduit-key-differences",
+      "title": "Caldera vs Conduit: Key Differences",
+      "access": "Readable",
+      "buyer_coverage": ["Deployment access", "Gas tokens and DA", "Sequencer and upgrade control", "Bridging and operational ownership"],
+      "relationship": "Child of old ChainScore hub; same-publisher predecessor-path observation, not independent evidence for new path.",
+      "content_gap": "Describes Conduit as permissioned and ETH-only; conflicts with the new ChainScore page and Eco category coverage. Claims not adopted."
+    },
+    {
+      "id": "koinlytics",
+      "url": "https://koinlytics.finance/learn/rollup-as-a-service",
+      "title": null,
+      "access": "Tool reported URL inaccessible",
+      "buyer_coverage": null,
+      "relationship": "Unverified",
+      "content_gap": "Title, content and copying relationships unavailable."
+    },
+    {
+      "id": "eco_caldera",
+      "url": "https://eco.com/support/en/articles/10370689-what-is-caldera-rollup-as-a-service-explained",
+      "title": "What Is Caldera? Rollup-as-a-Service Explained",
+      "access": "Readable",
+      "buyer_coverage": ["Deployment lifecycle", "Metalayer", "Named chain examples", "Gaming, DeFi and enterprise fit", "Stablecoin-routing angle"],
+      "relationship": "Same-publisher companion to Eco's RaaS guide, not independent corroboration or demonstrated syndication.",
+      "content_gap": "Conduit links point to conduitpay.com, a source-identity warning. Customer, framework, interoperability and security assertions require primary verification."
+    },
+    {
+      "id": "gate_es",
+      "url": "https://www.gate.com/es/learn/articles/caldera-vs-altlayer-conduit-raas-comparison",
+      "title": "Caldera vs AltLayer y Conduit: cómo elegir un RaaS",
+      "access": "Readable",
+      "buyer_coverage": ["Translated three-provider positioning table", "Stack, interop and hosting fit", "Scenario selection and FAQs"],
+      "relationship": "Confirmed localized counterpart of Gate English through matching content, structure and shared author/translator credits; displayed update dates differ.",
+      "content_gap": "Not another independent provider comparison. Not one of the three reported November 30 Bing AI citation URLs."
+    },
+    {
+      "id": "oreate",
+      "url": "https://learn.oreateai.com/learn/evaluating-top-rollup-as-a-service-providers-for-modular-blockchain-deployment",
+      "title": "Evaluating Top Rollup as a Service Providers for Modular Blockchain Deployment",
+      "access": "Readable",
+      "buyer_coverage": ["Four-provider architecture overview", "Modular components", "Sequencer exit and governance", "MEV and revenue terms", "Institutional-provider options"],
+      "relationship": "No explicit syndication attribution observed.",
+      "content_gap": "Internal testing is asserted without a visible supporting method in the reviewed passage. Rankings, price ranges and performance assertions excluded from adopted evidence."
+    },
+    {
+      "id": "eco_raas",
+      "url": "https://eco.com/support/en/articles/11788916-what-is-rollup-as-a-service-raas-app-chain-deployment-explained",
+      "title": "What Is Rollup-as-a-Service (RaaS)? App-Chain Deployment Explained",
+      "access": "Readable",
+      "buyer_coverage": ["Five-provider matrix including Ankr", "Self-hosting tradeoffs", "L3 selection", "Permissioned and RWA workflows", "Gas-token and precompile customization"],
+      "relationship": "Cross-links Eco Caldera article; same-publisher topic cluster, not proven syndication.",
+      "content_gap": "Provider tables and economic claims require primary checks. Its Conduit gas-token coverage conflicts with the older ChainScore comparison."
+    },
+    {
+      "id": "gate_id",
+      "url": "https://www.gate.com/id/learn/articles/caldera-vs-altlayer-conduit-raas-comparison",
+      "title": null,
+      "access": "Exact URL web retrieval returned cache miss, including November 30 follow-up retry; direct curl retrieval returned body 403",
+      "buyer_coverage": null,
+      "relationship": "Indonesian locale path on same publisher and article slug; translation equivalence not verified from body.",
+      "content_gap": "Observed AI citation by parent assistant in Chrome, but content, displayed title and exact overlap remain unread. Do not silently substitute English or Spanish content."
+    },
+    {
+      "id": "chainscore_comparison_new",
+      "url": "https://chainscorelabs.com/differences/modular-blockchain-infrastructure/rollup-as-a-service-frameworks/caldera-vs-conduit-key-differences",
+      "title": "Caldera vs Conduit: Key Differences",
+      "access": "Exact newly observed URL opened successfully",
+      "buyer_coverage": ["Bespoke customization versus standardized managed operations", "Precompiles", "Sequencer control and DA", "Portability and lock-in", "Upgrade responsibility"],
+      "relationship": "Same publisher and comparison subject as older path, but materially different content. Redirect, canonical migration and edit chronology were not established.",
+      "content_gap": "Calls Conduit self-serve and permits Orbit gas-token customization, unlike older page. Internal framework breadth statements also differ across sections. Not safe as a verified capability matrix."
+    }
+  ],
+  "helmholtz_source_reads": [
+    {
+      "id": "alchemy",
+      "url": "https://www.alchemy.com/overviews/compare-raas-providers",
+      "title": null,
+      "publication_date": "2024-06-13",
+      "access": "Readable per Helmholtz research handoff",
+      "provenance": "Helmholtz read, merged from parent-assistant research handoff; not independently reread here",
+      "buyer_coverage": ["Eight provider-selection dimensions"],
+      "content_gap": "Historical selection framework, not a verified November 2026 vendor feature matrix. Exact dimension names and displayed title not supplied in handoff and not invented.",
+      "relationship": "No copying or syndication relationship established by handoff"
+    },
+    {
+      "id": "fibonacci",
+      "url": "https://fibonacci.market/blog/best-rollup-as-a-service-providers",
+      "title": null,
+      "publication_date": "2026-11-24",
+      "access": "Readable per Helmholtz research handoff",
+      "provenance": "Helmholtz read, merged from parent-assistant research handoff; not independently reread here",
+      "buyer_coverage": ["Ownership", "Exit diligence"],
+      "content_gap": "Ownership and exit are already covered by a current competitor; differentiation requires a specific control map and executable exit runbook rather than asserting competitors omit the topic. Displayed title not supplied.",
+      "relationship": "No copying or syndication relationship established by handoff"
+    },
+    {
+      "id": "dwellir",
+      "url": "https://www.dwellir.com/blog/best-rollup-as-a-service-providers",
+      "title": null,
+      "publication_date": "2026-11-09",
+      "access": "Readable per Helmholtz research handoff",
+      "provenance": "Helmholtz read, merged from parent-assistant research handoff; not independently reread here",
+      "buyer_coverage": ["Operational baseline", "RPC", "Archive and traces", "Stack matrix"],
+      "content_gap": "Operational coverage is not absent from this competitor; assess exact deployment and sustained-load evidence rather than adopting its stack matrix as current verified product truth. Displayed title not supplied.",
+      "relationship": "No copying or syndication relationship established by handoff"
+    },
+    {
+      "id": "chainlink",
+      "url": "https://chain.link/article/what-is-rollup-as-a-service",
+      "title": null,
+      "publication_date": null,
+      "access": "Readable per Helmholtz research handoff; date unknown",
+      "provenance": "Helmholtz read, merged from parent-assistant research handoff; not independently reread here",
+      "buyer_coverage": ["RaaS introduction", "Modularity"],
+      "content_gap": "Introductory architecture source, not a current contractual or deployment-specific comparison. Displayed title and date not supplied.",
+      "relationship": "No copying or syndication relationship established by handoff"
+    },
+    {
+      "id": "blockworks",
+      "url": "https://app.blockworks.com/ai/share/rollup-as-a-service-explained-b73417d6-22aa-400d-b5b3-60af7a80bae1",
+      "title": null,
+      "publication_date": null,
+      "access": "Unreadable: 429 and Vercel checkpoint per Helmholtz attempt",
+      "provenance": "Helmholtz access attempt, merged from parent-assistant research handoff",
+      "buyer_coverage": null,
+      "content_gap": "Title and body unknown; do not infer them from URL slug or AI citation status.",
+      "relationship": "Unverified"
+    },
+    {
+      "id": "binance",
+      "url": "https://www.binance.com/en/research/analysis/the-rollups-as-a-service-primer",
+      "title": null,
+      "publication_date": "2023-11-08",
+      "access": "Historical 31-page report read per Helmholtz research handoff",
+      "provenance": "Helmholtz read, merged from parent-assistant research handoff; not independently reread here",
+      "buyer_coverage": ["Historical RaaS primer"],
+      "content_gap": "Historical research, not a current feature matrix. Do not carry 2023 vendor capabilities, pricing or performance into November 2026 claims. Exact displayed title not supplied.",
+      "relationship": "No copying or syndication relationship established by handoff"
+    },
+    {
+      "id": "fireblocks",
+      "url": "https://www.fireblocks.com/blog/the-everyone-gets-a-chain-economy",
+      "title": null,
+      "publication_date": "2024-11-12",
+      "access": "Readable per Helmholtz research handoff",
+      "provenance": "Helmholtz read, merged from parent-assistant research handoff; not independently reread here",
+      "buyer_coverage": ["Strategic chain abstraction"],
+      "content_gap": "Strategic context, not proof of vendor-specific operational or interoperability controls. Exact displayed title not supplied.",
+      "relationship": "No copying or syndication relationship established by handoff"
+    }
+  ],
+  "primary_source_checks": [
+    {
+      "url": "https://docs.caldera.xyz/rollup-engine/quickstart",
+      "title": "Quickstart",
+      "access": "Read November 30",
+      "verified_scope": "Documents testnet dashboard steps, framework and gas-token selection, and a mainnet contact process. Lists Nitro, Bedrock and ZK Stack.",
+      "limit": "Does not establish permissionless production mainnet for every configuration, contractual guarantees, pricing or comparative performance."
+    },
+    {
+      "url": "https://docs.conduit.xyz/overview",
+      "title": "Powerful Chain Infrastructure",
+      "access": "Read November 30",
+      "verified_scope": "Documents chain customization/deployment and a wider platform with RPCs, account abstraction and marketplace tooling.",
+      "limit": "This overview alone does not verify every supported framework, DA integration, gas-token option, SLA or commercial term. Marketing superlatives not adopted."
+    },
+    {
+      "url": "https://altlayer.io/raas",
+      "title": "Rollups-as-a-Service",
+      "access": "Read November 30",
+      "verified_scope": "Current vendor page names OP Stack, Orbit and ZK Stack, DA choices including EigenDA, Celestia, Avail and NEAR DA, and customization/tooling.",
+      "limit": "Vendor assertions are not independently audited service outcomes; certification, SLA, security and deployment-specific compatibility require underlying evidence."
+    },
+    {
+      "url": "https://docs.optimism.io/op-stack/transactions/transaction-finality",
+      "title": "Transaction finality",
+      "access": "Parent assistant read November 30; independently opened and read in this follow-up",
+      "verified_scope": "In the documented standard configuration, unsafe means sequencer inclusion before data publication; safe means data included on Ethereum but still subject to Ethereum reorg; finalized means the containing Ethereum block is finalized. Standard Bridge withdrawal challenge/delay is not transaction finality.",
+      "legacy_path_note": "Parent assistant observed old /concepts/transactions/transaction-finality redirecting to this exact current URL; legacy redirect was not independently tested here.",
+      "limit": "Do not generalize OP Mainnet timings or standard Ethereum-DA assumptions to every custom OP Stack deployment. No timing promise adopted."
+    },
+    {
+      "url": "https://docs.arbitrum.io/run-a-node/data-availability",
+      "title": "Data Availability",
+      "access": "Parent assistant read November 30; independently opened and read in this follow-up",
+      "verified_scope": "Rollup mode publishes transaction batch data to parent-chain calldata or blobs. AnyTrust mode normally stores data with a DAC and posts a DACert instead of the full dataset; node retrieval differs.",
+      "limit": "Parent chain is deployment-specific; a DAC certificate is not the same as publishing full batch data to the parent. No cost or security equivalence claimed."
+    },
+    {
+      "url": "https://docs.arbitrum.io/how-arbitrum-works/deep-dives/anytrust-protocol",
+      "title": "AnyTrust Protocol",
+      "access": "Parent assistant read November 30; independently opened and read in this follow-up",
+      "verified_scope": "Explains DAC storage, configurable committee assumptions, certificate validation, and full-data parent-chain posting as a fallback path. Conventional two-honest-member assumption is not a universal fixed committee configuration.",
+      "limit": "Verify actual keyset, availability assumptions and fallback configuration. AnyTrust is not identical to parent-chain full-data rollup DA."
+    },
+    {
+      "url": "https://docs.caldera.xyz/rollup-engine/about/alternative-da",
+      "title": "Alternative Data Availability",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Labels alternative DA a beta feature requiring contact. Names Celestia, Near and Arbitrum AnyTrust integrations; a later paragraph identifies Celestia and Near as current Alt-DA solutions. Separates data availability from settlement.",
+      "limit": "Preserve the beta/contact qualification and differing provider lists within this page. It does not establish every stack/DA combination, self-service enablement, private execution or production availability for a particular deployment. Numerical economic and performance assertions excluded."
+    },
+    {
+      "url": "https://docs.caldera.xyz/",
+      "title": "What is Metalayer",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Defines Metalayer around bridge aggregation and omnichain MetaToken tokens. Aggregation combines routes from native bridges, intent protocols and other providers. MetaToken is described as unified supply with the same contract address across chains. SDK and widget are integration surfaces.",
+      "limit": "An interoperability offering, not evidence of private execution or chain permissioning. Do not convert ecosystem connectivity language into universal route, asset or deployment availability. Network counts and comparative marketing claims excluded."
+    },
+    {
+      "url": "https://docs.caldera.xyz/metalayer/protocol/metalayer",
+      "title": "Metalayer Protocol",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Documents an upgradeable Hyperlane deployment operated by Caldera for intents, bridge operations and arbitrary messages between connected chains. Router, ISMs and gas-paymaster configuration are chain-specific. INSTANT relies on sequencer commitments; FINALIZED waits for L1 finality and dispute windows. ESPRESSO and its ISM are reserved for an upcoming integration. Caldera multisig holds upgrade and role-management authority.",
+      "limit": "Named finality policies are not identical security guarantees. Do not present the reserved Espresso tier as enabled, or assume every chain has every route. Use deployment-specific contracts, ISMs and governance configuration. No latency claim adopted."
+    },
+    {
+      "url": "https://docs.conduit.xyz/chains/overview",
+      "title": "Chains",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Lists OP Stack, Arbitrum Orbit and Agglayer CDK as supported stacks. Describes choosing settlement and DA layers and customizing a chain. Links a testnet deployment flow and a separate contact process.",
+      "limit": "A framework menu is not a compatibility matrix for every stack, DA and settlement combination. Do not infer all options are self-service or enabled on existing chains. This is a distinct chains overview, not a duplicate of the existing platform-overview record."
+    },
+    {
+      "url": "https://docs.conduit.xyz/chains/supported-stacks/op-stack",
+      "title": "OP Stack",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Lists Ethereum blobs, Conduit DA and Private DA. Documents self-service custom gas tokens using 18 decimals. The gas token must be selected at deployment and cannot subsequently be added, removed or changed. Documents standard Ethereum JSON-RPC support through op-reth and preinstalled contracts.",
+      "limit": "These options are scoped to Conduit's documented OP configuration, not every provider or OP release. DA selection and service enablement need configuration confirmation. No fee, throughput or comparative performance claim adopted."
+    },
+    {
+      "url": "https://docs.conduit.xyz/chains/supported-stacks/arbitrum-orbit",
+      "title": "Arbitrum Orbit",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Describes Nitro/Orbit and references DAC support. Custom gas tokens are self-service only with AnyTrust DA, selected at deployment and immutable afterward; Ethereum rollup DA and other DA providers are excluded from that gas-token option. The gas token is an ERC-20 on the parent chain. Stylus is explicitly enabled by default for new Orbit rollups. Withdrawal-setting customization requires support.",
+      "limit": "Do not extend OP/CDK Conduit DA or Private DA support to Orbit. Default Stylus wording concerns new rollups, not confirmed enablement on every existing chain. No withdrawal timing or performance promise adopted."
+    },
+    {
+      "url": "https://docs.conduit.xyz/chains/supported-stacks/agglayer-cdk",
+      "title": "Agglayer CDK",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Specifically describes OP Stack architecture with ZK validity proofs and Agglayer interoperability, using op-geth. Documents Unified Bridge integration, hosted bridge UI and programmable bridging. Agglayer-connected chains deployed using OP Succinct support Ethereum blobs, Conduit DA and Private DA. Custom gas tokens require support before deployment, use 18 decimals, and cannot be changed afterward.",
+      "limit": "Do not describe this as an unspecified generic CDK configuration or imply every CDK variant has the same options. Cross-chain bridging depends on connection/configuration. Custom gas tokens are not self-service here. Numerical bridge timing and comparative performance assertions excluded."
+    },
+    {
+      "url": "https://docs.conduit.xyz/chains/data-availability/conduit-da",
+      "title": "Conduit DA",
+      "access": "Initial direct open failed; official navigation-link retrieval and subsequent page reads succeeded November 30, 2026",
+      "verified_scope": "Managed DA using cloud object storage, separate from settlement. Public DA data is described as independently retrievable and verifiable; the exact retrieval flow depends on chain configuration and may require contacting Conduit. Explicit availability scope is OP and Agglayer CDK. Enablement requires contacting the team. Documents migration of OP/CDK chains from other DA configurations to Conduit DA or Private DA.",
+      "limit": "Not Ethereum full-data DA, not Private DA, and not documented here for Orbit. Public verifiability does not remove operational dependencies. Migration support does not promise an automatic or disruption-free migration. Pricing and throughput claims excluded."
+    },
+    {
+      "url": "https://docs.conduit.xyz/chains/data-availability/private-da",
+      "title": "Private DA",
+      "access": "Initial direct open failed; official navigation-link retrieval and subsequent page reads succeeded November 30, 2026",
+      "verified_scope": "Builds on Conduit DA with encrypted storage, HSM-protected encryption keys and gated retrieval. Underlying DA data is restricted to authorized users/systems under configured access controls. Enablement and external retrieval integration require contact. OP/CDK scope and migration support are documented, corroborated by their stack pages; the stack FAQ answer on this page itself says Conduit DA.",
+      "limit": "Restricted DA retrieval is not proof of confidential execution, hidden RPC responses, protocol-level participant permissioning or regulatory compliance. Do not extend support to Orbit. Require configuration-specific access, key-control, retrieval and independent-verification details."
+    },
+    {
+      "url": "https://docs.conduit.xyz/chains/guides/permission-your-chain",
+      "title": "Chain Access Controls & Permissioning",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Dashboard controls include public-RPC API-key allowlists and an EOA allowlist for direct contract-creation transactions. The creation filter blocks RPC-submitted transactions with an empty to field from non-allowlisted senders. Explicit bypasses include factory CREATE/CREATE2, L1-to-L2 messages/forced inclusion, and paths not transiting the public sequencer RPC. The guide calls the creation filter a convenience measure, not a security or compliance control.",
+      "limit": "RPC gating and direct-deployment filtering are not protocol-wide membership enforcement, transaction confidentiality or Private DA. Do not claim all contract deployment is blocked for unapproved participants."
+    },
+    {
+      "url": "https://docs.altlayer.io/",
+      "title": "Overview",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Defines on-demand restaked AVSes: VITAL for state verification, MACH for finality and SQUAD for decentralized sequencing. Mentions OP Stack, Orbit, ZKStack, Polygon CDK/zkEVM and Starkware, plus modular DA/sequencing services. Describes ephemeral rollups as temporary application-specific chains ending with L1 settlement; also describes persistent rollups.",
+      "limit": "Named modules and architectural breadth are not proof that every deployment enables each module or combination. Overview coverage exceeds the narrower product-page stack list. Ephemeral lifecycle description is not a per-stack production provisioning/termination guarantee. No launch-time or performance claim adopted."
+    },
+    {
+      "url": "https://docs.altlayer.io/rollup-as-a-service/altlayers-raas-offering/",
+      "title": "AltLayer's RaaS Offering",
+      "access": "Official-page content retrieved in web search results November 30, 2026; not separately opened in this verification",
+      "verified_scope": "Describes restaked rollups as on-demand VITAL, MACH and SQUAD AVSes; a modular rollup stack; and a no-code dashboard with chain, sequencer and middleware configuration parameters.",
+      "limit": "Retain search-retrieval provenance. Broad modular support and dashboard parameter lists are not evidence of enabled services for a specific chain. Use stack onboarding pages to qualify gas-token, DA and post-launch module changes. No numerical deployment-speed claim adopted."
+    },
+    {
+      "url": "https://docs.altlayer.io/rollup-as-a-service/raas-onboarding-guide/optimism-rollup-faq/",
+      "title": "Optimism Rollup FAQ",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Lists EigenDA, Celestia, Avail and AWS S3 tied to documented OP v1.7.0. Says only the parent-chain native gas token is supported. Provides node-hosting scripts on request and bridge contract addresses for teams maintaining their own bridge. Post-launch DA migration and addition of restaked modules are described as capabilities being added.",
+      "limit": "Version-specific published wording may be stale; current retrieval is not proof of deployment recency. Qualifies broader product-page custom-gas-token and modularity language. Do not assert post-launch module addition is generally available or inherit the full product-page DA list for OP without confirmation."
+    },
+    {
+      "url": "https://docs.altlayer.io/rollup-as-a-service/raas-onboarding-guide/arbitrum-rollup-faq/",
+      "title": "Arbitrum Rollup FAQ",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval and official search extraction",
+      "verified_scope": "Lists AnyTrust for L3 Orbit and Ethereum DA/AnyTrust for L2 Orbit. Celestia, EigenDA and Avail are described as forthcoming integrations. Custom gas tokens are supported; custom stake tokens are not. Sequencer slashing with alternative DAs is described as work in progress. Post-launch DA migration/restaked-module addition is described as being added. Offers full-node hosting scripts on request.",
+      "limit": "Do not reconcile the broader RaaS DA menu by assuming these integrations are enabled on Orbit. Published forthcoming/work-in-progress wording requires deployment-specific confirmation, not a categorical absence claim. No fee-sharing figures, prices or performance claims adopted."
+    },
+    {
+      "url": "https://docs.altlayer.io/implementation-status/roadmap/",
+      "title": "Roadmap",
+      "access": "Opened and read November 30, 2026 through official documentation web retrieval",
+      "verified_scope": "Contains dated 2024-2025 milestones for VITAL/MACH on OP and Orbit, modular DA integrations, and other planned services. The retrieved roadmap ends with 2025 entries.",
+      "limit": "Past planned dates are not completion evidence or a current module-by-stack availability matrix. Do not upgrade planned integrations to production claims merely because their target dates have passed. Confirm enabled contracts, operators and deployment scope independently."
+    }
+  ],
+  "content_gap_assessment": {
+    "scope": "Qualitative editorial assessment of retrieved passages, not an exhaustive absence claim about inaccessible pages or all competitor material.",
+    "opportunities": [
+      "Use one deployment-specific comparison brief: framework release, settlement parent, DA mode, sequencer operator, bridge contracts, upgrade authority and exit rights.",
+      "Separate unsafe, safe and finalized transaction status from bridge withdrawal challenge periods.",
+      "Distinguish full data on the parent from DAC-backed availability and document fallback behavior.",
+      "Request observable acceptance evidence: interrupted-service withdrawal, retry reconciliation, incident timeline and handover test.",
+      "Separate chain ownership, key control, vendor-managed components and subcontracted services.",
+      "Build an interoperability control map naming messaging and bridge providers, verification assumptions, upgrade and pause keys, routing dependencies, and incident owners.",
+      "Evaluate optional restaking separately: identify the enabled service, operator assumptions, slashing conditions and what it does not secure; do not imply every AltLayer deployment uses restaking.",
+      "Run a sustained-load test on the proposed configuration, including state growth, RPC, archive and traces, indexing, batching and recovery; do not substitute launch speed or advertised peak TPS.",
+      "Provide an exit runbook with key and configuration handover, data export, dependency inventory, replacement operator steps and a rehearsed withdrawal/recovery procedure.",
+      "Use primary-source dates and configuration limits rather than repeating conflicting secondary capability matrices."
+    ],
+    "existing_fluidrwa_overlap": "Local content/blog/caldera-vs-conduit-vs-altlayer-rollup-as-a-service.md was read only. It already includes a configuration RFP, operating responsibilities, exit and failure drills. These are not all missing from FluidRWA and are not a justification for duplicating sections.",
+    "google_source_resolution": "All nine organic URL identities and six AI source identities are now mapped from the parent-assistant handoff. Helmholtz's seven source records are merged with access provenance; inaccessible bodies remain unresolved. This is research consolidation complete, not all top links read."
+  },
+  "claim_controls": {
+    "safe_conclusions": [
+      "Parent assistant observed three visible Bing AI citation URLs across two publishers in Chrome on November 30.",
+      "Parent assistant observed FluidRWA organic second but not visibly AI-cited in that completed answer.",
+      "The same exact query was used for Google and Bing: Caldera vs Conduit vs AltLayer rollup as a service.",
+      "Local historical comparison JSON directly verifies 594 reported sampled citations before and not_in_later_export after; it does not establish universal zero or historical replacement.",
+      "November 26 ordinary results and November 30 AI sources are distinct evidence classes.",
+      "ChainScore path variants contain materially conflicting positioning.",
+      "Gate English and Spanish are verified localized counterparts; Indonesian body equivalence remains unknown."
+    ],
+    "not_established": [
+      "Universal historical or current AI absence",
+      "Historical replacement by current competitors",
+      "Cause of the sampled historical disappearance",
+      "Search or citation recovery",
+      "Any vendor performance, price or security winner",
+      "EgonCoin copying or syndication provenance",
+      "ChainScore redirect or canonical migration"
+    ]
+  }
+}
