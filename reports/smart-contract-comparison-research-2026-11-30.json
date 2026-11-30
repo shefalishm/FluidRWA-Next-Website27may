@@ -1,0 +1,267 @@
+{
+  "report_date": "2026-11-30",
+  "technical_primary_addendum": {
+    "accessed_on": "2026-11-30",
+    "provenance": "Exact URLs supplied as parent-read references; sidecar independently opened each and checked relevant passages. Summaries are each under 100 words.",
+    "article_review_status": "Article text/path not supplied to this sidecar. No line-by-line factual review or article approval claimed; no article edits made.",
+    "sources": [
+      {
+        "url": "https://docs.openzeppelin.com/upgrades-plugins/writing-upgradeable",
+        "title": "Writing Upgradeable Contracts | OpenZeppelin Docs",
+        "displayed_date": null,
+        "summary": "Proxy state must be initialized through protected initializers, including appropriate parent initialization; implementation contracts should be locked with _disableInitializers. Upgrade changes must preserve compatible storage layout, with documented rules for gaps and namespaced storage. Validation catches defined classes of errors, not all business-logic, governance or operational risks. Do not say constructors are universally forbidden: the implementation-locking constructor is explicitly documented. Library or plugin use is not a security guarantee.",
+        "access_limits": "Initializer, implementation-locking and storage-layout passages checked; no project-specific upgrade validated."
+      },
+      {
+        "url": "https://docs.openzeppelin.com/contracts/5.x/access-control",
+        "title": "Access Control | OpenZeppelin Docs",
+        "displayed_date": null,
+        "summary": "Explains ownership, two-step ownership transfer, role-based permissions, role administration and delayed operations. DEFAULT_ADMIN_ROLE is powerful and self-administered by default; AccessControlDefaultAdminRules adds restrictions and delayed two-step transfer. Contracts such as multisigs can hold ownership. Document and test actual privileged accounts, role-admin relationships and handover, rather than assuming a multisig or library removes trust. Renouncing ownership disables onlyOwner operations and is not a universal safety recommendation.",
+        "access_limits": "Ownership and role-admin passages checked; linked API pages and a deployed permission graph not exhaustively tested."
+      },
+      {
+        "url": "https://docs.soliditylang.org/en/latest/security-considerations.html",
+        "title": "Security Considerations — Solidity 0.9.0-develop documentation",
+        "displayed_date": null,
+        "documentation_channel": "latest development documentation, not a compiler recommendation",
+        "summary": "General security guidance covers pitfalls including reentrancy and public visibility of contract data. It explicitly says the guidance is incomplete and compiler or platform bugs may exist even when application code is bug-free. The supplied latest URL currently identifies development documentation. Cite it for principles, not as an instruction to deploy a development compiler or as proof that a particular compiler version is safe. Production compiler selection and known-bug review require separate version-specific checks.",
+        "access_limits": "Page identity and introductory/reentrancy passages checked; compiler release selection and project configuration not reviewed."
+      },
+      {
+        "url": "https://scs.owasp.org/SCSVS/",
+        "title": "OWASP SCSVS - OWASP Smart Contract Security",
+        "displayed_date": null,
+        "summary": "SCSVS provides specific security requirements/tests primarily for Solidity contracts on EVM chains, spanning architecture, development practices, economic logic, permissions and other attack surfaces. Use it to structure requirements and evidence requests. Merely referencing or checking a list does not establish independent certification, legal compliance or freedom from vulnerabilities. State assessment scope, applicable controls, version and supporting evidence; do not call a vendor OWASP-certified without separate substantiation.",
+        "access_limits": "Landing overview and control-group structure checked; every linked control and certification guidance page not read."
+      },
+      {
+        "url": "https://eips.ethereum.org/EIPS/eip-20",
+        "title": "ERC-20: Token Standard",
+        "created_date": "2015-11-19",
+        "status": "Final",
+        "summary": "Defines a fungible-token interface, transfers, allowances and events. Name, symbol and decimals are optional in ERC-20 itself; callers must handle false return values, and zero-value transfers require Transfer events. It is not an RWA legal framework and does not itself require issuer eligibility checks, sanctions screening, redemption rights or access-control policy. Interface conformance does not prove economic safety, legal enforceability or audit completion.",
+        "access_limits": "Specification interface and highlighted requirements checked; no token implementation conformance test performed."
+      },
+      {
+        "url": "https://eips.ethereum.org/EIPS/eip-4626",
+        "title": "ERC-4626: Tokenized Vaults",
+        "created_date": "2021-12-22",
+        "status": "Final",
+        "summary": "Standardizes vault shares over one underlying ERC-20 asset, including deposits, withdrawals, conversions and previews. Shares implement ERC-20 and its metadata extensions; ERC-2612 support is optional despite appearing in the reference dependencies. Conversion/preview semantics, fees and rounding directions differ and are not interchangeable. Conformance is not proof of strategy solvency, safe pricing, liquidity, legal compliance or protection against every economic attack; test the actual vault and integrations.",
+        "access_limits": "Specification and rounding/integration cautions checked; implementation and economic-model safety not verified."
+      },
+      {
+        "url": "https://eips.ethereum.org/EIPS/eip-2612",
+        "title": "ERC-2612: Permit Extension for EIP-20 Signed Approvals",
+        "created_date": "2020-04-13",
+        "status": "Final",
+        "summary": "Extends ERC-20 allowances using EIP-712 signed approval messages with nonces, deadlines and domain separation. Permit changes an allowance; it does not itself transfer tokens, make every interaction gas-free or guarantee smart-contract wallet compatibility. Someone still submits an on-chain transaction. Test signatures, expiry, replay protection and integration behavior. Relayers may withhold submissions; front-running and the underlying approval race remain relevant. A function named permit can implement a different signature format, so confirm the exact standard.",
+        "access_limits": "Specification, compatibility and security-consideration passages checked; wallet/relayer behavior not experimentally verified."
+      }
+    ],
+    "factual_guardrails_for_parent_review": [
+      "Distinguish standard interface conformance, security testing, independent audit and legal compliance; none automatically establishes the others.",
+      "Do not make ERC-2612 mandatory for ERC-4626 merely because it appears in the EIP dependency header.",
+      "Do not describe permit as a token transfer or a guarantee of cost-free execution.",
+      "Do not present the Solidity latest documentation channel as the production compiler to install.",
+      "Avoid a blanket no-constructors rule that contradicts documented implementation-locking constructors.",
+      "Do not equate ERC-20 alone with permissioned RWA transfer compliance, or ERC-4626 alone with safe yield.",
+      "No standard, library, checklist or audit guarantees bug-free operation."
+    ],
+    "handover": "Ready for parent review. Aristotle may merge ordinary research later; preserve its separate provenance."
+  },
+  "purpose": "Private research sidecar for FluidRWA smart contract company comparison; not publish-ready vendor endorsements.",
+  "scope": {
+    "primary_firms": 6,
+    "bing_citation_pages": 3,
+    "method": "Read public pages through the web tool. No shared Chrome UI used. Only this JSON file was created.",
+    "evidence_rules": [
+      "Primary records describe what official pages advertise, not independently certified delivery quality.",
+      "Secondary competitor vendor facts, prices, ratings and performance claims are not adopted.",
+      "Displayed dates are distinguished from access date; no publication date inferred from crawl age.",
+      "Missing worked buyer examples are editorial gap assessments, not factual claims about vendors."
+    ]
+  },
+  "primary_firm_records": [
+    {
+      "firm": "OpenZeppelin",
+      "accessed_on": "2026-11-30",
+      "classification": ["implementation", "security review", "developer tooling"],
+      "sources": [
+        {"url": "https://www.openzeppelin.com/continuous-security-program", "title": "Continuous Security Program | OpenZeppelin", "displayed_date": null},
+        {"url": "https://www.openzeppelin.com/news/defender-sunset-faq", "title": "Defender Sunset FAQ", "displayed_date": "2025-06-30"},
+        {"url": "https://www.openzeppelin.com/news/doubling-down-on-open-source-and-phasing-out-defender", "title": "Doubling Down on Open Source Tools and Phasing Out Defender", "displayed_date": "2025-06-30"},
+        {"url": "https://docs.openzeppelin.com/chainlink-cre", "title": "Mapping Your Defender Setup | OpenZeppelin Docs", "displayed_date": null},
+        {"url": "https://docs.openzeppelin.com/monitor", "title": "OpenZeppelin Monitor | OpenZeppelin Docs", "displayed_date": null},
+        {"url": "https://docs.openzeppelin.com/relayer", "title": "OpenZeppelin Relayer | OpenZeppelin Docs", "displayed_date": null}
+      ],
+      "summary": "Current program explicitly includes custom platform/solution development, libraries, reference implementations, architecture, smart-contract audits, deployment verification, support and custom monitoring. Audit-only classification is incomplete. Defender's hosted service retired July 1, 2026; current official migration documentation confirms shutdown. Open-source Monitor and Relayer are current tools, not a revived hosted Defender. CRE migration is manual, and some configurations have no direct equivalent.",
+      "defender_status": {"new_signups_disabled": "2025-06-30", "hosted_retirement": "2026-07-01", "confirmed_shutdown_language": "Defender has been shut down.", "current_product_recommendation": false},
+      "coverage_gaps_and_caveats": ["Contract-specific scope and separation between implementation and independent review require agreement.", "Do not promise complete Defender parity or automatic migration."],
+      "access_limits": "Official program and migration passages read; Monitor/Relayer overview pages opened, not every linked configuration page. No live service account tested."
+    },
+    {
+      "firm": "Consensys Diligence",
+      "accessed_on": "2026-11-30",
+      "classification": ["independent security review", "security tooling and research"],
+      "sources": [
+        {"url": "https://diligence.security/index", "title": "Smart Contract Audits & Security Reviews | Consensys Diligence", "displayed_date": null},
+        {"url": "https://diligence.security/about/", "title": "About Consensys Diligence | Consensys Diligence", "displayed_date": null}
+      ],
+      "summary": "Advertises expert-led smart-contract audits, pre-audit assessments, incident-response planning, Snap reviews, continuous agentic scans and specialized fuzzing. About page explicitly emphasizes Ethereum specialization. Classify as security review rather than a general outsourced product builder. Current homepage marks MythX and Diligence Fuzzing archived; do not recommend those historical hosted products. The site uses Consensys Alumni language, so legacy naming alone does not establish current ownership.",
+      "coverage_gaps_and_caveats": ["No general turnkey contract implementation offering established by these pages.", "Corporate ownership not independently verified."],
+      "access_limits": "Current homepage and About text read; linked tools and corporate ownership filings not audited."
+    },
+    {
+      "firm": "Trail of Bits",
+      "accessed_on": "2026-11-30",
+      "classification": ["independent security review", "security engineering", "security tooling"],
+      "sources": [
+        {"url": "https://trailofbits.com/services/blockchain", "title": "Blockchain · Trail of Bits", "displayed_date": null},
+        {"url": "https://trailofbits.com/services", "title": "Services · Trail of Bits", "displayed_date": null}
+      ],
+      "summary": "Offers design assessment, comprehensive code assessment, invariant development/testing and reviews across contracts, nodes, bridges, governance and off-chain systems. Uses its Slither, Echidna and Medusa tools. Broader services include embedded security engineering, custom security tooling and vulnerability remediation. These engineering activities do not establish a general turnkey tokenization or dApp implementation agency offering.",
+      "coverage_gaps_and_caveats": ["Primarily an assurance specialist in this comparison.", "Do not treat test/invariant development as equivalent to owning the full product build."],
+      "access_limits": "Service descriptions read; individual public audit reports and engagement availability not verified."
+    },
+    {
+      "firm": "ChainSafe",
+      "accessed_on": "2026-11-30",
+      "classification": ["protocol engineering", "infrastructure", "co-development"],
+      "sources": [
+        {"url": "https://chainsafe.io/", "title": "ChainSafe Systems", "displayed_date": null}
+      ],
+      "summary": "Current site organizes offerings around protocol development, infrastructure and co-development from design through deployment. Named engineering includes Lodestar, Forest, Gossamer and Optimism interoperability; infrastructure includes RPC, rollups and observability. Canton offerings include ERC-20/CIP-56 middleware and Daml tooling. Best classified as broader protocol/infrastructure engineering with implementation, not solely a Solidity shop or presumed independent auditor.",
+      "coverage_gaps_and_caveats": ["Contract-specific scope and independent audit availability need direct confirmation.", "Protocol delivery, infrastructure operation and independent assurance are separate engagement types."],
+      "access_limits": "Homepage protocol, infrastructure, co-development and Canton sections read. Navigation clicks for protocol/co-development resolved to the same homepage; no separate service detail page established."
+    },
+    {
+      "firm": "Protofire",
+      "accessed_on": "2026-11-30",
+      "classification": ["contract implementation", "audit preparation and remediation support"],
+      "sources": [
+        {"url": "https://protofire.io/services/smart-contract-development/", "title": "Solidity Smart Contract Development Company | Protofire", "heading": "Smart Contract Development Company for EVM Teams That Hold Their Upgrade Keys", "displayed_review_date": "2026-11", "date_precision": "month"}
+      ],
+      "summary": "Current November page specifies Solidity/EVM implementation, initializers, role and upgrade controls, unit/fuzz/invariant testing, deployment scripts, source verification and upgrade rehearsals. Client Safe or timelock holds privileged roles. Explicitly separates Protofire's writing/testing from review of a tagged commit by a client-selected audit firm whose reviewers did not write the code.",
+      "coverage_gaps_and_caveats": ["Search snippets exposed older August copy with broader chain coverage and integrated-audit language; prefer the opened November page.", "Do not describe internal hardening as independent audit or infer non-EVM scope from old snippets."],
+      "access_limits": "Current service page implementation and audit-separation sections read; no contract repository or sample deliverable validated."
+    },
+    {
+      "firm": "Minddeft",
+      "accessed_on": "2026-11-30",
+      "classification": ["end-to-end contract implementation", "internal security checks"],
+      "sources": [
+        {"url": "https://minddeft.com/services/smart-contract-development", "title": "Smart Contract Development Services - Minddeft", "heading": "Smart Contract Development Company", "displayed_date": null},
+        {"url": "https://minddeft.com/blog/minddeft-partners-with-fluidrwa", "title": "Minddeft Joins FluidRWA as Vetted Dev Partner", "heading": "Minddeft Joins FluidRWA as a Vetted Development and Smart Contracts Partner", "displayed_date": "2026-07-10"}
+      ],
+      "summary": "Advertises architecture, custom contracts, tokens, DeFi, NFTs, dApp backends, cross-chain integration, deployment, maintenance and RWA tokenization. Describes in-house audits/manual checks, which are not independent assurance of its own code. July partnership announcement states a FluidRWA Development & Smart Contracts vendor listing and educational collaboration. Disclose that relationship rather than presenting FluidRWA as a disinterested evaluator.",
+      "coverage_gaps_and_caveats": ["Security/compliance claims require project-specific evidence.", "Partnership announcement is not independent proof of implementation quality."],
+      "access_limits": "Service and partnership text read; vendor performance metrics and project outcomes not independently validated."
+    }
+  ],
+  "bing_competitor_records": [
+    {
+      "publisher": "Software Testing Help",
+      "url": "https://www.softwaretestinghelp.com/smart-contract-development-companies/",
+      "title": "Top 15 Smart Contract Development Companies (2026 Selective)",
+      "displayed_updated_date": "2025-12-23",
+      "accessed_on": "2026-11-30",
+      "company_count": {"title_claim": 15, "numbered_profiles": 19, "review_process_claim": 15, "shortlist_claim": 20},
+      "section_coverage": "Profiles 4-19: AVA Labs through ScienceSoft; design lifecycle; benefits/disadvantages; six FAQs; conclusion and review process. Parent previously read introduction and profiles 1-3.",
+      "summary_under_100_words": "Read profiles 4-19 through lifecycle, benefits/disadvantages, six FAQs and conclusion. Title says Top 15, but 19 profiles appear; review-process block still says 15 reviewed from 20 shortlisted. Updated December 23, 2025 despite 2026 title. Profiles emphasize services, generic use cases and company statistics. Method lacks reproducible scoring or technical validation; Ethereum appears alongside companies. Missing worked procurement examples connecting requirements, acceptance tests, independent audit, deployment controls and handover evidence. Do not adopt vendor metrics or blanket security assertions.",
+      "method_limits": ["Count inconsistency; no reproducible scoring or project-level technical verification shown.", "Company/platform category mixing; unverified vendor claims not reused."],
+      "missing_concrete_buyer_examples": ["Permissioned RWA issuance brief with transfer restriction tests and issuer role handover.", "Upgrade acceptance packet linking reviewed commit to deployed bytecode and signer approvals."],
+      "fluidrwa_text_match": false,
+      "access_limits": "Public rendered text read for requested remainder; linked vendor sites and images not independently validated."
+    },
+    {
+      "publisher": "Webisoft",
+      "url": "https://webisoft.com/articles/smart-contract-development-companies",
+      "title": "Smart Contract Development Companies | Webisoft",
+      "heading": "Best Smart Contract Development Companies in 2026 (Compared)",
+      "displayed_updated_date": "2026-10-19",
+      "accessed_on": "2026-11-30",
+      "company_count": 9,
+      "section_coverage": "Full article: builder/auditor distinction, selection criteria, table and nine profiles, lifecycle, buyer guide, methodology, related links, five primary FAQs plus four promotional FAQ items after CTA.",
+      "summary_under_100_words": "Full article read; nine firms; updated October 19, 2026. Covers builder/auditor distinction, selection, comparison table, profiles, lifecycle, buyer checklist, methodology and FAQs, including additional promotional FAQ copy. Useful independence and ownership guidance, but says no ranking while table has Rank and puts publisher first. Relies on public company/secondary references rather than independently tested engagements. Missing worked buyer scenarios with executable acceptance criteria, evidence packets and failure decisions. Treat vendor facts as unverified secondary claims; refresh OpenZeppelin/Diligence positioning from official sources.",
+      "method_limits": ["Publisher participates in its own comparison; no-ranking statement conflicts with Rank table.", "Linked references are not independent technical testing; promotional FAQ security wording is overbroad/incomplete."],
+      "missing_concrete_buyer_examples": ["Tokenization pilot versus lending protocol: different shortlist gates and audit scopes.", "Pass/fail handover showing repository ownership, storage-layout check and revocation of deployer privileges."],
+      "fluidrwa_text_match": false,
+      "access_limits": "Full public article text read; linked vendor assertions not independently verified."
+    },
+    {
+      "publisher": "Clutch",
+      "url": "https://clutch.co/in/developers/blockchain/smart-contract-development",
+      "title": "Top Smart Contract Development Companies in India - Oct 2026 Rankings | Clutch.co",
+      "heading": "Top Smart Contract Development Companies in India",
+      "displayed_ratings_updated_date": "2026-10-27",
+      "accessed_on": "2026-11-30",
+      "company_count": {"matrix_heading_claim": 15, "numbered_matrix_entries": 30, "total_directory_inventory": null},
+      "section_coverage": "Landing page opening and representative provider/review cards, placement disclosure, Why Trust Clutch, Leaders Matrix methodology, numbered matrix through 30 and footer. Not every expanded card or linked review read.",
+      "summary_under_100_words": "India directory, ratings updated October 27, 2026. Read landing structure, representative review/project cards, paid-placement disclosure, trust methodology and Leaders Matrix. Top 15 heading actually precedes 30 numbered entries; total directory inventory not established. Method combines verified interviews, project details, market presence and provider input, not contract-code validation. Review counts can span unrelated services. Missing consistent contract-specific acceptance evidence, audit independence, deployed-code provenance, admin-key handover and worked RWA selection scenarios. Project highlights exist; do not claim it lacks examples altogether.",
+      "method_limits": ["Placement fees disclosed; review/provider-input methodology is not smart-contract technical assurance.", "Broad company ratings and category-specific evidence are not interchangeable; geography is India."],
+      "missing_concrete_buyer_examples": ["Compare the same RWA requirement across candidates using negative transfer tests, audit scope and signer ownership.", "Evidence threshold for accepting a contract build despite strong general software reviews."],
+      "fluidrwa_text_match": false,
+      "access_limits": "Signed-out public landing only. No interactive filtering, more-provider loading, complete profile inventory, or linked review verification performed."
+    }
+  ],
+  "parent_supplied_search_observations": {
+    "provenance": "User relayed parent Chrome observations; not independently reproduced by this sidecar.",
+    "observed_on": "2026-11-30",
+    "context": "Personalized India snapshot",
+    "google": {
+      "query": "best smart contract development companies",
+      "existing_fluidrwa_path": "/blog/top-smart-contract-development-companies-web3-tokenization",
+      "existing_article_observation": "First organic result and cited in AI response",
+      "comparison_url_observed": false,
+      "eight_organic_results_in_observed_order": ["FluidRWA existing article", "Clutch global", "Purrweb", "Manifest India", "Finextra 31901", "Blocktunix", "UpBusiness", "LinkedIn WisewayTec"]
+    },
+    "bing": {
+      "completed_ai_citation_publishers": ["Software Testing Help", "Webisoft", "Clutch India"],
+      "fluidrwa_in_observed_ai_citations": false
+    },
+    "saved_export": {
+      "comparison_url_reported_value": 498,
+      "reported_value_unit": "Not specified in the sidecar instruction; preserve as supplied, do not relabel as clicks or impressions.",
+      "earlier_window": "2026-10-20 through 2026-11-02",
+      "later_sample": "2026-11-05 through 2026-11-18",
+      "later_observation": "Comparison URL absent from supplied sample, not proof of universal zero visibility"
+    },
+    "inference_limits": ["Not a global ranking study.", "Not historical replacement or cannibalization proof.", "Absence from a search snapshot or export sample is not universal absence.", "Exact comparison URL was not supplied here and is not invented."]
+  },
+  "public_content_gap_strategy": {
+    "status": "Editorial recommendation, not implemented",
+    "keep_existing_top10_intact": true,
+    "positioning": "Preserve the existing Top 10 discovery article. Differentiate the comparison page as an engineering selection and handover guide, not another fake best-company list.",
+    "recommended_sections": [
+      "Separate implementation, independent audit, security tooling and protocol/infrastructure engineering before comparing firms.",
+      "Use dated official service evidence and explicit scope limits; mark not verified rather than filling gaps with fabricated scores, prices or metrics.",
+      "Provide an RFP and deliverable matrix covering specification, contract tests, integrations, independent audit, deployment verification, keys, ownership, monitoring and incident response.",
+      "Show a handover evidence packet: tagged source commit, compiler settings, deployed-bytecode match, audit scope and remediation record, storage-layout results, deployment scripts, role inventory and runbook.",
+      "Explain audit independence and audit scope boundaries; implementation review by its author is not independent assurance.",
+      "Disclose Minddeft's FluidRWA relationship and apply the same evidence requirements to every candidate."
+    ],
+    "worked_buyer_examples_to_develop": [
+      {
+        "scenario": "Permissioned RWA token issuance pilot",
+        "selection_question": "Can the builder implement the issuer's legally defined transfer and servicing rules and hand control to the issuer?",
+        "technical_tests_for_parent_validation": ["Unauthorized mint/burn rejected", "Disallowed recipient transfer rejected", "Pause/unpause restricted to assigned roles", "Only approved issuer signers retain privileged roles", "Off-chain eligibility changes reconcile with on-chain restrictions"],
+        "caveat": "Illustrative acceptance criteria, not a claim that token code alone creates legal compliance."
+      },
+      {
+        "scenario": "Upgradeable vault or lending module",
+        "selection_question": "Can a candidate demonstrate accounting invariants, integration failure handling and controlled upgrades?",
+        "technical_tests_for_parent_validation": ["Asset/share accounting invariant campaigns", "Stale or invalid oracle response behavior", "Unauthorized upgrade rejected", "Storage-layout compatibility checks", "Fork rehearsal and independent remediation recheck"],
+        "caveat": "Tailor invariants and failure handling to actual architecture; no universal checklist proves safety."
+      },
+      {
+        "scenario": "Post-launch operations and handover",
+        "selection_question": "Can the client operate and recover the system without retaining unnecessary vendor control?",
+        "technical_tests_for_parent_validation": ["Client-owned repository and reproducible deployment", "Deployer privilege removal verified", "Monitoring alert and response drill", "Supported migration plan without hosted Defender dependency", "Named owner for keys, upgrades, incidents and maintenance"],
+        "caveat": "Parent will verify technical primary documentation before publishing instructions."
+      }
+    ],
+    "internal_linking": "Use complementary navigation between the existing discovery list and the engineering comparison; do not claim one has replaced the other in search.",
+    "merge_boundary": "Parent will merge ordinary research from Aristotle later; that research is not represented as read or verified in this report."
+  }
+}
