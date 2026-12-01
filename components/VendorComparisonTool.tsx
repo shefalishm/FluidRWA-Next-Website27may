@@ -214,8 +214,16 @@ export function VendorComparisonTool() {
           vendors: result?.vendors || []
         })
       });
-      const data = (await response.json()) as { ok?: boolean; message?: string };
+      const data = (await response.json()) as { ok?: boolean; message?: string; requestId?: string | null; mode?: string };
       if (!response.ok || !data.ok) throw new Error(data.message || "This comparison could not be sent.");
+      if (data.requestId && data.mode !== "filtered") {
+        window.fluidRwaTrackEvent?.("vendor_intro_submit", {
+          form_type: "project",
+          form_variant: "vendor_comparison",
+          request_source: "vendor-comparison-tool",
+          submission_id: data.requestId
+        });
+      }
       try {
         window.localStorage.setItem(accessStorageKey, JSON.stringify({ email: leadForm.email, method: "email", unlockedAt: Date.now() }));
       } catch {

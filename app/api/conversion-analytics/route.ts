@@ -20,6 +20,7 @@ type LeadRow = {
 };
 
 const excludedBuyerSources = new Set([
+  "investor-interest",
   "contact-general",
   "contact-vendor",
   "submit-project-listing",
@@ -190,6 +191,9 @@ export async function GET(request: NextRequest) {
   const currentVendorApplications = vendorApplications.filter((row) => new Date(clean(row.created_at)) >= currentStart);
   const previousVendorApplications = vendorApplications.filter((row) => new Date(clean(row.created_at)) < currentStart);
   const currentVendorEnquiries = usableRows.filter((row) => isVendorEnquiry(row) && new Date(clean(row.created_at)) >= currentStart);
+  const investorInterests = usableRows.filter((row) => clean(row.request_source).toLowerCase() === "investor-interest" && clean(row.created_at));
+  const currentInvestorInterests = investorInterests.filter((row) => new Date(clean(row.created_at)) >= currentStart);
+  const previousInvestorInterests = investorInterests.filter((row) => new Date(clean(row.created_at)) < currentStart);
   const buyerMetadata = usableRows
     .filter((row) => !isVendorEnquiry(row))
     .filter((row) => isBuyerSource(row.request_source))
@@ -280,7 +284,7 @@ export async function GET(request: NextRequest) {
       id: row.id,
       createdAt: row.created_at,
       company: clean(row.company_name) || clean(row.vendor_name) || "Company not recorded",
-      type: isVendorApplication(row) ? "Vendor application" : isVendorEnquiry(row) ? "Vendor enquiry" : isBuyerSource(row.request_source) ? "Buyer enquiry" : "General enquiry",
+      type: clean(row.request_source).toLowerCase() === "investor-interest" ? "Investor interest" : isVendorApplication(row) ? "Vendor application" : isVendorEnquiry(row) ? "Vendor enquiry" : isBuyerSource(row.request_source) ? "Buyer enquiry" : "General enquiry",
       status: clean(row.status) || "new",
       originPath: classify(row).originPath,
       source: sourceLabel(clean(row.request_source)),
@@ -304,6 +308,10 @@ export async function GET(request: NextRequest) {
     vendorEnquiries: {
       submissions: currentVendorEnquiries.length,
       qualifiedOrLater: qualificationCount(currentVendorEnquiries)
+    },
+    investorInterests: {
+      submissions: currentInvestorInterests.length,
+      previousSubmissions: previousInvestorInterests.length
     },
     daily,
     profiles,
