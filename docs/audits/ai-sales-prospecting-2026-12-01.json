@@ -1,0 +1,28 @@
+{
+  "article": "reply-vs-aisdr-vs-regie-ai-sales-prospecting",
+  "checkedDate": "2026-12-01",
+  "evidenceType": "Official public product and help documentation, not authenticated product testing",
+  "scope": { "reply": "Jason AI SDR web application", "aisdr": "AiSDR and Ami", "regie": "RegieGO; do not transfer claims to RegieOne" },
+  "sources": [
+    { "url": "https://support.reply.io/hc/reply-help-center/articles/approval-mode", "supports": "All versus first-step approval; unnoted LinkedIn connection exception; deletion removes sequence enrollment", "sourceUpdated": "2026-11-05" },
+    { "url": "https://support.reply.io/hc/reply-help-center/articles/reply-handling", "supports": "Auto, Draft, Stop & notify; Mixed configuration; matching-question dependence", "sourceUpdated": "2026-11-12" },
+    { "url": "https://how.reply.io/capabilities/integrations/", "supports": "Native CRM connectors; cycle-based record synchronization and connector-specific omissions" },
+    { "url": "https://how.reply.io/migration/crm-sequences/", "supports": "CRM exclusions need deliberate migration; cadence logic is distinct from contact sync" },
+    { "url": "https://help.aisdr.com/articles/1273885247-how-can-i-approve-the-sequence-messages-before-they-get-sent", "supports": "Sample and structure review; final individual messages personalized at sending" },
+    { "url": "https://help.aisdr.com/articles/6019842681-meet-ami-your-ai-gtm-engineer", "supports": "Campaign automation and co-pilot reply review; exact enforcement remains a buyer demonstration question" },
+    { "url": "https://help.aisdr.com/articles/6434591330-why-did-aisdr-contact-a-lead-i-wanted-to-exclude", "supports": "Exact-address versus domain exclusions; before-step checks; CRM propagation delay" },
+    { "url": "https://help.aisdr.com/articles/9463370733-connecting-aisdr-to-a-crm-we-don-t-natively-integrate-with", "supports": "Native HubSpot/Salesforce; unsupported CRM, API, webhook, connector and export limits" },
+    { "url": "https://help.aisdr.com/articles/3655471137-salesforce-aisdr-integration", "supports": "Salesforce report imports and object-specific configuration" },
+    { "url": "https://regie.ai/", "supports": "Current RegieGO positioning and separate RegieOne login" },
+    { "url": "https://regie.ai/platform/enrichment", "supports": "Waterfall enrichment and provenance" },
+    { "url": "https://regie.ai/platform/research", "supports": "Dated sourced account signals, reviewed messages and LinkedIn draft-only boundary" },
+    { "url": "https://regie.ai/integrations", "supports": "Built-in CRM; one external CRM per workspace; optional write-back" },
+    { "url": "https://regie.ai/dialer", "supports": "Seller calling tools, not a demonstrated autonomous voice representative" }
+  ],
+  "notEstablished": ["Independent deliverability", "Conversion uplift", "Data accuracy benchmark", "Qualified meeting performance", "Universal ranking", "Search volume or citation demand for this exact comparison"],
+  "image": {
+    "method": "Built-in image generation, then Sharp WebP compression",
+    "path": "public/assets/blog-thumbnails/reply-aisdr-regie-ai-sales-prospecting.webp",
+    "prompt": "Wide premium editorial illustration for FluidRWA: three translucent glass research channels carry account dossiers through a human-operated approval checkpoint toward meeting calendars. Architectural glass, cobalt and turquoise with restrained yellow accents, bright neutral studio, dimensional objects, safe crop margins. No text, logos, robots or generic dashboard bars."
+  }
+}
