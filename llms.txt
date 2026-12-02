@@ -363,6 +363,7 @@ FluidRWA exists because finding a Web3 vendor is not easy. It gives teams a simp
 - Sumsub vs Persona vs Socure vs Chainalysis: KYC and AML Comparison: https://www.fluidrwa.com/blog/sumsub-vs-persona-vs-chainalysis-kyc-aml-providers
 - Top 10 RWA Tokenization Platforms & Companies for 2026: https://www.fluidrwa.com/blog/top-tokenization-companies-2026
 - Reply.io vs AiSDR vs Regie.ai: AI Sales Prospecting Tools for B2B Teams: https://www.fluidrwa.com/blog/reply-vs-aisdr-vs-regie-ai-sales-prospecting
+- Conduit vs Borderless.xyz vs Mural: Stablecoin Payout APIs for B2B Payments: https://www.fluidrwa.com/blog/conduit-vs-borderless-vs-mural-stablecoin-payout-apis
 
 ## Core vendor categories
 

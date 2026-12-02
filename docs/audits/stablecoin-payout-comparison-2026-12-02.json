@@ -1,0 +1,33 @@
+{
+  "slug": "conduit-vs-borderless-vs-mural-stablecoin-payout-apis",
+  "checkedDate": "2026-12-02",
+  "method": "Official public documentation review. No authenticated sandbox or production payment tests.",
+  "scope": ["Conduit payments API v2 at docs.conduit.financial, not Conduit rollups", "Borderless.xyz orchestration network, not similarly named payment businesses", "Mural payout API and account infrastructure"],
+  "sources": [
+    { "url": "https://docs.conduit.financial/introduction", "supports": "Application-based onboarding and capability setup" },
+    { "url": "https://docs.conduit.financial/guides/offramp", "supports": "Conversion order and chained payout are separate resources" },
+    { "url": "https://docs.conduit.financial/guides/money-movement-lifecycle", "supports": "Available balances, payment state transitions and late bank returns" },
+    { "url": "https://docs.conduit.financial/webhooks", "supports": "Signature verification, event deduplication and delivery recovery" },
+    { "url": "https://docs.conduit.financial/guides/quote-before-you-order", "supports": "Quote before conversion or payout" },
+    { "url": "https://docs.conduit.financial/sandbox/quickstart", "supports": "Simulated development flow, not production settlement proof" },
+    { "url": "https://docs.borderless.xyz/docs/withdrawals-1", "supports": "Identity-linked recipient instructions, withdrawal order and direct PFI funding" },
+    { "url": "https://docs.borderless.xyz/docs/withdrawals-payouts.md", "supports": "Separate existing-PFI-fiat-balance withdrawal, not a universal requirement to send stablecoins" },
+    { "url": "https://docs.borderless.xyz/api-reference/transaction-withdrawals/create-a-new-withdrawal-transaction.md", "supports": "Unexpired executable quote redemption uses the locked exchange terms" },
+    { "url": "https://docs.borderless.xyz/api-reference/transaction-withdrawals/create-executable-withdrawal-quote.md", "supports": "Executable POST quote with quoteId and expiry, distinct from indicative GET quotes" },
+    { "url": "https://docs.borderless.xyz/platform-guides/routing.md", "supports": "Provider configuration changes affect new transactions, not in-flight failover" },
+    { "url": "https://docs.borderless.xyz/docs/refunds.md", "supports": "Provider-dependent return capabilities and destinations" },
+    { "url": "https://docs.borderless.xyz/api-reference/idempotency", "supports": "Idempotency key guidance; not proof of universal exactly-once execution" },
+    { "url": "https://developers.muralpay.com/docs/create-a-payout-request", "supports": "Create then execute, request statusV2 versus individual fiat payout delivery" },
+    { "url": "https://developers.muralpay.com/docs/refunds", "supports": "Automatic source-Account return, individual refund states while parent remains executed" },
+    { "url": "https://developers.muralpay.com/docs/idempotency", "supports": "Supported payout mutations, replay and finite key lifetime" },
+    { "url": "https://developers.muralpay.com/docs/api-versioning", "supports": "Dated API versions and pinned webhook version; latest is beta", "releaseVersionObserved": "2026-11-01" },
+    { "url": "https://developers.muralpay.com/docs/mural-webhooks", "supports": "Explicit webhook activation, authenticity and delivery handling" },
+    { "url": "https://developers.muralpay.com/docs/sandbox-environment", "supports": "Sandbox scope distinct from real beneficiary credit" }
+  ],
+  "unknowns": ["Contracted corridor approval", "Customer-specific capability activation", "Production settlement times", "Independent reliability or conversion benchmarks", "Private commercial terms"],
+  "image": {
+    "method": "Built-in image generation with Sharp compression",
+    "path": "public/assets/blog-thumbnails/conduit-borderless-mural-stablecoin-payouts.webp",
+    "prompt": "Premium miniature architectural payment clearing house in glass, cobalt and turquoise: three bridges carry token discs from a digital vault to local banks, inspected manifest in the center and a separate amber return track. Bright professional studio; no text, logos, charts, globes or robots; 16:9 with safe crop margins."
+  }
+}
