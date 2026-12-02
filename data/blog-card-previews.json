@@ -1,4 +1,8 @@
 {
+  "privy-vs-para-vs-crossmint-wallet-recovery-control": {
+    "src": "/assets/blog-thumbnails/privy-para-crossmint-wallet-recovery.webp",
+    "alt": "FluidRWA: Privy vs Para vs Crossmint: Embedded Wallet Recovery, Export and Control. A conceptual glass wallet vault with a cobalt frame, yellow recovery dial, turquoise key module and removable access card."
+  },
   "conduit-vs-borderless-vs-mural-stablecoin-payout-apis": {
     "src": "/assets/blog-thumbnails/conduit-borderless-mural-stablecoin-payouts.webp",
     "alt": "FluidRWA: Conduit vs Borderless.xyz vs Mural: Stablecoin Payout APIs for B2B Payments. Glass payment routes connect a digital vault to local banks, with a separate return track."

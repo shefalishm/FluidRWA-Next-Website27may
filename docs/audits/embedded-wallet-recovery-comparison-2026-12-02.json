@@ -1,0 +1,105 @@
+{
+  "slug": "privy-vs-para-vs-crossmint-wallet-recovery-control",
+  "checkedDate": "2026-12-02",
+  "method": "Official public documentation review by parent and research assistants; no authenticated wallet tests or measured production outcomes.",
+  "scope": [
+    "Privy current TEE embedded wallets and configured owners; distinguish older device-based architecture",
+    "Para v3; distinguish session transfer, private key export and pre-generation",
+    "Crossmint current programmable wallets; distinguish signer export from smart-account portability and legacy NFT transfers"
+  ],
+  "unknowns": [
+    "Customer-specific configuration and service agreement",
+    "Exact SDK and wallet generation in a buyer deployment",
+    "Production recovery success and outage behavior",
+    "Independent security testing and legal custody classification"
+  ],
+  "importantDistinctions": [
+    "Recovery does not necessarily revoke existing access",
+    "Key export is not account or asset migration",
+    "Documentation availability is not proof a buyer configuration works",
+    "Review date is not a vendor publication or update date"
+  ],
+  "sources": [
+    {
+      "url": "https://docs.privy.io/security/security-faqs",
+      "supports": "Current TEE architecture, defaults and delegated authority"
+    },
+    {
+      "url": "https://docs.privy.io/security/wallet-infrastructure/policy-and-controls",
+      "supports": "Wallet owners, authorization quorum and enclave policy enforcement"
+    },
+    {
+      "url": "https://docs.privy.io/wallets/wallets/export",
+      "supports": "Owner authorization, DENY policy and smart-wallet signer export"
+    },
+    {
+      "url": "https://www.privy.io/user-help-center",
+      "supports": "Lost primary authentication access is not manually restored by Privy"
+    },
+    {
+      "url": "https://docs.privy.io/authentication/user-authentication/mfa/verify/overview",
+      "supports": "MFA requirements for recovery, signing and export"
+    },
+    {
+      "url": "https://docs.getpara.com/v3/concepts/key-management",
+      "supports": "2-of-2 MPC and enclave-held User Share default"
+    },
+    {
+      "url": "https://docs.getpara.com/v3/concepts/security",
+      "supports": "Recovery secret, delay and Backup Kit distinction"
+    },
+    {
+      "url": "https://docs.getpara.com/v3/react/guides/customization/export-private-key",
+      "supports": "Private-key export eligibility"
+    },
+    {
+      "url": "https://docs.getpara.com/v3/react/guides/sessions-transfer",
+      "supports": "Signer data included by default in session export"
+    },
+    {
+      "url": "https://docs.getpara.com/v3/concepts/permissions",
+      "supports": "Standing permissions, delegation and defaults"
+    },
+    {
+      "url": "https://docs.getpara.com/v3/rest/overview",
+      "supports": "Project control before wallet claim"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/architecture.md",
+      "supports": "Smart accounts separate from operational signers"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/concepts/custody-models.md",
+      "supports": "Recovery authority can transact and change signers"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/concepts/recovery",
+      "supports": "Alternative recovery methods and quorum"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/guides/recovery/wallet-recovery",
+      "supports": "Recovery adds signer without revoking old signer"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/guides/recovery/manage-recovery-methods",
+      "supports": "Chain-specific recovery revocation and minimum method"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/guides/signers/remove-signer",
+      "supports": "Separate removal action"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/guides/signers/scopes.md",
+      "supports": "Scoped token spending and unscoped default"
+    },
+    {
+      "url": "https://docs.crossmint.com/wallets/guides/export-private-key",
+      "supports": "Email and phone signer key export only"
+    }
+  ],
+  "image": {
+    "method": "Built-in image generation; Sharp resizing and WebP compression",
+    "path": "public/assets/blog-thumbnails/privy-para-crossmint-wallet-recovery.webp",
+    "prompt": "Use case: stylized-concept. Asset: sophisticated editorial thumbnail for FluidRWA buyer guide about embedded wallet recovery, key export and control. Create a premium 3D studio still life on a bright cool white surface: a large transparent glass wallet-shaped vault with a vivid cobalt internal frame, a turquoise detachable key module and a yellow mechanical recovery dial. Three clearly distinct tangible mechanisms, elegant precision engineering, layered transparent crystal with crisp edges and realistic refracted shadows. Show a removable small glass access card beside the wallet, suggesting changed access without depicting a real protocol. Bold colorful focal objects, immaculate professional art direction, wide 16:9 composition with all objects comfortably inside frame. No text, no letters, no logos, no coins, no fake app dashboard, no bokeh, no gradient orbs. Conceptual illustration, not a technical architecture diagram."
+  }
+}
