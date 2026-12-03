@@ -365,6 +365,9 @@ FluidRWA exists because finding a Web3 vendor is not easy. It gives teams a simp
 - Reply.io vs AiSDR vs Regie.ai: AI Sales Prospecting Tools for B2B Teams: https://www.fluidrwa.com/blog/reply-vs-aisdr-vs-regie-ai-sales-prospecting
 - Conduit vs Borderless.xyz vs Mural: Stablecoin Payout APIs for B2B Payments: https://www.fluidrwa.com/blog/conduit-vs-borderless-vs-mural-stablecoin-payout-apis
 - Privy vs Para vs Crossmint: Embedded Wallet Recovery, Export and Control: https://www.fluidrwa.com/blog/privy-vs-para-vs-crossmint-wallet-recovery-control
+- Coinbase x402 vs Stripe Machine Payments: Accepting Payments From AI Agents: https://www.fluidrwa.com/blog/coinbase-x402-vs-stripe-machine-payments
+- Smartlead vs lemlist vs Saleshandy: Outbound Sales Tools for B2B Teams: https://www.fluidrwa.com/blog/smartlead-vs-lemlist-vs-saleshandy-outbound-sales
+- Stablecoin Payment Refunds: Overpayments, Late Payments and Exchange-Wallet Risks: https://www.fluidrwa.com/blog/stablecoin-payment-refunds-overpayments-exchange-wallets
 
 ## Core vendor categories
 

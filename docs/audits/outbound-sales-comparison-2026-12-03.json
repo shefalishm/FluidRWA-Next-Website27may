@@ -1,0 +1,255 @@
+{
+  "date": "2026-12-03",
+  "article": "content/blog/smartlead-vs-lemlist-vs-saleshandy-outbound-sales.md",
+  "title": "Smartlead vs lemlist vs Saleshandy: Outbound Sales Tools for B2B Teams",
+  "bodyWordCount": 3288,
+  "wordCountMethod": "Body only, excluding frontmatter and its eight FAQs; includes human-readable headings and table cells; replaces Markdown links with labels and excludes separator tokens.",
+  "researchMethod": "Official primary product documentation and platform-owner guidance were opened and read. Search snippets alone were not accepted as evidence. Source availability is not verification of actual product behavior, account entitlements, integration reliability or permission enforcement.",
+  "realApiTestsPerformed": false,
+  "liveOutreachPerformed": false,
+  "productAccountsTested": false,
+  "inboxPlacementTestsPerformed": false,
+  "customerPermissionTestsPerformed": false,
+  "benchmarksInvented": false,
+  "scenario": "Fictional B2B reconciliation-software team with a sales operations owner, two sellers and an agency. No customer deployment, conversion forecast or measured result is represented.",
+  "sourceBudgetReview": {
+    "maximumDerivedWordsPerSourcePage": 200,
+    "coverage": "Body, decision and acceptance tables, frontmatter FAQs, repeated claims and source-title mentions considered together. Each source has a short, bounded factual treatment. Buyer recommendations, fictional scenario and proposed tests are original analysis rather than vendor performance claims.",
+    "result": "Reviewed for the 200-word per-page ceiling; majority original buyer analysis. Conservative per-page allocation ceilings below are editorial budgeting estimates, not automated plagiarism measurements."
+  },
+  "sources": [
+    {
+      "url": "https://helpcenter.smartlead.ai/en/articles/442-how-to-create-an-email-campaign-in-smartlead-the-new-version",
+      "title": "How To Create an Email Campaign In Smartlead (the new version)",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Automated email, manual tasks that pause until completion, SmartDialer-dependent call queue, campaign fields, sender assignment, scheduling and stop conditions. Includes table and FAQ references.",
+      "derivedWordAllocationCeiling": 150,
+      "unknowns": "Actual subscription entitlement, task execution and sender behavior were not tested. A queue is not a completed call."
+    },
+    {
+      "url": "https://helpcenter.smartlead.ai/en/articles/168-how-to-find-and-filter-replies-in-master-inbox",
+      "title": "How to find and filter replies in Master Inbox",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Plan-dependent reply visibility: Pro and higher near real time; Trial, Base and Popular approximately one to two hours. Separate pre-follow-up mailbox check is attributed to the documentation.",
+      "derivedWordAllocationCeiling": 100,
+      "unknowns": "No observed latency, notification timing or race-condition test. Documentation is not an SLA or benchmark."
+    },
+    {
+      "url": "https://helpcenter.smartlead.ai/en/articles/139-how-to-manage-global-block-list-entries-in-smartlead",
+      "title": "How to manage Global Block List entries in Smartlead",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Email and domain entries, optional client restriction, Base plan exclusion and write-access requirement.",
+      "derivedWordAllocationCeiling": 80,
+      "unknowns": "Queued-action enforcement, import overrides and all integrations were not tested. No universal suppression guarantee is made."
+    },
+    {
+      "url": "https://helpcenter.smartlead.ai/en/articles/92-agency-view-and-client-access",
+      "title": "Agency View & Client Access",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Client campaign and mailbox associations, full or limited permissions and hiding reply categories.",
+      "derivedWordAllocationCeiling": 70,
+      "unknowns": "Client isolation, export permissions and authorization bypass resistance require account-level tests; no security assurance is inferred from the guide."
+    },
+    {
+      "url": "https://helpcenter.smartlead.ai/en/articles/127-how-to-set-up-hubspot-integration-with-smartlead",
+      "title": "How to Set Up HubSpot Integration with Smartlead",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Notes versus email activity, category-triggered deal creation and explicit limitation that the described integration creates in a selected stage rather than moving deals between stages.",
+      "derivedWordAllocationCeiling": 90,
+      "unknowns": "No HubSpot connection, stage transition, duplicate reconciliation or synchronization timing tested. Does not generalize to separate SmartAgents workflows."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/6643849-lemlist-plans-how-to-choose-the-right-one",
+      "title": "lemlist plans: how to choose the right one",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Current Email, Multichannel Expert and Enterprise distinction; email versus added LinkedIn and calling scope; legacy offers are not new-purchase specifications.",
+      "derivedWordAllocationCeiling": 100,
+      "unknowns": "No numerical pricing reproduced. Contract-specific limits, optional channels and entitlements must be confirmed for the purchase."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/4452688-format-custom-variables-correctly?post_type=post",
+      "title": "Format custom variables correctly",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Case-sensitive variables, CSV custom fields and missing-value fallbacks. Exact opened query-bearing URL retained.",
+      "derivedWordAllocationCeiling": 50,
+      "unknowns": "No rendering tests. Mechanics do not establish truthfulness or personalization effectiveness."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/10035229-use-the-lemlist-inbox",
+      "title": "Use the lemlist Inbox",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Conversation history, owner filtering, tasks, status changes and inbox limitation to conversations initially started in lemlist.",
+      "derivedWordAllocationCeiling": 80,
+      "unknowns": "No inbox completeness, external-origin conversation handling or reply-routing test performed."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/16945592-migrate-from-the-legacy-unsubscribe-endpoints-to-the-v2-unsubscribe-api",
+      "title": "Migrate from the legacy unsubscribe endpoints to the v2 unsubscribe API",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Detail/channel unsubscribe versus whole-contact stopping; documented November 1, 2026 legacy route sunset; replacement routes, response formats and webhook changes read directly.",
+      "derivedWordAllocationCeiling": 110,
+      "unknowns": "No legacy or v2 route called. No deployed customer integration migration confirmed. Dates describe documented transition, not a tested service response."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/4954091-fix-campaign-steps-are-failing-or-being-skipped",
+      "title": "Fix: Campaign steps are failing or being skipped",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Failure can skip remaining same-channel steps and advance immediately to an available different channel, ignoring delays; email bounce need not stop non-email activity.",
+      "derivedWordAllocationCeiling": 100,
+      "unknowns": "No failed campaign or actual timing measured. The buyer exercise is proposed, not observed."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/7890626-choose-single-vs-multiple-teams",
+      "title": "Choose single vs multiple teams",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Separate teams have independent campaigns, integrations, billing, duplicate and unsubscribe lists; one team shares campaign visibility and suppression. Includes agency table and FAQ treatment.",
+      "derivedWordAllocationCeiling": 130,
+      "unknowns": "No tenant isolation test. Cross-team suppression propagation is a buyer policy requirement, not an asserted built-in capability."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/10366728-roles-and-permissions-in-enterprise-plan",
+      "title": "Roles and permissions in Enterprise plan",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Custom granular roles are Enterprise functionality, distinct from default roles.",
+      "derivedWordAllocationCeiling": 45,
+      "unknowns": "No permissions configured or tested; no inference that lower tiers include custom roles."
+    },
+    {
+      "url": "https://help.lemlist.com/en/articles/10308771-how-to-configure-the-hubspot-integration-in-lemlist",
+      "title": "How to configure the HubSpot integration in lemlist",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Field direction, user mapping, logs, and documented limitation on CRM propagation of manually adding a lead to the Unsubscribe section versus campaign unsubscribe activity.",
+      "derivedWordAllocationCeiling": 100,
+      "unknowns": "No actual CRM behavior tested; manual suppression propagation is not assumed. Does not claim coverage for every connector version."
+    },
+    {
+      "url": "https://docs.saleshandy.com/en/articles/9453303-multichannel-frequently-asked-questions-f-a-q-s",
+      "title": "Multichannel Frequently Asked Questions (F.A.Q's)",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Manual LinkedIn and calling tasks, prospect variables in notes, pending-task cancellation on finished events, and existing scheduled notes retaining prior content. Includes channel table and FAQ.",
+      "derivedWordAllocationCeiling": 170,
+      "unknowns": "No pending tasks executed or cancelled. This is the documented manual task workflow, not a claim that every Saleshandy offering lacks other capabilities."
+    },
+    {
+      "url": "https://docs.saleshandy.com/en/articles/8052157-set-up-your-merge-tags-custom-merge-tags-and-fallback-text",
+      "title": "Set up your Merge Tags, Custom Merge Tags, and Fallback Text",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Field-level and email-level fallback text; documentation warning that a test email can select random prospect data from an uploaded CSV.",
+      "derivedWordAllocationCeiling": 85,
+      "unknowns": "No render tests. No claim that a single sample validates an entire CSV."
+    },
+    {
+      "url": "https://docs.saleshandy.com/en/articles/9335104-client-permissions-for-agencies-in-saleshandy",
+      "title": "Client Permissions for Agencies in Saleshandy",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Limited role can reply, forward and export sequence reports; cannot export prospects or edit sequence details. Limited is not described as read-only.",
+      "derivedWordAllocationCeiling": 90,
+      "unknowns": "No real client login, authorization enforcement or export test. Document sections contain some inconsistent outcome-visibility descriptions, which are not relied upon."
+    },
+    {
+      "url": "https://docs.saleshandy.com/en/articles/10278099-exclusion-list-for-unified-inbox",
+      "title": "Exclusion List for Unified Inbox",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Excludes senders/domains from Unified Inbox tracking. Does not establish outbound suppression; includes decision table and FAQ.",
+      "derivedWordAllocationCeiling": 100,
+      "unknowns": "Future sending eligibility not tested. The inbox control is not substituted for unsubscribe handling."
+    },
+    {
+      "url": "https://docs.saleshandy.com/en/articles/8424532-how-to-unsubscribe-prospect-based-on-the-outcomes-interested-not-interested-meeting-booked-auto-response-closed-not-now-do-not-contact",
+      "title": "How to Unsubscribe Prospect based on the Outcomes (Interested, Not Interested, Meeting Booked, Auto Response, Closed, Not Now, Do not Contact)?",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Filter by outcome, select prospects and apply Unsubscribe explicitly. Public body uses a shortened recognizable source title.",
+      "derivedWordAllocationCeiling": 65,
+      "unknowns": "No assertion that applying an outcome alone always suppresses future outreach. Cross-sequence or cross-workspace enforcement not tested."
+    },
+    {
+      "url": "https://docs.saleshandy.com/en/articles/8644260-hubspot-integration",
+      "title": "Hubspot Integration",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Selectable triggers/actions and requirement to create or update an associated contact or deal before logging notes/email activity. Read explanatory text rather than treating adjacent table columns as fixed mappings.",
+      "derivedWordAllocationCeiling": 65,
+      "unknowns": "No connector configured, duplicate behavior measured or sync cadence established."
+    },
+    {
+      "url": "https://www.linkedin.com/help/linkedin/answer/a1341543",
+      "title": "Automated activity on LinkedIn",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Platform-owner prohibition on third-party software/extensions scraping, modifying appearance or automating website activity. Vendor feature availability does not establish LinkedIn permission. Includes FAQ.",
+      "derivedWordAllocationCeiling": 150,
+      "unknowns": "No vendor-specific permission, partnership, exemption or account enforcement outcome established. No legal interpretation of platform policy is offered."
+    },
+    {
+      "url": "https://support.google.com/mail/answer/81126",
+      "title": "Email sender guidelines",
+      "checkedDate": "2026-12-03",
+      "openedAndRead": true,
+      "claimScope": "Personal Gmail recipient scope; authentication and stronger bulk requirements; relevant one-click unsubscribe requirement; advice against purchased lists and unsolicited messages; no guarantee providers pass spam filters; third-party opens not verifiable. Includes FAQ treatment of opens and delivery.",
+      "derivedWordAllocationCeiling": 195,
+      "unknowns": "No vendor inbox delivery measured, no authentication audit and no generalization of personal Gmail rules to every recipient service. No warmup guarantee inferred."
+    }
+  ],
+  "materialScopeWarnings": [
+    "Smartlead reply visibility differs by plan; the documented pre-follow-up reply check is separate from seller notification or inbox latency.",
+    "lemlist's documented legacy unsubscribe API sunset was November 1, 2026; no route was called and no customer migration was inspected.",
+    "Saleshandy's reviewed LinkedIn and calling workflow uses manual tasks. Its inbox exclusion control is not proof of outbound suppression.",
+    "Agency role descriptions and workspace visibility are not independently tested isolation guarantees. Saleshandy's limited role can still reply and forward.",
+    "LinkedIn product functionality does not establish platform permission. No vendor-specific permission conclusion or legal interpretation is made.",
+    "A 30-day small-sample qualified-reply pilot is a proposed operational evaluation, not a statistically established conversion ranking."
+  ],
+  "excludedEvidence": [
+    "Competitor comparison listicles and vendor performance claims were not used as evidence.",
+    "Apple Mail Privacy Protection searches were explored, but relevant opens returned errors; no Apple-specific claim or URL appears in the article. A mistakenly opened unrelated Apple local-network page was not used."
+  ],
+  "editorialChecks": {
+    "bodyWordRange": "3200-3600",
+    "faqCount": 8,
+    "faqLocation": "Frontmatter only; no duplicate body FAQ",
+    "externalVendorHyperlinksInBody": false,
+    "numericalPricing": false,
+    "emDashes": false,
+    "sourceTitlesNearClaims": true,
+    "sourceReferences": "21 exact checked URLs, pipe-separated in frontmatter",
+    "sourceReviewDateNotPageRevisionDate": true,
+    "majorityOriginalBuyerAnalysis": true,
+    "primaryCta": "/submit-requirement?source=blog-shortlist&topic=outbound-sales-tools&article=smartlead-vs-lemlist-vs-saleshandy-outbound-sales",
+    "secondaryCategory": "/vendors/ai-crm-revops-tools",
+    "secondaryCategoryEvidence": "Existing vendors/ai-crm-revops-tools/index.html inspected through repository search; file existence separately checked. No live endpoint test claimed.",
+    "thumbnail": "/assets/blog-thumbnails/smartlead-lemlist-saleshandy-outbound-sales.webp",
+    "thumbnailVisuallyInspected": true,
+    "parentImageAltPreserved": true,
+    "lastInstruction": "Parent changed only imageAlt to match actual artwork. Article left untouched after instruction; only this audit completed."
+  },
+  "changeScope": {
+    "assignedFilesOnly": [
+      "content/blog/smartlead-vs-lemlist-vs-saleshandy-outbound-sales.md",
+      "docs/audits/outbound-sales-comparison-2026-12-03.json"
+    ],
+    "generationRun": false,
+    "indexOrSharedFilesEdited": false,
+    "assetsEditedOrGenerated": false,
+    "commitCreated": false,
+    "pushPerformed": false,
+    "deploymentPerformed": false,
+    "concurrentChanges": "Other parent/assistant article and asset changes appeared during work and were left untouched."
+  }
+}

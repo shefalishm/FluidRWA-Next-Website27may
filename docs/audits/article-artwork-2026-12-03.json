@@ -1,0 +1,18 @@
+{
+  "method": "Built-in image generation, resized and compressed with Sharp",
+  "createdDate": "2026-12-03",
+  "images": [
+    {
+      "path": "public/assets/blog-thumbnails/smartlead-lemlist-saleshandy-outbound-sales.webp",
+      "prompt": "Use case: stylized-concept. Asset type: premium FluidRWA editorial article thumbnail for comparing outbound sales tools. Create a striking 3D physical mail sorting studio: three sculptural transparent glass message channels lead into a large central cobalt-blue and teal conversation tray with neatly stacked blank reply envelopes, one yellow envelope paused at a polished human-approval lever. Bright white architectural tabletop, crisp glass edges, chrome details, controlled realistic studio shadows, strong vivid colors and clear subject, sophisticated innovative finance-and-AI publication aesthetic. Wide 16:9 composition with safe margins. Conceptual scene, not a product interface or literal architecture. No text, letters, numbers, logos, gradients or decorative orbs; no repeated generic dashboard icon."
+    },
+    {
+      "path": "public/assets/blog-thumbnails/stablecoin-payment-refunds.webp",
+      "prompt": "Use case: stylized-concept. Asset type: premium FluidRWA editorial thumbnail about stablecoin refunds and exchange-wallet risks. Create a sophisticated physical miniature payment routing installation: a clear crystal outbound track with teal token discs reaches a cobalt exchange vault with many slim interior slots; a distinct curved yellow return track brings one disc to a secure glass verification tray instead of blindly to a pooled vault. A small transparent receipt card and magnifying lens sit beside the route. Conceptual visual metaphor, not a literal technical diagram. Bright white studio, crisp crafted crystal, vivid cobalt teal yellow, realistic reflections and polished metal. Wide 16:9, strong clean focal subject with generous safe crop margins. No text or numbers, no logos, no cryptocurrency symbols, no gradients, no generic dashboard, no decorative orbs."
+    },
+    {
+      "path": "public/assets/blog-thumbnails/coinbase-x402-stripe-machine-payments.webp",
+      "prompt": "Use case: stylized-concept. Asset type: FluidRWA editorial thumbnail about accepting payments from AI agents for API access. Create an elegant premium 3D robotic precision hand made of brushed silver with a teal wrist, inserting a transparent yellow authorization card into a sculptural cobalt glass service terminal. The terminal releases a tiny luminous clear data prism into a receipt tray; beside it rests a clean blank crystal receipt. Tangible studio still life, white gallery-like backdrop, bold cobalt and turquoise with yellow accent, crisp physical reflections and refined materials. Wide 16:9, all main objects inside safe crop margins, clear silhouette, professional sophisticated innovative image. Conceptual metaphor not a real payment terminal or vendor product. No text, letters, numbers, logos, coin symbols, price tags, dashboards, gradients, bokeh or decorative orbs."
+    }
+  ]
+}

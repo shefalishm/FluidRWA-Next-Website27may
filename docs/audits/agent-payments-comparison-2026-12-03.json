@@ -1,0 +1,72 @@
+{
+  "slug": "coinbase-x402-vs-stripe-machine-payments",
+  "checkedDate": "2026-12-03",
+  "method": "Official documentation review; no authenticated API calls, real payment tests or performance benchmarks.",
+  "scope": [
+    "Coinbase CDP hosted x402 facilitator and seller configuration",
+    "Stripe machine payments: x402 and MPP; distinguish protocol from implementation",
+    "Stripe x402 documented Base and preview API flow; MPP method and eligibility boundaries"
+  ],
+  "sources": [
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/welcome",
+      "supports": "Seller-controlled receipt addresses"
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/how-it-works",
+      "supports": "Payment verification, work and settlement as separate steps"
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/seller/facilitator",
+      "supports": "Hosted validation, screening, settlement and network/scheme support"
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/seller/production-configuration",
+      "supports": "Exact, upto and batch-settlement; environment and route scope"
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/x402/seller/get-discovered",
+      "supports": "Bazaar metadata"
+    },
+    {
+      "url": "https://docs.cdp.coinbase.com/api-reference/v2/rest-api/x402-facilitator/get-supported-payment-schemes-and-networks",
+      "supports": "Runtime supported network/scheme lookup"
+    },
+    {
+      "url": "https://docs.stripe.com/payments/machine",
+      "supports": "MPP and x402, Stripe balance settlement and availability"
+    },
+    {
+      "url": "https://docs.stripe.com/payments/machine/x402",
+      "supports": "CDP mainnet facilitator, Base deposit address and transaction_verification preview API"
+    },
+    {
+      "url": "https://docs.stripe.com/payments/machine/mpp",
+      "supports": "MPP profile and credential/receipt flow"
+    },
+    {
+      "url": "https://docs.stripe.com/payments/machine/mpp/sessions",
+      "supports": "Tempo escrow, atomic storage, receipt distinction and settlement precision"
+    },
+    {
+      "url": "https://docs.stripe.com/agentic-commerce/concepts/shared-payment-tokens.md?agent-seller=seller",
+      "supports": "Scoped grants, expiry and deactivation"
+    },
+    {
+      "url": "https://docs.stripe.com/refunds",
+      "supports": "Partial refunds and aggregate original charge limit"
+    }
+  ],
+  "unknowns": [
+    "Account-specific approval and contractual eligibility",
+    "Measured production service and payment success",
+    "Payment demand from real agents",
+    "Buyer-specific compliance obligations"
+  ],
+  "distinctions": [
+    "Accessible source is not independent verification of runtime behavior",
+    "Review date does not imply each vendor page updated on that date",
+    "No numerical vendor pricing published",
+    "Stripe supports x402; comparison is not a claim of separate incompatible protocols"
+  ]
+}

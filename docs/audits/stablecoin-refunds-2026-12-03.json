@@ -1,0 +1,121 @@
+{
+  "date": "2026-12-03",
+  "article": "content/blog/stablecoin-payment-refunds-overpayments-exchange-wallets.md",
+  "slug": "stablecoin-payment-refunds-overpayments-exchange-wallets",
+  "researchMethod": "Opened and read official primary documentation pages. Documentation establishes described product behavior only. Page availability is not verification of account eligibility, enabled configuration, API behavior, payout completion or customer credit.",
+  "noRealAPITests": true,
+  "testsPerformed": {
+    "realPayments": false,
+    "refundAPIs": false,
+    "exchangeCreditOrRecovery": false,
+    "providerSandbox": false,
+    "acceptanceExercises": "Proposed buyer checks only; no claimed execution or measured results."
+  },
+  "sourceURLs": [
+    "https://docs.bvnk.com/bvnk/use-cases/stablecoin-payments-for-platforms/auto-refund-payments/",
+    "https://docs.bvnk.com/bvnk/use-cases/stablecoin-payments-for-platforms/auto-refund-to-source-address/",
+    "https://docs.bvnk.com/bvnk/references/currencies/",
+    "https://docs.stripe.com/payments/stablecoin-payments",
+    "https://docs.stripe.com/refunds"
+  ],
+  "sources": [
+    {
+      "title": "BVNK: Refund Payments",
+      "url": "https://docs.bvnk.com/bvnk/use-cases/stablecoin-payments-for-platforms/auto-refund-payments/",
+      "openedAndRead": true,
+      "displayedUpdatedDate": "2026-11-19",
+      "claimScope": "Enabled merchant payment exception flow using a payout link. Customer supplies a preferred address and accepts the payout less fees. Overpayment completes the sale and holds excess; underpayment and late-payment receipts are held and unsuccessful for merchant fulfillment. Refund options require Merchant Support or Integration Manager enablement. Default unclaimed refund expiry is three months; funds then move to merchant MID wallet. Refund is a separate payout object.",
+      "boundaries": "Not general authorization to refund any completed purchase, change an already submitted address or recover wrong-network transfers. Examples and event spelling/sequences require implementation-specific mapping.",
+      "derivedWordReview": "Direct source paragraph: 78 whitespace words. Conservative allocation including related expiry discussion, table and repeated concepts: under 200. No direct quotation."
+    },
+    {
+      "title": "BVNK: Auto-refund to source address",
+      "url": "https://docs.bvnk.com/bvnk/use-cases/stablecoin-payments-for-platforms/auto-refund-to-source-address/",
+      "openedAndRead": true,
+      "displayedUpdatedDate": "2026-11-19",
+      "claimScope": "Requires account-manager enablement; independently configured exception types per wallet. Listed currencies: ETH, USDT, USDC, BNB, PYUSD, XRP, SOL, POL, TRX. Excludes BTC and other UTXO currencies, which use standard payout links. Exchange-origin returns reach pooled accounts, with refund transaction hash needed for an exchange claim. Separate exception and refund events are illustrated.",
+      "boundaries": "No guarantee of exchange attribution, customer credit, recovery time or every-chain support. Self-hosted immediacy wording was not adopted as a merchant timing promise. Page-level currency list is not a network-by-network enablement matrix.",
+      "derivedWordReview": "Direct currency/enablement/exchange paragraph: 74 words; event paragraph: 25; FAQ3: 34; FAQ4: 18. Combined 151 before limited opening repetition. Conservative source-derived allocation remains below 200. Scenario, receipt design and merchant controls are original illustrative analysis, not provider-reported workflow results. No direct quotation."
+    },
+    {
+      "title": "BVNK: Currencies",
+      "url": "https://docs.bvnk.com/bvnk/references/currencies/",
+      "openedAndRead": true,
+      "displayedUpdatedDate": "2026-11-27",
+      "claimScope": "Asset/network and jurisdiction-specific availability; USDC examples include Ethereum, Base, Polygon and Solana. Relevant USDT tables include Ethereum, Polygon, Tron and BINANCE, described in the article as BNB Chain. Wrong-chain recovery is not guaranteed. The page also documents minimum transaction values and precision rules, without numerical thresholds reproduced in the article.",
+      "boundaries": "General deposit/payout coverage does not prove automatic refund-to-source eligibility on that chain or for a merchant entity. No confirmations table was converted to a timing benchmark.",
+      "derivedWordReview": "Direct source paragraph: 56 words. Related network and minimum-payout cautions keep the conservative allocation below 200. No direct quotation."
+    },
+    {
+      "title": "Stripe: Stablecoin payments",
+      "url": "https://docs.stripe.com/payments/stablecoin-payments",
+      "openedAndRead": true,
+      "discoveryURL": "https://docs.stripe.com/crypto/stablecoin-payments",
+      "discoveryRedirect": "https://docs.stripe.com/payments/stablecoin-payments",
+      "claimScope": "Merchant stablecoin payment acceptance, full and partial refund support, refunds in stablecoins to original wallet, local-currency merchant balance settlement, no dispute support. US business support with EU, Hong Kong, Mexico and Switzerland described as private preview.",
+      "boundaries": "Not Stripe on-ramp, arbitrary refund-address selection, or assurance of exchange pooled-account attribution. Inconsistent bank-authentication wording in the disputes paragraph was not repeated. General availability was not extended to preview regions.",
+      "derivedWordReview": "Shared-page budget tightened to fewer than 120 derived words across body, FAQ and tables. Direct source paragraph: 60 words; FAQ5 answer: 20 words. Conservative allocation including question wording and related original-destination repetitions: 115 words. No vendor-derived table rows and no direct quotation. Parent machine-payments article reserves approximately 50 words from this page; combined allocation remains below 200.",
+      "derivedWordAllocation": 115,
+      "sharedPageArticleLimitExclusive": 120
+    },
+    {
+      "title": "Stripe: Refund and cancel payments",
+      "url": "https://docs.stripe.com/refunds",
+      "openedAndRead": true,
+      "claimScope": "General Stripe refund mechanics: multiple refunds up to original charge total; API amount in charge currency smallest unit. Read surrounding method-specific behavior to avoid projecting card mechanics onto stablecoins.",
+      "boundaries": "Card and bank timing, pending-state handling, chargeback examples and fallback processes were not asserted as stablecoin behavior. Business-level manual payments remain outside the provider charge ceiling and require merchant controls.",
+      "derivedWordReview": "Shared-page budget tightened to fewer than 120 derived words across body, FAQ and tables. Direct source paragraph: 49 words. Conservative allocation including related remaining-entitlement concepts: 110 words. No source-derived FAQ or table assertions and no direct quotation. Parent machine-payments article reserves approximately 50 words from this page; combined allocation remains below 200. Original buyer controls are proposed merchant policy, not additional Stripe behavior claims.",
+      "derivedWordAllocation": 110,
+      "sharedPageArticleLimitExclusive": 120
+    }
+  ],
+  "unknowns": [
+    "Actual production merchant eligibility, contracting entity and account/wallet feature enablement.",
+    "Exact token/network/refund-mode matrix for a specific merchant, including regional restrictions.",
+    "Configured event schema, version, authentication mechanism and authoritative event sequence. BVNK guides differ in illustrated sequence and contain a refundIntiated spelling in one table.",
+    "Provider-specific idempotency, query/retry guarantees and supported cancellation or recipient-amendment paths.",
+    "Actual refund deductions, available balance requirements, minimum payout applicability and rounding outcomes for the chosen flow.",
+    "Whether an exchange will attribute any particular returned transfer, evidence it will demand, and the timing or success of customer credit.",
+    "Whether any mistaken network or destination transfer is recoverable. No recovery guarantee is made.",
+    "Applicable commercial, tax and consumer obligations; the article is an operating guide rather than legal advice."
+  ],
+  "originalBuyerAnalysis": [
+    "Merchant routing decision table, distinct entitlements and division of operating authority.",
+    "Fictional Harbor Workshop case, illustrative amounts, detailed receipt and exchange handoff.",
+    "Exception queues, recipient verification, double-refund prevention, partial-refund ledger controls and audit design.",
+    "Eight proposed acceptance exercises and procurement handoff questions."
+  ],
+  "scopeWarnings": [
+    "An onchain refund is a new outgoing transaction, not reversal of the original transfer.",
+    "Return to an exchange pooled account does not establish end-user credit.",
+    "BVNK exception auto-refunds and Stripe commercial refunds are different configured product flows.",
+    "Currency availability cannot establish every-chain refund coverage or merchant enablement.",
+    "Documentation and proposed tests provide no real payment performance or recovery verification."
+  ],
+  "localChecks": {
+    "baseline": "main tracking origin/main; clean at initial inspection",
+    "frontmatterReference": "content/blog/privy-vs-para-vs-crossmint-wallet-recovery-control.md",
+    "editorialGuidance": "AGENTS.md and docs/blog-editorial-voice.md read",
+    "duplicationBoundary": "Read crypto-on-ramp-failures-refunds-pending-orders-webhooks.md; assigned article remains merchant checkout collection/refund operations, not fiat-funded crypto purchase failure handling.",
+    "secondaryCategoryURL": "/vendors/stablecoin-infrastructure-providers",
+    "secondaryCategoryEvidence": "Canonical in vendors/payments-stablecoins/index.html; scripts/lib/stablecoin-category.mjs defines this category URL; next.config.js redirects old payments-stablecoins path to it; app/sitemap.ts references the canonical route.",
+    "image": "/assets/blog-thumbnails/stablecoin-payment-refunds.webp",
+    "imageExists": true,
+    "faqFrontmatterCount": 8,
+    "bodyFAQDuplicate": false,
+    "externalVendorBodyHyperlinks": false,
+    "emDashes": false,
+    "numericalVendorPricing": false,
+    "wordCountMethod": "Readable Markdown body after frontmatter removal; link labels retained, destinations and structural Markdown markers excluded. Body includes decision and receipt tables; excludes frontmatter FAQ.",
+    "readableBodyWords": 3251,
+    "whitespaceBodyWords": 3332,
+    "automatedContentChecks": "Passed body length, eight FAQ questions and answers, date fields, required booleans, sourceReferences/audit URL equality, image existence, no body FAQ section, no external body URLs and no em dashes.",
+    "generationRun": false,
+    "indexOrSharedFileEdits": false,
+    "commitPushDeploy": false,
+    "writeScope": [
+      "content/blog/stablecoin-payment-refunds-overpayments-exchange-wallets.md",
+      "docs/audits/stablecoin-refunds-2026-12-03.json"
+    ]
+  }
+}
