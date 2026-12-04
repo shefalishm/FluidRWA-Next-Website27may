@@ -1,0 +1,31 @@
+{
+  "method": "Built-in image generation with Sharp resize and WebP compression",
+  "date": "2026-12-04",
+  "assets": [
+    {
+      "path": "public/assets/blog-thumbnails/clay-fullenrich-prospeo-lead-enrichment.webp",
+      "sourceMirror": "assets/blog-thumbnails/clay-fullenrich-prospeo-lead-enrichment.webp",
+      "prompt": "Use case: stylized-concept. Premium FluidRWA editorial thumbnail for a B2B lead enrichment and data quality comparison. Sophisticated physical identity-matching laboratory: blank transparent contact cards pass through three sculptural optical filters, with one incomplete card held beside a precision magnifying lens and a clean matched card in a cobalt glass tray. No writing on cards. Crisp crystal, teal tinted glass, cobalt structural elements, small lime and yellow accents, brushed metal, bright white architectural studio and realistic controlled shadows. Wide 16:9 composition, all important objects within safe margins, clear bold subject. Conceptual buyer illustration not a literal vendor product or data dashboard. No text, logos, numbers, gradients, decorative orbs or fake UI."
+    },
+    {
+      "path": "public/assets/blog-thumbnails/lindy-relevance-gumloop-sales-workflows.webp",
+      "sourceMirror": "assets/blog-thumbnails/lindy-relevance-gumloop-sales-workflows.webp",
+      "prompt": "Use case: stylized-concept. Premium FluidRWA editorial thumbnail about AI sales workflows and human approvals. A sculptural tabletop workflow made of transparent branching glass rails carrying blank contact cards: a central large polished yellow approval lever chooses between a teal CRM filing tray and a cobalt outgoing-message slot. A small brushed silver mechanical hand hovers above the lever without pressing it, suggesting human review before action. Elegant bright white studio, crisp crystal edges, saturated cobalt and teal, yellow accent, realistic precision materials. Distinct physical composition rather than dashboard screenshots, wide 16:9, safe framing. Conceptual metaphor not vendor interface or technical diagram. No words, numbers, logos, coins, gradients or decorative orbs."
+    },
+    {
+      "path": "public/assets/blog-thumbnails/aiprise-complycube-ondato-kyb.webp",
+      "sourceMirror": "assets/blog-thumbnails/aiprise-complycube-ondato-kyb.webp",
+      "prompt": "Use case: stylized-concept. Premium FluidRWA editorial thumbnail for business verification and beneficial ownership. A striking transparent corporate ownership sculpture: one large cobalt glass company building above branching polished metal links to smaller teal glass company blocks and finally three clear identity cards at the base. A precision magnifying lens reveals one missing connection, with a small yellow document folder awaiting review. Physical tabletop miniature in a bright white studio, bold jewel colors, crisp crystal and brushed metal, professional institutional design. 16:9 wide, centered safe composition. Conceptual illustration not a legal certification or product screenshot. No words, numbers, logos, approval stamps, generic shields, gradients or decorative orbs."
+    },
+    {
+      "path": "public/assets/blog-thumbnails/usdc-usdt-pyusd-business-payments.webp",
+      "sourceMirror": "assets/blog-thumbnails/usdc-usdt-pyusd-business-payments.webp",
+      "prompt": "Use case: stylized-concept. Premium FluidRWA editorial thumbnail about comparing stablecoins for business payments, not an investment ad. Three distinct transparent token medallions standing upright in cobalt, teal and pale gold glass holders on a white architectural table. Each holder connects through a different precision network adapter to one polished bank-payment gate. One separate clear bridging adapter remains visibly detached beside a magnifying lens, emphasizing compatibility checking. No coin logos or letters. Sophisticated bold crystal and brushed metal, controlled realistic light, crisp details, professional institutional aesthetic. Wide 16:9 with safe margins, all primary subjects clearly visible. Conceptual metaphor, not real tokens or infrastructure. No text, prices, numbers, dollar signs, charts, gradients, decorative orbs or fake UI."
+    },
+    {
+      "path": "public/assets/blog-thumbnails/tokenized-fund-redemptions.webp",
+      "sourceMirror": "assets/blog-thumbnails/tokenized-fund-redemptions.webp",
+      "prompt": "Use case: stylized-concept. Premium FluidRWA editorial thumbnail explaining tokenized fund redemption timing. A sculptural transparent glass clock without numerals stands behind an orderly queue of teal fund-share tiles. The queue reaches a yellow mechanical routing gate: one short crystal route ends in a cobalt digital wallet, another longer route passes a clear calendar-like stack of blank sheets to a brushed-silver bank counter. Strong physical composition on a bright white studio tabletop with crisp reflections, vivid teal cobalt yellow, precision-crafted institutional feel. Conceptual editorial metaphor, not a fund promise or technical diagram. Wide 16:9, safe framing, complete main subjects. No text, numbers, logos, currency symbols, return charts, gradients, generic dashboards or decorative orbs."
+    }
+  ]
+}

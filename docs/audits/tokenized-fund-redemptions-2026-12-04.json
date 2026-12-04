@@ -1,0 +1,144 @@
+{
+  "slug": "tokenized-fund-redemptions-cutoffs-queues-cash",
+  "checkedDate": "2026-12-04",
+  "searchMethod": "Web search queries on tokenized fund redemption and Treasury liquidity. This is not a captured Google first-page or AI Overview ranking; no citation replacement is claimed.",
+  "queries": [
+    "tokenized funds redemption settlement cut off liquidity queue guide",
+    "tokenized treasury fund redemption process business day instant liquidity"
+  ],
+  "competitors": [
+    {
+      "url": "https://themigration.org/articles/tokenized-treasury-funds-instant-redemption/",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Issuer-specific stablecoin routes, limits and dated market counts",
+      "addedValue": "Scope routes; omit copied totals and yields; add acceptance-to-usable-funds milestones"
+    },
+    {
+      "url": "https://www.bouncebit.io/blog/how-redemption-liquidity-works-tokenized-treasury-funds",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Instant liquidity layer versus underlying dealing cycle",
+      "addedValue": "Add capacity failure and alternative instruction ownership"
+    },
+    {
+      "url": "https://trust.tokenbank.world/exit-costs",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Cross-product exit conditions, eligibility and unsupported observations",
+      "addedValue": "Focus current primary terms; add investor account and payout evidence"
+    },
+    {
+      "url": "https://tokenbank.world/guides/how-redemption-works",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Primary versus secondary exits, valuation, gates and wrapped tokens",
+      "addedValue": "Add operational calendar and exception checklist"
+    },
+    {
+      "url": "https://guardian.security/blog/tokenized-treasuries-explained/",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Transferability, custody, contract and redemption risks",
+      "addedValue": "Distinguish general model from named product commitment"
+    },
+    {
+      "url": "https://iumlabs.io/research/tokenized-assets-asia",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Usable cash endpoint and jurisdiction-specific dealing comparisons",
+      "addedValue": "Add concrete five-milestone worksheet without adopting unsupported regional claims"
+    },
+    {
+      "url": "https://ketjuresearch.com/answers/how-do-you-cash-out/funds/",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Broad fund cash-out directory including queues and repurchase windows",
+      "addedValue": "Avoid universal cash-out clock and extend questions beyond Treasury examples"
+    },
+    {
+      "url": "https://eco.com/support/en/articles/15254019-how-to-buy-tokenized-t-bills-2026-routes-for-institutions-and-retail",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Access channels, investor eligibility, subscription and redemption",
+      "addedValue": "Add authenticated destination, distributor handoff and evidence duties"
+    },
+    {
+      "url": "https://www.upshift.finance/blog/instant-exit-t-bill-yield",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "After-hours obligation scenario and liquidity buffers",
+      "addedValue": "Use independently sourced OUSG deadline example without copying scenario"
+    },
+    {
+      "url": "https://bitcompare.net/tokenized-treasuries",
+      "inspection": "Opened with web tool and inspected relevant main content; not independently tested",
+      "coverage": "Fund table with source dates, access and exits",
+      "addedValue": "Keep variable investment statistics out; supply route-level decision aid"
+    }
+  ],
+  "scope": "Operating guide, not investment recommendation or legal interpretation; selected fund examples are not exhaustive and do not establish all share-class terms.",
+  "primarySources": [
+    {
+      "url": "https://docs.ondo.finance/qualified-access-products/ousg/redeeming",
+      "supports": "Atomic USDC route and non-instant 4pm ET timing",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://docs.ondo.finance/qualified-access-products/ousg/instant-limits",
+      "supports": "Global, per-investor and available-USDC constraints; no monetary thresholds reproduced",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://docs.superstate.com/investors/tokenized-funds/available-funds/invesco-ustb",
+      "supports": "USTB USDC liquidity condition, USD 1pm ET route and fund-specific schedule",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://docs.superstate.com/investors/tokenized-funds/redeem",
+      "supports": "Payout destination, subaccount preferences and confirmation records",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://docs.openeden.com/tbill/redemptions",
+      "supports": "FIFO queue, typical next US business day and processing-time rate",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://docs.openeden.com/tbill/faq",
+      "supports": "USDC withdrawal currency; apparent broad real-time language does not replace queue terms",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://usyc.docs.hashnote.com/overview/subscription-and-redemption",
+      "supports": "Teller USDC route and separately configured private liquidity",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://usyc.docs.hashnote.com/overview/product-structuring",
+      "supports": "Allowlist, available liquidity and transaction halt authority",
+      "checkedDate": "2026-12-04"
+    },
+    {
+      "url": "https://www.blackrock.com/cash/en-de/what-are-tokenised-money-market-funds-t4",
+      "supports": "Generic institutional tokenized share-class model, not BUIDL-specific liquidity terms",
+      "checkedDate": "2026-12-04"
+    }
+  ],
+  "coverageRequirements": [
+    "Redemption versus sale and financing",
+    "Acceptance, valuation, payout and usable proceeds",
+    "Cutoff time zones and holidays",
+    "Capacity limits, queues and escalation",
+    "Destination and distributor account boundaries",
+    "Product-specific examples",
+    "Document pack and buyer exercises",
+    "Network Explorer role integration with historical dates preserved"
+  ],
+  "sourceLimitations": [
+    "Circle developers USYC overview endpoint unavailable via web tool; no claims attributed to it",
+    "USYC Hashnote-branded official docs accessible; exact links preserved",
+    "General Superstate redemption page and USTB page list differing network detail; no exhaustive cross-chain payout list published",
+    "No new AUM totals, yield observations or financial reporting dates invented"
+  ],
+  "unknowns": [
+    "Investor-specific eligibility and contractual terms",
+    "Current facility capacity at transaction time",
+    "Recipient bank credit time",
+    "Actual live redemption outcomes"
+  ],
+  "independentTests": false,
+  "wordCountRule": "No minimum. Buyer coverage and editorial completeness govern length; no padding or longer-than-competitor percentage promise.",
+  "originality": "Competitor coverage used as an outline benchmark only. Public product claims checked against primary sources; no competitor prose reproduced."
+}

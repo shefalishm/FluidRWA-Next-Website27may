@@ -1,0 +1,90 @@
+{
+  "article": "content/blog/usdc-vs-usdt-vs-pyusd-business-payments.md",
+  "dataChecked": "2026-12-04",
+  "privateAudit": true,
+  "scope": "Payment infrastructure selection, not investing, allocation advice or legal analysis.",
+  "searchMethod": {
+    "tool": "web.run search_query and open",
+    "queries": [
+      "USDC USDT PYUSD business payments comparison redemption networks",
+      "USDC vs USDT business payments stablecoin treasury comparison",
+      "PYUSD USDC USDT business payments comparison redemption guide",
+      "USDC USDT PYUSD comparison business payments guide redemption -site:reddit.com -site:youtube.com -site:fluidrwa.com"
+    ],
+    "selection": "Attempted the first ten relevant comparison/editorial URLs in the initial combined search output, excluding the IMF paper. Supplemented inaccessible pages with further relevant results. Eleven competitor pages yielded readable article text; four initial URLs returned access errors.",
+    "limitations": [
+      "Search results were returned by the tool, not an observed Google results page. Combined-query ordering does not establish Google rank, traffic leadership or AI citation placement.",
+      "Search snippets, publication metadata and crawl labels sometimes differed from opened content. Snippets were not treated as product verification.",
+      "Four competitor opens returned Internal Error and an explicit not-accessible message. Their full content was not read.",
+      "Read status means returned article text and selected sections were inspected, not that linked sources, interactive features or every page section were independently audited.",
+      "The Paxos mainnet developer page could be found in search but open failed. No comprehensive PYUSD network list or contract-role mapping is asserted.",
+      "Tether transparency returned a thin text shell without report detail. No current reserve amounts or latest assurance-report date are asserted.",
+      "Circle redemption documentation contains conflicting Standard timing: introductory text says minimum two business days while its table says within two business days. Article avoids a precise Standard duration.",
+      "PayPal US help text has inconsistent network coverage across sections; other regional/legal search results differ further. Article directs buyers to account-specific transfer support and avoids claiming an exhaustive PYUSD network set."
+    ]
+  },
+  "competitors": [
+    {"url":"https://intents.fi/stablecoin-payments/usdc-vs-usdt","readStatus":"open_failed","coverage":"Search snippet mentions issuer, reserves, networks and fees; full coverage unknown."},
+    {"url":"https://stablerail.com/blog/best-stablecoins-corporate-treasury-usdc-vs-usdt-2","readStatus":"read_returned_text_and_selected_sections","coverage":"Strong corridor analysis, direct redemption versus sale, native versus bridged tokens, beneficiary verification, limits, approvals and bank liquidity. These are existing coverage, not novel gaps claimed for FluidRWA."},
+    {"url":"https://stablerail.com/blog/best-stablecoins-corporate-treasury-usdc-vs-usdt","readStatus":"open_failed","coverage":"Another Stablerail result; full content and duplication relationship unknown."},
+    {"url":"https://www.photonpay.com/blog/best-stablecoins-for-global-business-payments","readStatus":"read_returned_text_and_selected_sections","coverage":"Four-token overview including PYUSD and EURC; acceptance and local-currency conversion. Network table includes claims not carried into our article."},
+    {"url":"https://furlpay.com/blog/usdc-vs-usdt-for-payments","readStatus":"read_returned_article_text","coverage":"Concise merchant recommendation, reserves, chain costs and own Arbitrum settlement choice. Safety and cost generalizations not reused."},
+    {"url":"https://stablecoingateways.com/guides/usdc-vs-usdt-for-business/","readStatus":"read_returned_text_and_selected_sections","coverage":"Merchant checkouts, legal status, freeze policy and dated supply/reserve figures; RLUSD rather than PYUSD is the third comparison."},
+    {"url":"https://www.itechguides.com/usdc-vs-usdt-which-stablecoin-is-better-for-payments-and-trading/","readStatus":"open_failed","coverage":"Search snippet distinguishes issuer redemption from exchange cash-out; full coverage unknown."},
+    {"url":"https://alignlabs.dev/guides/usdt-vs-usdc-for-business","readStatus":"open_failed","coverage":"Search snippet emphasizes holding versus sending and recipient demand; full coverage unknown."},
+    {"url":"https://www.theplatformpm.com/field-guides/stablecoins","readStatus":"read_returned_text_and_selected_sections","coverage":"Separates issuer, orchestrator, chain, local ramp, custody, compliance and bank responsibilities. Broader infrastructure context rather than detailed three-token acceptance tests."},
+    {"url":"https://eco.com/support/en/articles/15484019-usdc-vs-usdt-the-institutional-treasury-decision-framework","readStatus":"read_returned_text_and_selected_sections","coverage":"Institutional reserve, redemption, network, custody and multi-stable policy framework; includes routing product promotion. Fixed timings and allocation defaults not reused."},
+    {"url":"https://www.upshift.finance/blog/stablecoin-on-off-ramps-for-business","readStatus":"read_returned_text_and_selected_sections","coverage":"Provider-based on/off-ramp comparison, bank rails, access, cutoff and yield context. Article keeps yield out of scope and makes final bank credit the acceptance evidence."},
+    {"url":"https://eco.com/support/en/articles/15261551-digital-dollars-platforms-2026-issuers-and-routers","readStatus":"read_returned_text_and_selected_sections","coverage":"Issuer versus router categories, cross-chain execution and multi-issuer routing. Buyer must distinguish route design from token choice."},
+    {"url":"https://plaidly.io/blog/usdc-vs-usdt-vs-pyusd/","readStatus":"read_returned_article_text","coverage":"Exact three-token merchant comparison; recommends broad acceptance and narrow settlement. Our guide conditions each extra route on demonstrated demand and operating ownership."},
+    {"url":"https://www.meow.com/blog/usdc-vs-usdt-vs-pyusd-stablecoin-picker-business-treasury","readStatus":"read_returned_text_and_selected_sections","coverage":"Exact three-token treasury picker covering reserves, regulation, networks and redemption. Our guide avoids default safety rankings and verifies issuer access separately from PayPal account access."},
+    {"url":"https://www.spark.money/tools/stablecoin-redemption-comparison","readStatus":"read_returned_text_and_selected_sections","coverage":"Four cash-out methods with numerical minimums, fees and timing tables. Older Circle tier terminology conflicts with opened current Circle help. Our guide omits numerical pricing and tests the receiving bank endpoint."}
+  ],
+  "gapCoverageMatrix": [
+    {"buyerNeed":"Exact three-token choice","existingCoverage":"Plaidly and Meow cover all three; PhotonPay adds EURC.","articleAddition":"Conditional route-based opening with no blanket token default; incoming PYUSD and outgoing supplier USDT in one illustrative workflow."},
+    {"buyerNeed":"Redemption versus intermediary sale","existingCoverage":"Stablerail and Spark already explain the distinction.","articleAddition":"Names who owes the bank payout, separates onboarding from transaction permission and includes regional Circle terms scope."},
+    {"buyerNeed":"Native token and provider acceptance","existingCoverage":"Stablerail covers native/bridged and beneficiary validation; Plaidly covers token-network pairing.","articleAddition":"Two independent acceptance checks, versioned route record and a stop condition for ticker/contract mismatch."},
+    {"buyerNeed":"Completion timing","existingCoverage":"Upshift covers rails/cutoffs; Spark covers cash-out timings.","articleAddition":"Three-clock record: chain confirmation, provider account credit and bank availability, tied to invoice discharge endpoint."},
+    {"buyerNeed":"Issuer administration","existingCoverage":"StablecoinGateways and institutional guides mention freezes.","articleAddition":"Separates signing compromise, issuer restrictions, unavailable cash conversion and supplier obligation among named operating roles; exact-chain role review requested rather than assumed."},
+    {"buyerNeed":"Reserve evidence dates","existingCoverage":"Several guides compare report cadence and reserve composition.","articleAddition":"Separates report measurement, publication and buyer review dates without manufacturing a latest report or safety conclusion."},
+    {"buyerNeed":"Treasury pilot","existingCoverage":"Stablerail calls for complete-route tests and retained evidence.","articleAddition":"Explicit evidence/stop table covering late requests, duplicate retries, provider credit failure and route suspension without deliberately risking unsupported deposits."}
+  ],
+  "primarySources": [
+    {"url":"https://www.circle.com/legal/usdc-terms","title":"USDC Terms","readStatus":"opened_and_targeted_sections_read","sourceDateObserved":"October 15, 2026 last updated","claims":"Non-EEA scope, eligible Circle Mint registration for direct redemption, blocklisting/freeze provisions.","unknowns":"Actual buyer onboarding approval; EEA rights not analyzed.","conservativeSourceDerivedWordAllowance":170},
+    {"url":"https://developers.circle.com/stablecoins/usdc-contract-addresses","title":"USDC contract addresses","readStatus":"opened_contract_directory_read","sourceDateObserved":null,"claims":"USDC contract entries include Ethereum, Base, Arbitrum and Solana.","unknowns":"Receiving platform support and exact buyer configuration.","conservativeSourceDerivedWordAllowance":70},
+    {"url":"https://www.circle.com/transparency","title":"Transparency & stability","readStatus":"opened_and_disclosure_section_read","sourceDateObserved":"Reserve composition header as of November 23, 2026; not a page publication date","claims":"Weekly reserve disclosure and monthly third-party assurance.","unknowns":"No reserve amount or latest underlying report conclusion asserted.","conservativeSourceDerivedWordAllowance":40},
+    {"url":"https://help.circle.com/support/en/usdc-eurc-redemption-structure?id=kb_article_view&sysparm_article=KB0010644&sysparm_language=en","title":"USDC/EURC redemption structure","readStatus":"opened_read","sourceDateObserved":"Effective on or after October 19, 2026, not publication date","claims":"Issuer processing excludes bank settlement; compliance or rail issues may extend processing.","unknowns":"Internally inconsistent Standard duration; no precise timing or pricing repeated.","conservativeSourceDerivedWordAllowance":70},
+    {"url":"https://tether.to/en/legal/","title":"Tether Legal Terms","readStatus":"opened_and_targeted_sections_read","sourceDateObserved":null,"claims":"Verified customers, own-name bank account, reserve asset description, suspension and freeze powers.","unknowns":"Buyer eligibility and transaction approval; no legal conclusions.","conservativeSourceDerivedWordAllowance":150},
+    {"url":"https://tether.to/en/supported-protocols/","title":"Tether Supported Protocols","readStatus":"opened_protocol_and_contract_sections_read","sourceDateObserved":null,"claims":"USDT Ethereum and Tron support examples and contract entries.","unknowns":"Custodian/provider acceptance not established.","conservativeSourceDerivedWordAllowance":60},
+    {"url":"https://tether.to/en/redeem-tethers-to-fiat-currency/","title":"How to redeem Tether tokens to fiat currency","readStatus":"opened_read","sourceDateObserved":null,"claims":"Verified account and redemption minimum required.","unknowns":"Specific buyer settlement timing; numerical minimum and pricing omitted.","conservativeSourceDerivedWordAllowance":70},
+    {"url":"https://www.paxos.com/terms-and-conditions/stablecoin-terms-conditions","title":"US Dollar-Backed Stablecoin Terms and Conditions","readStatus":"opened_and_targeted_sections_read","sourceDateObserved":"June 30, 2026 last modified","claims":"Customer-only direct redemption; location/entity restrictions; compliance checks; third-party bridged token distinction; freeze and upgrade powers.","unknowns":"Complete token-network implementation roles, buyer eligibility and bank-credit SLA.","conservativeSourceDerivedWordAllowance":195},
+    {"url":"https://www.paxos.com/assets/pyusd","title":"Paxos PayPal USD (PYUSD)","readStatus":"opened_via_redirect_and_issuer_statement_read","sourceDateObserved":null,"claims":"PYUSD issued by Paxos, not PayPal or Venmo.","unknowns":"PayPal business account entitlements not established.","conservativeSourceDerivedWordAllowance":40},
+    {"url":"https://www.paxos.com/transparency/pyusd","title":"PYUSD Transparency Reports","readStatus":"opened_via_redirect_and_monthly_reporting_statement_read","sourceDateObserved":null,"claims":"Paxos states monthly reserve reports for issued assets.","unknowns":"No latest-report period, amount or audit opinion inferred.","conservativeSourceDerivedWordAllowance":30},
+    {"url":"https://www.paypal.com/us/cshelp/article/what-is-paypal-usd-pyusd-help1005","title":"What is PayPal USD (PYUSD)?","readStatus":"opened_read","sourceDateObserved":null,"claims":"Check supported transfer networks in app; token authenticity guidance.","unknowns":"Inconsistent network descriptions across sections; no exhaustive support list or universal business availability asserted.","conservativeSourceDerivedWordAllowance":80}
+  ],
+  "additionalOpenedSourcesNotUsedForPublicClaims": [
+    {"url":"https://tether.to/en/transparency/","status":"opened_thin_shell","reason":"Report contents not returned; no latest report figures inferred."},
+    {"url":"https://build.pyusd.to/overview/pyusd.html","status":"opened_read","reason":"Third-party developer tutorial; not accepted as issuer-primary proof of current contract roles."}
+  ],
+  "unreadPrimaryAttempt": {"url":"https://docs.paxos.com/guides/stablecoin/pyusd/mainnet","status":"open_failed","effect":"No full PYUSD mainnet or supply-control directory asserted."},
+  "originality": {
+    "directQuotesWords": 0,
+    "perPageMaximumSourceDerivedWords": 200,
+    "budgetMethod": "Conservative allocated ceilings above cover cumulative body, comparison table and FAQ paraphrases per source, rather than independent allowances per section. Competitor-derived public expression allowance is zero. No competitor quotes or copied tables.",
+    "analysis":"Majority is original buyer reasoning, illustrative invoice handling, role allocation and proposed acceptance tests. Common diligence concepts already covered by competitors are acknowledged in the matrix rather than described as exclusive discoveries."
+  },
+  "verification": {
+    "bodyReadableWords":1864,
+    "faqReadableWords":275,
+    "bodyPlusFaqReadableWords":2139,
+    "countMethod":"Whitespace-delimited tokens containing a letter or digit after Markdown link destinations and formatting markers are removed; headings, table cells and source titles included. Frontmatter metadata excluded except separately counted FAQ questions and answers.",
+    "faqPairs":7,
+    "externalPublicBodyHyperlinks":0,
+    "emDashes":0,
+    "numericalVendorPricing":false,
+    "liveTestsPerformed":false,
+    "internalLinks":"Category and related article paths verified against existing repository references/files.",
+    "imageHandling":"Assigned path referenced only; parent handles image creation and integration.",
+    "filesAuthorized":"Only assigned article and this audit written; no index, asset, commit, push or deploy actions."
+  }
+}

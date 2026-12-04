@@ -1,0 +1,326 @@
+{
+  "article": "content/blog/aiprise-vs-complycube-vs-ondato-kyb.md",
+  "title": "AiPrise vs ComplyCube vs Ondato: KYB and Beneficial-Ownership Verification",
+  "visibility": "private editorial audit; not public article copy",
+  "dataChecked": "2026-12-04",
+  "publicationDate": "2026-12-04",
+  "modifiedDate": "2026-12-04",
+  "reviewedDate": "2026-12-04",
+  "datePolicy": "Check and article dates do not assert that any source was published or updated on this date. Unknown source dates remain null; relative tool labels are not converted into invented dates.",
+  "scope": "Business verification: registry identity, ownership chains, UBO evidence, business and related-party screening, manual exceptions, ongoing monitoring and country-specific availability. Personal identity checks appear only as a subordinate KYB dependency.",
+  "search": {
+    "tool": "web.run via functions.exec",
+    "queries": [
+      "AiPrise ComplyCube Ondato KYB beneficial ownership comparison",
+      "best KYB providers beneficial ownership verification comparison",
+      "site:aiprise.com KYB business verification UBO monitoring",
+      "site:complycube.com KYB business verification beneficial ownership",
+      "site:ondato.com business verification UBO monitoring",
+      "site:ondato.com business verification shareholder data 105 monitoring",
+      "KYB providers comparison AiPrise ComplyCube Ondato",
+      "site:ondato.com \"shareholder\" \"105\"",
+      "site:docs.complycube.com \"Case Management\" \"tasks\"",
+      "site:docs.complycube.com \"Ongoing Monitoring\" \"company\""
+    ],
+    "selection": "Opened the first ten distinct relevant comparison URLs in the initial combined result sequence, search0 through search9. This is an observed tool sequence, not a Google rank. Follow-up searches located primary sources. Additional search results were not counted as pages read unless opened.",
+    "limitationsObserved": [
+      "The search tool returned a synthesized/extracted result set, not a visible Google SERP. Multiple queries were combined, so per-query organic placement cannot be established.",
+      "No Google rank, AI Overview placement, answer-engine citation placement, geographic SERP position, sponsored placement or personalization was observed or asserted.",
+      "Tool output included crawl/publication labels and cached text. These are not proof of an origin page's current publication date or a live authenticated product configuration.",
+      "The initial long search output was truncated in the tool transcript. Results search6 through search9 were subsequently opened directly and their URLs and substantive content were returned.",
+      "Open returns extracted text with line references, not full rendered browser behavior. Relevant comparison tables, vendor sections and purchasing guidance were read; linked videos, downloads, every linked citation and interactive controls were not independently inspected.",
+      "The guessed URLs https://ondato.com/business-verification/ and https://ondato.com/pricing/kyb/ returned tool accessibility errors. The actual product page and pricing link were then successfully opened. An access error is not a product-capability finding.",
+      "No account signup, sales call, registry API query, live customer file, performance experiment or permission test was conducted. Proposed exercises are explicitly buyer tests, not observed outcomes."
+    ]
+  },
+  "competitorPages": [
+    {
+      "observedToolSequence": 1,
+      "url": "https://beverified.org/providers/kyb/",
+      "title": "Best KYB Solution Providers in 2026",
+      "readStatus": "opened; overview, rankings, Ondato entry, ownership/monitoring FAQs read",
+      "coverage": "Eleven-provider ranking with registry, ownership, screening, monitoring and pricing summaries; distinguishes complex-case turnaround from instant lookup. Ondato entry discusses registry prefill and UBO discovery.",
+      "gapForThisGuide": "Replace score-based breadth with a three-vendor operating decision and evidence-level purchase blockers. Do not reuse its legal interpretations, scores, vendor criticisms or performance claims."
+    },
+    {
+      "observedToolSequence": 2,
+      "url": "https://knowyourcustomer.com/insights/best-kyb-providers/",
+      "title": "A Head-to-Head Comparison of the 7 Best KYB Providers in 2026",
+      "readStatus": "opened; methods, comparison table, ComplyCube/Ondato sections and selection warnings read",
+      "coverage": "Separates data providers from workflow software, discusses ownership depth and stale registry data; includes ComplyCube and Ondato with broad country and performance claims.",
+      "gapForThisGuide": "Use service-specific primary coverage rather than copying platform totals or consumer-KYC speed claims into KYB. Add exact entitlement and callback boundaries."
+    },
+    {
+      "observedToolSequence": 3,
+      "url": "https://www.zyphe.com/resources/blog/kyb-providers",
+      "title": "Best KYB Software in 2026: 13 KYB Providers Compared, Not Ranked",
+      "readStatus": "opened; disclosure, provider table, Ondato entry, evaluation and single-provider limitations read",
+      "coverage": "Alphabetical comparison, vendor-publisher disclosure, non-comparable coverage caveat, exception costs, document custody and difficult-file evaluation. Mentions AiPrise in its publisher-ranking analysis rather than as a full compared entry.",
+      "gapForThisGuide": "Do not claim difficult-file evaluation or country-count caveats are unique. Add a concrete two-branch conflict exercise and source-backed limits for these three products."
+    },
+    {
+      "observedToolSequence": 4,
+      "url": "https://shuftipro.com/blog/best-kyb-software-providers/",
+      "title": "Best KYB Software Providers in 2026",
+      "readStatus": "opened; selection, broad comparison table, UBO traversal and manual-review discussion read",
+      "coverage": "Nine-provider comparison with registry coverage, ownership, screening, deployment and review scores. Discusses thin registers and differences between automated and manual cases; publisher lists itself first.",
+      "gapForThisGuide": "Avoid ratings and legal narrative. Follow evidence changes through a specific business decision, with unresolved branches and separate notification clocks."
+    },
+    {
+      "observedToolSequence": 5,
+      "url": "https://listopedia.io/best-kyb-providers/",
+      "title": "Best KYB Providers in 2026",
+      "readStatus": "opened; scoring model, use-case alternatives, entitlements and ownership selection guidance read",
+      "coverage": "Fourteen-provider points model with yes/no capability fields and country counts. Notes indirect ownership, underlying filings and missing register ownership data; discusses ComplyCube plan gating.",
+      "gapForThisGuide": "Preserve the distinction between a documented feature and a demonstrated workflow. Add specific sample-case evidence requirements rather than a feature-presence score."
+    },
+    {
+      "observedToolSequence": 6,
+      "url": "https://getsonar.report/kyb-compass",
+      "title": "KYB providers compared: 40+ on price, checks and coverage",
+      "readStatus": "opened; use-case scores, comparison schema, method and monitoring boundaries read",
+      "coverage": "Forty-three-provider scope, weighted use cases, inclusions/add-ons and pricing. Treats owner identity, corporate documents and monitoring as separate dimensions; discloses publisher position.",
+      "gapForThisGuide": "No cost leaderboard. Specify completed-file cost inputs and distinguish monitoring an existing party from detecting a new owner."
+    },
+    {
+      "observedToolSequence": 7,
+      "url": "https://massivelounge.com/best/kyb-software",
+      "title": "Best KYB Software 2026: 16 Vendors",
+      "readStatus": "opened; catalog selection, capability table, vendor descriptions and limitations read",
+      "coverage": "Alphabetical catalog derived from named product modules. Separates registry data, ownership, screening, APIs and deployment; explicitly says products were not tested or scored.",
+      "gapForThisGuide": "Narrow the catalog into a purchasing sequence for named vendors and explain what reviewers must retain when evidence conflicts."
+    },
+    {
+      "observedToolSequence": 8,
+      "url": "https://www.azakaw.com/blog/best-kyb-software",
+      "title": "The Best KYB Software in 2026: tested and ranked by use case",
+      "readStatus": "opened; five capability criteria, comparison table and workflow/governance discussion read",
+      "coverage": "Publisher-led ranking emphasizing integrated governance and Gulf-region requirements, ownership traversal and monitoring. The title's tested claim is the publisher's claim, not independently reproduced here.",
+      "gapForThisGuide": "Do not inherit testing claims or comparative weaknesses. Give operational responsibility and unresolved-case evidence priority without invented regional superiority."
+    },
+    {
+      "observedToolSequence": 9,
+      "url": "https://kycvendors.com/kyb-software/",
+      "title": "KYB Software (Know Your Business): 22 Vendors, Rules, Checklist",
+      "readStatus": "opened; vendor table, use-case grouping and twelve RFP questions read",
+      "coverage": "Broad source-linked catalog plus country/field coverage, threshold configuration, owner checks, screening, discrepancy, document, monitoring, export and data-handling questions.",
+      "gapForThisGuide": "These diligence topics are already covered elsewhere. Add a worked sequence with repeated ownership branches, source conflicts and an AiPrise callback-model boundary instead of reproducing a long generic checklist."
+    },
+    {
+      "observedToolSequence": 10,
+      "url": "https://statwharf.com/best/kyb-software/",
+      "title": "Best KYB Software (2026): Top 11 Compared",
+      "readStatus": "opened; Ondato section, trade-offs, buyer questions and method read",
+      "coverage": "Buyer-fit vendor entries with dated source checks, coverage and commercial caveats. Ondato section separates headline business coverage from shareholder coverage and notes quote components.",
+      "gapForThisGuide": "Do not claim those coverage caveats as novel. Add manual conflict resolution, relationship-level evidence and export acceptance criteria, checked against primary pages."
+    }
+  ],
+  "gapCoverageMatrix": [
+    {
+      "need": "Decision among the assigned three",
+      "competitorCoverage": "Broad catalogs and partial ComplyCube/Ondato entries; no dedicated comparison of this exact trio among the ten opened pages.",
+      "articleAddition": "Different first-demonstration priorities tied to documented capabilities and common purchase gates.",
+      "articleSection": "Choose the First Demonstration"
+    },
+    {
+      "need": "Field-level regional availability",
+      "competitorCoverage": "Zyphe, Listopedia, KYCVendors and StatWharf already caution against country-count comparisons.",
+      "articleAddition": "AiPrise Indonesia document/UBO/role limits; ComplyCube company-search service scope; Ondato separate company/shareholder/representative counts.",
+      "articleSection": "The three vendor sections"
+    },
+    {
+      "need": "Ownership evidence versus identified person",
+      "competitorCoverage": "Ownership tracing and owner identity appear in multiple comparison tables and RFP lists.",
+      "articleAddition": "One two-branch file distinguishes shareholder evidence from identity evidence and asks for duplicate-interest handling without prescribing legal thresholds.",
+      "articleSection": "Carry One Difficult File Through the Workflow"
+    },
+    {
+      "need": "Contradictory records and manual cases",
+      "competitorCoverage": "Zyphe discusses exceptions; KYCVendors asks about discrepancies and manual review; several catalogs advertise case management.",
+      "articleAddition": "Retain both record versions, make a targeted evidence request, assign decision and override owners, and block silent gap closure.",
+      "articleSection": "Carry One Difficult File Through the Workflow"
+    },
+    {
+      "need": "Configuration and integration boundaries",
+      "competitorCoverage": "Plan gating and APIs are common checklist fields; Listopedia discusses ComplyCube Growth entitlement.",
+      "articleAddition": "Distinguish ordinary/advanced case management and AiPrise standalone-session decision callback from the profile integration route.",
+      "articleSection": "ComplyCube: Specify the Service and Plan; Give Monitoring Two Separate Specifications"
+    },
+    {
+      "need": "Monitoring event meaning",
+      "competitorCoverage": "Most opened comparisons list ongoing monitoring; some explicitly mention ownership changes.",
+      "articleAddition": "Separate new screening matches, registry-discovered changes and analyst edits, then require source/detection/delivery times and recovery rehearsal.",
+      "articleSection": "Give Monitoring Two Separate Specifications"
+    },
+    {
+      "need": "Evidence-based acceptance and exit",
+      "competitorCoverage": "Zyphe recommends difficult files; KYCVendors includes export and data-handling questions.",
+      "articleAddition": "Seven concrete exercises with retained evidence and purchase blockers; quote based on the same completed-file mix rather than numerical prices.",
+      "articleSection": "Accept the Evidence Before Signing"
+    }
+  ],
+  "primarySources": [
+    {
+      "url": "https://support.aiprise.com/articles/5035315089-step-by-step-guide-on-how-to-run-kyb-on-a-business",
+      "title": "Step by step guide on how to run KYB on a business",
+      "readStatus": "opened and substantive workflow text read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": "Search excerpt said Last updated May 14, 2025; opened page displayed Last updated 1 year ago. Neither is treated as publication date.",
+      "supports": ["Business profiles and country-dependent lookup identifiers", "Suggested/manual officers and related-company checks", "Optional registry document purchases", "Additional-information forms and officer identity invitations/uploads"],
+      "unknowns": ["Availability of every document in every jurisdiction", "Contracted related-company and officer check charges", "Evidence completeness for a real complex structure"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 160,
+      "quotedWords": 0
+    },
+    {
+      "url": "https://docs.aiprise.com/docs/kyb-indonesia",
+      "title": "Indonesia",
+      "readStatus": "opened; coverage, identifiers, company types, role mapping and limits read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": "Updated about 1 month ago",
+      "supports": ["No register documents returned", "UBOs available only for some companies", "Exact legal-name constraint", "Original local officer titles and UNKNOWN normalized role"],
+      "unknowns": ["Actual customer sample completeness", "Performance SLA", "Other vendors' Indonesian coverage"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 90,
+      "quotedWords": 0
+    },
+    {
+      "url": "https://docs.aiprise.com/docs/event-callbacks-1",
+      "title": "Event Callbacks",
+      "readStatus": "opened; event inventory, case updates, AML monitoring and section edits read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": "Updated 12 months ago",
+      "supports": ["AML monitoring events", "Reviewer decision events", "Analyst section edits"],
+      "unknowns": ["Automatic registry-change discovery is not established by analyst-edit events", "Contracted event latency and delivery recovery guarantees"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 55,
+      "quotedWords": 0
+    },
+    {
+      "url": "https://docs.aiprise.com/docs/decision-callbacks",
+      "title": "Decision Callbacks",
+      "readStatus": "opened; explicit profile/session scope restriction and terminal states read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": null,
+      "supports": ["The described decision callback is sent only for business sessions not linked to a business profile"],
+      "unknowns": ["This page alone does not specify the correct end-to-end callback implementation for every profile configuration"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 55,
+      "quotedWords": 0
+    },
+    {
+      "url": "https://docs.complycube.com/documentation/product-guides/kyc-automation-services/company-search",
+      "title": "Company Search & Insights",
+      "readStatus": "opened; service overview, field availability, sources and FAQs read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": null,
+      "supports": ["Company, director and ownership data from registry sources", "Service-specific coverage greater than 50 jurisdictions", "Jurisdiction and source availability qualify fields"],
+      "unknowns": ["Country-wide availability of a specific ownership field", "Original documents in a purchased configuration", "Automatic full ownership-chain resolution in each country"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 110,
+      "quotedWords": 0
+    },
+    {
+      "url": "https://docs.complycube.com/documentation/product-guides/kyc-automation-services/company-search/coverage-and-data-sources",
+      "title": "Coverage and data sources",
+      "readStatus": "opened; country/source table and availability/update-frequency qualification read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": null,
+      "supports": ["Information and update frequency vary by country and source"],
+      "unknowns": ["A country list is not a per-field freshness SLA"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 35,
+      "quotedWords": 0
+    },
+    {
+      "url": "https://support.complycube.com/hc/en-gb/articles/9226618983453-Can-ComplyCube-be-used-for-Know-Your-Business-KYB",
+      "title": "Can ComplyCube be used for Know Your Business (KYB)?",
+      "readStatus": "opened; capabilities list read",
+      "sourcePublicationDate": null,
+      "sourceUpdatedDateObserved": "2026-06-02",
+      "supports": ["Advertised ownership/control analysis", "Business screening", "Ongoing monitoring of business entities"],
+      "unknowns": ["Per-country monitoring events, cadence and purchased inclusion", "How a difficult ownership case is resolved in the buyer configuration"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 65,
+      "quotedWords": 0
+    },
+    {
+      "url": "https://www.complycube.com/en/pricing/",
+      "title": "Pricing plans",
+      "readStatus": "opened; Starter/Core/Growth header order, KYB lookup row and ordinary/advanced case management rows read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": null,
+      "supports": ["Company lookup and insights appears in Growth, not Starter or Core", "Advanced case management marked Enterprise", "Ordinary case management listed separately"],
+      "unknowns": ["Negotiated buyer entitlements", "Exact advanced functions needed for a particular workflow"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 80,
+      "quotedWords": 0,
+      "publicNumericalPricing": false
+    },
+    {
+      "url": "https://ondato.com/business-verification-services/",
+      "title": "Remote Business Verification Services",
+      "readStatus": "opened; intake, ownership, registry coverage, screening and monitoring text read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": null,
+      "supports": ["Conditional and registry-prefilled business forms", "Ownership mapping and representative verification", "Company/person screening", "Periodic monitoring described for company status, ownership or risk", "Vendor-stated business data coverage 195 countries, shareholder information 105 jurisdictions and representative records 188"],
+      "unknowns": ["Per-country ownership-layer completeness", "Available source filings and detection latency", "Actual bought monitoring configuration"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 175,
+      "quotedWords": 0,
+      "scopeWarning": "All counts are vendor-stated field categories. They are not comparable performance measures and do not establish a verified UBO in every country. Legal and speed assurances on the source page are not repeated."
+    },
+    {
+      "url": "https://ondato.com/know-your-business-pricing/",
+      "title": "Business Onboarding Solutions & Pricing",
+      "readStatus": "opened via product-page pricing link; included features, capabilities and pricing-determinants FAQ read",
+      "sourcePublicationDate": null,
+      "observedDateLabels": null,
+      "supports": ["Business information monitoring is listed", "Screening, identity verification, company API and extraction capabilities are described", "Chosen features and additional checks affect the quote"],
+      "unknowns": ["Exact included quantities and per-buyer package", "Unlimited usage is not established", "Capabilities list alone does not establish bundled access to all modules"],
+      "sourceDerivedWordCeilingIncludingSummaryTableAndFaq": 85,
+      "quotedWords": 0,
+      "publicNumericalPricing": false
+    }
+  ],
+  "additionalPrimaryOpenedNotUsedForPublicClaims": [
+    {
+      "url": "https://docs.complycube.com/documentation/api-reference/tools/company-search",
+      "title": "Company Search",
+      "readStatus": "opened",
+      "note": "Short API overview corroborates standardized company data but adds no claim needed in the article. Not included in sourceReferences."
+    }
+  ],
+  "originalAnalysis": {
+    "approach": "Majority of the article is independently written purchasing analysis: a fictional evaluation file, reviewer responsibilities, evidence distinctions, proposed acceptance tests and quote inputs. No competitor wording is copied.",
+    "sourceBudgetMethod": "Conservative per-page ceilings include related opening/answer/table/conclusion summaries and FAQ derivations, not just the main attributed paragraph. Every source ceiling is at most 200 words and total ceilings are 910 words, below half the 2170 body-plus-FAQ words. Source titles are plain attribution, not quotations. No quotation passages are used.",
+    "competitorDerivation": "Competitor coverage informed gap selection only. No competitor product assertions, legal interpretations, numerical prices, scores, customer results or testing claims were transferred into public copy.",
+    "scenario": "Fictional two-corporate-shareholder evaluation file, repeated natural person, newer applicant schedule, unavailable filing. No actual customer, success result or test result asserted."
+  },
+  "primaryClaimScopeWarnings": [
+    "Product-page capabilities are vendor descriptions, not verified completeness or performance in customer accounts.",
+    "AiPrise's Indonesia limitations must not be generalized to other countries or competitors.",
+    "ComplyCube Company Search's 50+ jurisdiction claim is service-specific. Do not substitute platform-wide identity coverage.",
+    "Ondato business, shareholder and representative coverage counts use different field scopes and do not prove complete UBO chains.",
+    "An AML monitoring event and an analyst edit do not prove automatic registry ownership-change detection.",
+    "ComplyCube plan entitlements and Ondato quote components need confirmation in the actual purchase configuration.",
+    "A registry match, declared owner, verified identity and sufficient ownership evidence are distinct. No blanket compliance assurance, legal threshold advice or legal conclusion is made."
+  ],
+  "validation": {
+    "readableWordCount": {
+      "bodyIncludingHeadingsAndTables": 1893,
+      "frontmatterFaqQuestionsAndAnswers": 277,
+      "bodyPlusFaq": 2170,
+      "bodyPlusFaqAndTitle": 2179,
+      "method": "Strip Markdown link destinations, heading/emphasis/table markers and separator-only rows; count remaining whitespace-delimited tokens. Exclude other frontmatter, URL lists, image alt and repeated interface CTA metadata."
+    },
+    "faqPairs": 6,
+    "duplicateBodyFaqSection": false,
+    "externalHyperlinksInPublicBody": false,
+    "emDashes": false,
+    "numericalVendorPricesInPublicCopy": false,
+    "primarySourceReferenceCount": 10,
+    "cta": "/submit-requirement?source=blog-shortlist&topic=kyb&article=aiprise-vs-complycube-vs-ondato-kyb",
+    "secondaryCategory": "/vendors/kyc-aml-providers",
+    "secondaryCategoryValidation": "lib/routes.ts maps kyc-aml-providers to the existing vendors/kyc-aml/index.html. An initial literal canonical-folder existence check failed; route mapping and the actual legacy file were then checked instead. No category link change is necessary.",
+    "relatedArticle": "/blog/middesk-vs-kyckr-vs-kompany-kyb-apis",
+    "imageAndSocialImage": "/assets/blog-thumbnails/aiprise-complycube-ondato-kyb.webp",
+    "assetCreation": "Deferred to parent as instructed; no assets edited.",
+    "integration": "No shared indexes, generation, commit, push or deployment. Parent handles site integration.",
+    "changedFiles": [
+      "content/blog/aiprise-vs-complycube-vs-ondato-kyb.md",
+      "docs/audits/aiprise-vs-complycube-vs-ondato-kyb-2026-12-04.json"
+    ]
+  }
+}

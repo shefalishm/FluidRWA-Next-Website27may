@@ -1,0 +1,258 @@
+{
+  "visibility": "private-editorial-audit",
+  "article": "content/blog/lindy-vs-relevance-ai-vs-gumloop-sales-workflows.md",
+  "title": "Lindy vs Relevance AI vs Gumloop: AI Sales Workflows, Approvals and CRM Handoffs",
+  "dataCheckedDate": "2026-12-04",
+  "publicationDate": "2026-12-04",
+  "modifiedDate": "2026-12-04",
+  "reviewedDate": "2026-12-04",
+  "sourceDatePolicy": "The check date records this research session, not a source publication or modification date. Undated documentation remains undated. No publication dates were invented or refreshed.",
+  "method": {
+    "searchTool": "web.run search_query and open, with find and click for primary documentation discovery",
+    "queries": [
+      "Lindy vs Relevance AI vs Gumloop sales workflows comparison",
+      "Lindy Gumloop Relevance AI approval CRM comparison",
+      "site.lindy.ai Lindy 3.0 4.0 legacy workflows approvals",
+      "site.relevanceai.com/docs approval tool retries logs credentials",
+      "site.docs.gumloop.com approval human loop retries Salesforce credentials",
+      "site.docs.lindy.ai Lindy legacy",
+      "site.lindy.ai 3.0",
+      "site.docs.gumloop.com Human Approval",
+      "site.docs.gumloop.com Salesforce Update",
+      "site.lindy.ai Lindy 2.0",
+      "site.docs.lindy.ai legacy",
+      "site.lindy.ai workflow builder new"
+    ],
+    "competitorSelection": "Attempted to open the first ten distinct editorial/category results displayed by the focused comparison search (turn1819search0 through turn1819search9). Six opened and four returned tool errors. Opened four additional relevant comparison/review pages to obtain ten readable competitor pages; one additional attempted comparison also failed.",
+    "limitations": [
+      "The search tool is not a captured Google search-results page. Displayed result order is only the observed tool order, not a verified Google rank.",
+      "No Google AI Overview, AI Mode, ChatGPT citation placement or other AI-answer visibility was inspected. No placement claims are made.",
+      "Search results returned mixed comparisons, vendor documentation, reviews, PDFs and forums. Relevance filtering was editorial; results were not a reproducible top-ten Google sample.",
+      "The initial combined tool response was truncated. The focused comparison query was repeated and its displayed result sequence used for the first-ten attempt record.",
+      "Open returns extracted text and selected passages, not a guarantee of complete rendered content. Read status below means editorial text was available and relevant sections were read; it does not claim every line, image, video or linked source was reviewed.",
+      "ReVerb, SystemCompare, NewsDigestAI, DiscoverAI and Purist URLs returned Internal Error / not accessible via this tool. Search snippets were not promoted to full-page reads.",
+      "Some primary .md URLs failed while extensionless versions opened. Final sourceReferences uses the exact successfully opened URLs. No authenticated product accounts were used."
+    ],
+    "competitorPagesSuccessfullyRead": 10,
+    "competitorPagesAttempted": 15,
+    "handsOnTesting": false,
+    "benchmarksPerformed": false
+  },
+  "competitors": [
+    {
+      "observedToolSequence": 1,
+      "url": "https://superdupr.com/blog/lindy-vs-relevance-ai-vs-gumloop",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "June 27, 2026; Updated October 08, 2026",
+      "coverage": "Three-way architecture and audience comparison, approximate pricing, integrations and a custom-build alternative.",
+      "gap": "No demonstrated channel-specific approval scope or record-level recovery after a send succeeds and CRM write fails."
+    },
+    {
+      "observedToolSequence": 2,
+      "url": "https://reverbico.com/blog/gumloop-vs-lindy-vs-relevance-ai/",
+      "readStatus": "open-failed-twice-search-excerpt-only",
+      "observedSourceDates": "Search excerpt displayed Last Updated 11.24.2026; not verified on opened page.",
+      "coverage": "Search excerpt suggests architecture, audience and pricing comparison; full coverage not assessable.",
+      "gap": "Unknown because page access failed."
+    },
+    {
+      "observedToolSequence": 3,
+      "url": "https://systemcompare.co.uk/categories/ai-agents-automation",
+      "readStatus": "open-failed-twice-search-excerpt-only",
+      "observedSourceDates": null,
+      "coverage": "Search excerpt exposes a capability-evidence comparison and demo questions; full coverage not assessable.",
+      "gap": "Unknown because page access failed."
+    },
+    {
+      "observedToolSequence": 4,
+      "url": "https://aitoolnorth.com/compare/lindy-vs-gumloop-vs-relevance-ai",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "13 Oct 2026",
+      "coverage": "Brief distinction among teammate, agent builder and guided workforce deployment; browser risk and cost overview.",
+      "gap": "Does not specify a before-send approval packet or reconcile ambiguous external writes."
+    },
+    {
+      "observedToolSequence": 5,
+      "url": "https://www.usedby.ai/blog/gumloop-vs-lindy-vs-relevance-ai-evidence-comparison",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": null,
+      "coverage": "Evidence-linked comparison of apps, controls, logging, administration and customer examples; explicitly distinguishes mockups from performance results.",
+      "gap": "Our addition is a shared end-to-end acceptance scenario, stale-approval check and separate containment, reconciliation and repair steps."
+    },
+    {
+      "observedToolSequence": 6,
+      "url": "https://which-ai.app/best/business-agents",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "Opened body says Last checked Oct 30, 2026; search excerpt separately described a Dec 2 check. These are not reconciled or reused as fact dates.",
+      "coverage": "Small-business audience shortlists, pricing meters, agent-versus-automation explanation and advice to keep human approval.",
+      "gap": "Broad advice does not identify the connected-account identity or prove approval in a particular execution route."
+    },
+    {
+      "observedToolSequence": 7,
+      "url": "https://tomba.io/blog/lindy-vs-relevance-ai",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "Sep 29, 2026",
+      "coverage": "Sales-focused two-vendor builder comparison, tool-level approvals, prospecting input quality, costs and team fit.",
+      "gap": "No Gumloop comparison; our guide avoids setup-speed promises and adds partial-failure reconciliation and current interface scoping."
+    },
+    {
+      "observedToolSequence": 8,
+      "url": "https://leadhaste.com/blog/lindy-ai-alternatives",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "Body states first-party sources reviewed October 26, 2026; treated as its research date, not publication date.",
+      "coverage": "Strong alternative-by-owner framing, specialist approvals, browser automation, n8n and outbound responsibilities.",
+      "gap": "Our narrower comparison makes current approval context, duplicate events, stale records and recovery evidence the purchase gates."
+    },
+    {
+      "observedToolSequence": 9,
+      "url": "https://newsdigestai.com/ai-tools/compare/lindy-vs-gumloop-vs-relevance-ai-vs-bardeen",
+      "readStatus": "open-failed-search-excerpt-only",
+      "observedSourceDates": null,
+      "coverage": "Search excerpt indicates desk-research fit and permission caveats; full coverage not assessable.",
+      "gap": "Unknown because page access failed."
+    },
+    {
+      "observedToolSequence": 10,
+      "url": "https://discoverai.tools/articles/best-ai-agent-customer-onboarding",
+      "readStatus": "open-failed-search-excerpt-only",
+      "observedSourceDates": null,
+      "coverage": "Adjacent onboarding guide with three-vendor workflow positioning in search excerpt; full coverage not assessable.",
+      "gap": "Unknown because page access failed."
+    },
+    {
+      "observedToolSequence": "supplement-1",
+      "url": "https://ainexustools.online/blog/relevance-ai-vs-lindy-vs-gumloop-2026/",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "Body says prices checked 12 October 2026; not treated as publication date.",
+      "coverage": "Architecture, pricing, integrations, review ratings, worked cost example and decision framework.",
+      "gap": "Our guide does not reuse canvas-only categorization, pricing arithmetic or generalized auditability rankings. It ties evaluation to specific actions and recovery."
+    },
+    {
+      "observedToolSequence": "supplement-2",
+      "url": "https://stackprice.dev/ai-agent-pricing/",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "Prices checked Dec 1, 2026",
+      "coverage": "Published plans, credit meters, overages and unknown price fields.",
+      "gap": "Our focus is accepted-handoff effort and exception handling, with no numerical vendor pricing."
+    },
+    {
+      "observedToolSequence": "supplement-attempt-failed",
+      "url": "https://www.purist.online/pages/blog/n8n-vs-lindy-vs-relevance-ai-vs-gumloop-2026",
+      "readStatus": "open-failed-search-excerpt-only",
+      "observedSourceDates": null,
+      "coverage": "Search excerpt suggests a four-way comparison; full coverage not assessable.",
+      "gap": "Unknown because page access failed."
+    },
+    {
+      "observedToolSequence": "supplement-3",
+      "url": "https://www.techi.com/gumloop-ai-review/",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "Published October 2, 2026; Updated October 5, 2026",
+      "coverage": "Detailed current-agent review, legacy account eligibility, approvals, permissions, pricing model, security caveats and proposed pilot.",
+      "gap": "Our addition is the same cross-vendor sales acceptance exercise and stale-state approval test. Its legacy eligibility forum citation could not be opened here, so that claim is not reproduced."
+    },
+    {
+      "observedToolSequence": "supplement-4",
+      "url": "https://rankagents.app/blog/gumloop-review",
+      "readStatus": "opened-extracted-editorial-content-read",
+      "observedSourceDates": "Published and updated November 20, 2026",
+      "coverage": "Current Gumball and agent setup, approval defaults, connectors, memory, channels, cost and privacy terms.",
+      "gap": "Our guide adds comparative CRM handoff and recovery requirements without copying legal conclusions or economic models."
+    }
+  ],
+  "gapCoverageMatrix": [
+    {"buyerQuestion": "Which current product am I evaluating?", "competitorCoverage": "Common architecture labels; some pages still frame Gumloop as canvas-first.", "ourAddition": "Current Lindy employee model plus conditional Workflows sidebar; current Gumloop agents; current Relevance GTM factories and Workforce model.", "articleSection": "Choose the Operating Model First; vendor sections"},
+    {"buyerQuestion": "Does approval block the actual send?", "competitorCoverage": "Approvals mentioned widely, including detailed Gumloop defaults in TECHi and Rank Agents.", "ourAddition": "Lindy shared-thread scope, Relevance per-tool gate, Gumloop default versus configured mode, and explicit distinction from Ask Question.", "articleSection": "Vendor sections; Run One Lead All the Way Through"},
+    {"buyerQuestion": "Whose account performs the write?", "competitorCoverage": "Permissions and shared tools discussed, often broadly.", "ourAddition": "Lindy shared-account authority, Relevance selected HubSpot account, Gumloop selection versus ownership, and a two-user lookup exercise.", "articleSection": "Vendor sections"},
+    {"buyerQuestion": "What happens when CRM state changes during approval?", "competitorCoverage": "Not developed in the extracted sections read.", "ourAddition": "Stale-approval exercise with owner change or outreach restriction before execution.", "articleSection": "Run One Lead All the Way Through"},
+    {"buyerQuestion": "Can I recover a timed-out write without a second email?", "competitorCoverage": "Reliability, logs and retries discussed; no equivalent complete cross-vendor exercise in read excerpts.", "ourAddition": "External message identifier, CRM read-back, stable event identity and partial-failure acceptance table.", "articleSection": "Run One Lead All the Way Through; Separate Logs, Retries and Rollback"},
+    {"buyerQuestion": "Does stopping restore the previous state?", "competitorCoverage": "General governance and oversight coverage.", "ourAddition": "Separates stopping the run, disabling future triggers, restoring configuration and repairing external records.", "articleSection": "Separate Logs, Retries and Rollback"},
+    {"buyerQuestion": "What does a dry run establish?", "competitorCoverage": "Trial and pilot recommendations are common.", "ourAddition": "Lindy documented no-write dry run versus separate delivery test; scripted-routine credential limit in FAQ.", "articleSection": "Lindy section; FAQ 3"},
+    {"buyerQuestion": "What business outcome should justify buying?", "competitorCoverage": "Audience fit, price and cost per outcome are existing themes.", "ourAddition": "Defines accepted handoff in terms of owner, evidence, authorized CRM state and reconciled message status, without performance estimates.", "articleSection": "Make the Purchase About an Accepted Handoff; FAQ 7"}
+  ],
+  "primarySources": [
+    {"url": "https://docs.lindy.ai/", "title": "What is Lindy?", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Current AI employee model using skills, routines, memory and meetings.", "unknowns": "No official current numbered product version established.", "publicDerivedWordUpperBound": 75},
+    {"url": "https://docs.lindy.ai/teammate/home", "title": "Home", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Personal conversation-centered Home; optional Agents sidebar opens Workflows depending on workspace and settings.", "unknowns": "No guarantee which new account receives which Workflows entitlement.", "publicDerivedWordUpperBound": 125},
+    {"url": "https://docs.lindy.ai/integrations/overview.md", "title": "Integrations", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Shared Slack write guardrails; Always allow, Require approval and Don't offer; approval elsewhere depends on action, context and settings; shared-account authority.", "unknowns": "No universal before-send default across all execution surfaces established.", "publicDerivedWordUpperBound": 130},
+    {"url": "https://docs.lindy.ai/integrations/credentials.md", "title": "Credentials", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "API keys may be read and used by eligible agents; browser passwords not seen by AI; rotation, sharing and revocation.", "unknowns": "No third-party assurance report reviewed.", "publicDerivedWordUpperBound": 90},
+    {"url": "https://docs.lindy.ai/teammate/routines.md", "title": "Routines", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Dry runs suppress external actions and cannot prove delivery; routine toggles; scripted routines personal-only and do not carry connected credentials.", "unknowns": "No universal retry or transactional recovery policy established.", "publicDerivedWordUpperBound": 170},
+    {"url": "https://www.lindy.ai/changelog", "title": "What's new in Lindy", "readStatus": "opened-read", "sourcePublicationDate": "Individual entries; relevant Terminate entry November 17, 2026, Slack and Skills entries August 10, 2026", "claims": "Terminate running work from thread menu; contextual evidence of current Slack and skills product evolution.", "unknowns": "Stopping does not establish reversal of completed remote actions.", "publicDerivedWordUpperBound": 65},
+    {"url": "https://relevanceai.com/", "title": "AI Factories for GTM & Revenue Teams", "readStatus": "opened-extracted-current-navigation-and-product-positioning-read", "sourcePublicationDate": null, "claims": "Current positioning uses factories, Invent and specialist agents.", "unknowns": "No outcome or deployment-speed claims reused.", "publicDerivedWordUpperBound": 55},
+    {"url": "https://relevanceai.com/docs/get-started/core-concepts/workforces.md", "title": "Workforces", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Visual canvas connecting specialist agents for multi-step tasks.", "unknowns": "No automatic correctness of specialist handoffs established.", "publicDerivedWordUpperBound": 75},
+    {"url": "https://relevanceai.com/docs/build/agents/give-your-agent-tasks/approval-mode", "title": "Approval Mode", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Per-tool Autopilot versus explicit Human-in-the-Loop approval before tool use.", "unknowns": "Settings and permission behavior in a customer account not tested; other troubleshooting docs use different labels.", "publicDerivedWordUpperBound": 85},
+    {"url": "https://relevanceai.com/docs/integrations/popular-integrations/hubspot", "title": "HubSpot", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Selected connected account in API tool-step; contact property update, note creation and task creation examples.", "unknowns": "Custom-field, association and opportunity-stage behavior requires account-specific verification. Page removal section appears to mistakenly say select Zoom; not used as removal instructions.", "publicDerivedWordUpperBound": 90},
+    {"url": "https://relevanceai.com/docs/build/agents/build-your-agent/agent-settings/general.md", "title": "General", "readStatus": "opened-relevant-settings-read", "sourcePublicationDate": null, "claims": "Separate timeout and autonomy limit; retries count toward consecutive executions.", "unknowns": "No exact recommended numerical setting or retry guarantee asserted.", "publicDerivedWordUpperBound": 85},
+    {"url": "https://relevanceai.com/docs/build/agents/give-your-agent-tasks/tasks-page", "title": "Task Operations", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Rerun errored tasks from failing step; multiple pending approvals preclude bulk action for that task.", "unknowns": "Remote exactly-once execution not established.", "publicDerivedWordUpperBound": 110},
+    {"url": "https://relevanceai.com/docs/build/agents/give-your-agent-tasks/task-overview.md", "title": "Tasks", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Task messages and tool runs, details and Pause Task control.", "unknowns": "No claim of immutable audit trail or retention duration.", "publicDerivedWordUpperBound": 70},
+    {"url": "https://relevanceai.com/docs/build/agents/build-your-agent/version-history", "title": "Version history", "readStatus": "opened-relevant-content-read", "sourcePublicationDate": null, "claims": "Version history for Agents, Tools and Workforces; draft versus published configuration.", "unknowns": "Configuration restoration is not external-side-effect rollback.", "publicDerivedWordUpperBound": 70},
+    {"url": "https://docs.gumloop.com/core-concepts/agents.md", "title": "Agents", "readStatus": "opened-relevant-model-tools-browser-subagents-and-steering-sections-read", "sourcePublicationDate": null, "claims": "Current agents configured with instructions, tools and access, chat or triggers, subagents and browser.", "unknowns": "No new-account eligibility for old workflow nodes established. No generic automatic retry policy asserted.", "publicDerivedWordUpperBound": 85},
+    {"url": "https://docs.gumloop.com/core-concepts/human_in_the_loop.md", "title": "Human in the loop", "readStatus": "opened-relevant-approval-sections-read", "sourcePublicationDate": null, "claims": "Always allow is connector default; Ask for writes/deletes and Custom controls; Ask Question distinct from approval; cards do not show every argument.", "unknowns": "No blanket guarantee for code, browser or every custom tool route inferred.", "publicDerivedWordUpperBound": 180},
+    {"url": "https://docs.gumloop.com/core-concepts/credentials", "title": "Connectors", "readStatus": "opened-relevant-authentication-ownership-and-retry-sections-read", "sourcePublicationDate": null, "claims": "User-owned versus agent-owned accounts; selection separate from ownership; verify completed side effects before retrying.", "unknowns": "Plan, role and workspace availability require account confirmation. No raw secrets captured.", "publicDerivedWordUpperBound": 140},
+    {"url": "https://www.gumloop.com/connectors/salesforce-mcp", "title": "Salesforce MCP Server", "readStatus": "opened-read-after-redirect", "requestedUrl": "https://gusto.gumloop.com/mcp/salesforce", "sourcePublicationDate": null, "claims": "Get Record, Create Record, Update Record and Delete Record tool listing.", "unknowns": "No all-field or all-object permission guarantee; promotional performance and pricing text excluded.", "publicDerivedWordUpperBound": 65},
+    {"url": "https://docs.gumloop.com/core-concepts/agent_performance.md", "title": "Agent performance", "readStatus": "opened-read", "sourcePublicationDate": null, "claims": "Task history and connector failure reporting, subject to analytics and conversation access.", "unknowns": "Metrics do not establish independently measured product reliability.", "publicDerivedWordUpperBound": 60},
+    {"url": "https://docs.gumloop.com/api-reference/organization/get-audit-logs", "title": "Retrieve audit logs", "readStatus": "opened-endpoint-description-and-schema-read", "sourcePublicationDate": null, "claims": "Enterprise organization API for retrieving audit logs over a time period.", "unknowns": "Retention, entitlement and complete CRM payload coverage not established.", "publicDerivedWordUpperBound": 60}
+  ],
+  "additionalPrimaryDiscovery": {
+    "openedButNotUsedForPublicClaims": [
+      "https://www.lindy.ai/",
+      "https://www.gumloop.com/",
+      "https://docs.lindy.ai/llms.txt",
+      "https://docs.gumloop.com/llms.txt",
+      "https://relevanceai.com/docs/llms.txt",
+      "https://docs.gumloop.com/",
+      "https://relevanceai.com/docs/integrations/add-integrations.md"
+    ],
+    "accessFailures": [
+      "https://docs.gumloop.com/core-concepts/credentials.md",
+      "https://relevanceai.com/docs/build/agents/give-your-agent-tasks/tasks-page.md",
+      "https://relevanceai.com/docs/integrations/popular-integrations/hubspot.md",
+      "https://docs.gumloop.com/previews/enterprise-features/app_activity.md",
+      "https://docs.gumloop.com/previews/enterprise-features/app_activity",
+      "https://docs.gumloop.com/enterprise-features/app_activity",
+      "https://www.gumloop.com/connectors/salesforce",
+      "https://relevanceai.com/docs/build/agents/build-your-agent/version-history.md",
+      "https://docs.lindy.ai/teammate/home.md",
+      "https://docs.gumloop.com/api-reference/organization/get-audit-logs.md",
+      "https://forum.gumloop.com/t/are-legacy-workflows-unavailable-for-new-accounts/3675"
+    ],
+    "failurePolicy": "Failed URLs were not treated as read. Extensionless successes are individually listed in primarySources; inaccessible connector-activity detail and forum eligibility were excluded."
+  },
+  "originalityAndSourceBudgets": {
+    "policy": "Maximum 200 source-derived words per page cumulatively across body, tables, FAQ and displayed answer. Maximum 25 quoted words per page. Bounds above deliberately include conservative allowance for related short synthesis and labels; they are not verbatim source extracts.",
+    "competitorExpressionUsed": false,
+    "directSourceQuotations": "No quoted passages. Short exact interface and tool labels are retained where necessary; no individual source contributes more than 25 such label words.",
+    "majorityOriginalAnalysis": "Buyer priorities, agent-role allocation, fictional inbound evaluation, review packet, stale approval, interruption table, incident responsibilities, accepted-handoff definition and purchasing conclusion are original editorial analysis. Documentation claims are confined to short attributed passages.",
+    "notClaimed": ["Live tests", "Performance benchmark", "Customer deployment", "Legal compliance conclusion", "Autonomous-sales result", "Universal before-send approval default", "Automatic cross-system rollback", "Equivalent product nodes"]
+  },
+  "verification": {
+    "bodyWords": 1951,
+    "faqWords": 278,
+    "readableBodyAndFaqWords": 2229,
+    "wordCountMethod": "Node read-only script: remove frontmatter, replace Markdown links with labels, remove Markdown heading/table/emphasis markers and separator rows; count alphanumeric words with internal apostrophes or hyphens. FAQ question and answer strings counted separately. Excludes title, description, answer summary and CTA metadata.",
+    "faqPairs": 7,
+    "duplicateBodyFaq": false,
+    "emDashes": 0,
+    "externalVendorHyperlinksInBody": 0,
+    "numericalVendorPricing": false,
+    "sourceReferencesCount": 20,
+    "sourceReferencesFormat": "Exact successfully opened primary URLs, pipe-separated",
+    "internalLinks": [
+      {"url": "/vendors/ai-crm-revops-tools", "evidence": "Existing vendors/ai-crm-revops-tools/index.html checked with ls; local validity only."},
+      {"url": "/blog/hubspot-vs-salesforce-vs-attio-crm-operations", "evidence": "Existing content file found and read relevant excerpt."},
+      {"url": "/blog/smartlead-vs-lemlist-vs-saleshandy-outbound-sales", "evidence": "Existing format reference read."}
+    ],
+    "cta": "/submit-requirement?source=blog-shortlist&topic=ai-sales-workflows&article=lindy-vs-relevance-ai-vs-gumloop-sales-workflows",
+    "image": "/assets/blog-thumbnails/lindy-relevance-gumloop-sales-workflows.webp",
+    "imageScope": "Assigned path referenced only. Parent handles image creation and integration; asset existence and visual rendering not asserted.",
+    "writeScope": "Only assigned Markdown article and this private audit JSON. No shared index generation, asset editing, commit, push or deployment."
+  },
+  "primaryClaimScopeWarnings": [
+    "Current Lindy documentation was verified, but no authoritative current numeric version or universal migration/deprecation date was established. The article describes the documented employee/skills/routines experience and explicitly retains conditional Workflows availability.",
+    "Lindy shared Slack write guardrails must not be generalized to every personal, scheduled, API or browser context.",
+    "Gumloop's current agent product is verified; the inaccessible staff forum was not used to assert that legacy workflows are unavailable to all new accounts.",
+    "Relevance AI's opened Approval Mode page uses Autopilot/Human-in-the-Loop labels. Other troubleshooting snippets use different wording; the article cites the opened control page and requires account demonstration.",
+    "CRM operations are scoped to Lindy's documented generic CRM writes, Relevance AI's specific HubSpot examples and Gumloop's Salesforce tool list. Custom schemas, permissions and associations remain buyer tests.",
+    "Retries, pause, terminate and version restoration do not prove exactly-once delivery or reversal of external actions. These are proposed acceptance tests, not observed results.",
+    "Log retention, immutable audit guarantees, all-plan availability and complete payload export were not established. The article asks buyers to confirm them rather than implying equivalence."
+  ]
+}

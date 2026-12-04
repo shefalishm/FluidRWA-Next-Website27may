@@ -1,0 +1,294 @@
+{
+  "article": "content/blog/clay-vs-fullenrich-vs-prospeo-lead-enrichment.md",
+  "title": "Clay vs FullEnrich vs Prospeo: B2B Lead Enrichment and Data Quality",
+  "dataChecked": "2026-12-04",
+  "auditVisibility": "Private editorial audit; not public article copy",
+  "scope": "Buyer guide for correctly matched contact enrichment and reversible CRM repair, separate from campaign operation and prospecting-stack selection.",
+  "research": {
+    "tool": "web.run search_query and open",
+    "initialQueries": [
+      "Clay vs FullEnrich vs Prospeo enrichment waterfall comparison",
+      "best B2B data enrichment tools Clay FullEnrich Prospeo"
+    ],
+    "selection": "Opened the first ten distinct relevant editorial pages in the combined returned result list, tool result IDs turn1813search0 through turn1813search9. This describes returned-tool selection order only, not organic search position.",
+    "limitations": [
+      "Two queries were submitted together. The tool returned an aggregated result list without per-query rank attribution, search-engine identity, location or personalization controls. Google top-ten placement cannot be established.",
+      "No AI answer engine was queried and no citation-placement evidence was returned. No AI citation position is claimed.",
+      "Search snippets and opened page text differed in places. For example, Clay provider counts varied across snippets and opened text; Getcleed's search title mentioned coverage while the opened title mentioned price. These are not adopted as stable product facts.",
+      "The first ten-page open returned selected line windows and a long response with truncation. Additional targeted opens were made to read relevant product, evaluation, limitations and methodology passages. Read status means relevant extracted text read, not every line, linked page, image or embedded video inspected.",
+      "HTML extraction is not an authenticated application test. No paid account, API result, CRM write or delivery outcome was observed.",
+      "Relative update labels and search metadata are not reliable substitutes for absolute source publication dates. Dates shown by the source are retained separately where available.",
+      "The Hunter result was returned on mcp.cms.hunter.io, not hunter.io. Its exact observed URL is recorded; its vendor-authored benchmark is not used as independent evidence.",
+      "FullEnrich's list-building guide redirected to a shorter canonical slug. The final opened canonical URL is used in sourceReferences."
+    ],
+    "competitors": [
+      {
+        "url": "https://www.getcleed.com/blog/data-enrichment-tools",
+        "titleObserved": "Best Data Enrichment Tools in 2026: 11 Tools Compared on Match Rate, Price, and Freshness",
+        "readStatus": "Opened; relevant extracted introduction, model taxonomy, comparison and Prospeo sections read; targeted reopen.",
+        "coverage": "Distinguishes match rate from accuracy, compares data models and freshness, discusses credit economics and third-party test claims. Sells an adjacent signal tool.",
+        "gapUsed": "Narrow to employer identity, field-specific timestamps and accepted CRM yield. Do not adopt its test numbers, universal freshness statements or vendor taxonomy as product evidence.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.clay.com/guides/best/data-enrichment-tools",
+        "titleObserved": "10 Best Data Enrichment Tools 2026: How to enrich leads and accounts",
+        "readStatus": "Opened; relevant comparison, Clay, FullEnrich, selection and FAQ passages read; targeted reopen.",
+        "coverage": "Broad shortlist spanning contact, company and technology data; waterfall, AI research and CRM positioning. Explicitly discloses Clay ownership and self-placement first.",
+        "gapUsed": "Compare control ownership rather than provider-count superiority. Avoid repeating its narrow characterization of FullEnrich as lacking a prospecting UI, which current FullEnrich help contradicts.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://fullenrich.com/tools/b2b-data-vendors",
+        "titleObserved": "12 Best B2B Data Providers and Vendors in 2026",
+        "readStatus": "Opened; relevant waterfall, FullEnrich, Clay and recommendation passages read; targeted reopen.",
+        "coverage": "Segments waterfall providers and suites, describes geographical source ordering, promotes FullEnrich accuracy and own verification claims. Commercially interested source.",
+        "gapUsed": "Use primary help for status semantics and matching; do not turn self-awarded accuracy leadership or geographical claims into an independent winner.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://data.broker/compare/data-enrichment-tools",
+        "titleObserved": "Best data enrichment tools: 8 compared",
+        "readStatus": "Opened; relevant introduction, API-versus-CRM, broker checks and limitations read; targeted reopen.",
+        "coverage": "Compares credit and price models, CRM versus API destinations, resale rights, provenance and registry observations. Discloses no accuracy testing.",
+        "gapUsed": "Focus on internal CRM repair rather than resale; add protected fields, ambiguous-person review and retry acceptance evidence. Do not adopt registry or legal conclusions.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://noord50.com/b2b-data-enrichment-tools/",
+        "titleObserved": "Best B2B data enrichment tools: features, pricing and comparison",
+        "readStatus": "Opened; relevant taxonomy, Prospeo, Clay, FullEnrich and selection passages read; targeted reopen.",
+        "coverage": "Agency perspective emphasizing European data, a Prospeo preference, managed versus configured waterfalls and phone-credit tradeoffs. Labels its own usage experience as non-benchmark evidence.",
+        "gapUsed": "Avoid adopting agency outcomes as universal quality. Add exact Prospeo filter defaults, null handling and source-status preservation across a CRM handoff.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://latenode.com/blog/data-enrichment-tools",
+        "titleObserved": "12 Best Data Enrichment Tools in 2026: Contact Data, Company Data and Enrichment Workflows Compared",
+        "readStatus": "Opened; relevant tool taxonomy, selection, write rules, joint-workflow and comparison passages read; targeted reopen.",
+        "coverage": "Separates enrichment jobs, discusses overwrite protection, deduplication, regional tests, pricing and workflow automation. Existing coverage already includes staging changed fields.",
+        "gapUsed": "Add a single employer-change scenario, product-specific status mapping and reversible handoff tests. Staging is useful shared practice, not claimed as an exclusive discovery.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.usecoil.com/blog/best-data-enrichment-tools",
+        "titleObserved": "Data Enrichment Tools in 2026: 10 Compared, With Prices",
+        "readStatus": "Opened; relevant taxonomy, Clay, FullEnrich, Prospeo and limitations passages read; targeted reopens.",
+        "coverage": "Separates company, contact, email and phone enrichment. Discusses incomparable credits, rendering limitations, conflicting figures and an integration with Prospeo.",
+        "gapUsed": "Replace a numerical price grid with a workload quote and acceptance rubric. Preserve vendor verification vocabulary and distinguish use-time checks from billing windows.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://resources.rework.com/tools/sales-intelligence/best-data-enrichment-tools-2026",
+        "titleObserved": "Best Data Enrichment Tools in 2026: 14 Tools Compared on Accuracy, Credit Models and Compliance",
+        "readStatus": "Opened; relevant job categories, billing, accuracy, privacy, team-fit and selection passages read; targeted reopens.",
+        "coverage": "Broad role and stage matrices, miss billing, rollover, vendor accuracy claims and regulatory discussion. Explicitly distinguishes unlike accuracy measures.",
+        "gapUsed": "Offer concrete record-level purchase gates rather than broad stage ratings. Do not repeat badges, numerical accuracy claims or legal interpretation.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://marketintelligencetools.com/rankings/data-enrichment-tools/",
+        "titleObserved": "Data Enrichment Tools: 10 B2B Platforms Ranked (2026)",
+        "readStatus": "Opened; ranking criteria, Clay feature/limitation passages, bulk limits and exit-term passages read; targeted reopens.",
+        "coverage": "Ranks tools using source count, claimed accuracy, CRM refresh, costs, batch limits and contract terms; includes vendor case studies and user quotations.",
+        "gapUsed": "Reject source count as a proxy for correct identity. Add marginal accepted records by provider and separate uncertainty from a populated field. No quoted reviews or case-study results reused.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://mcp.cms.hunter.io/blog/mcp-data-enrichment/",
+        "titleObserved": "MCP for Data & Lead Enrichment: 10 Servers Reviewed (2026)",
+        "readStatus": "Opened; methodology, company-matching criteria, result tables and scope caveats read; targeted reopen.",
+        "coverage": "Vendor-authored company-enrichment exercise, source transparency, field-level errors and company identity. Says Clay's company database was exercised rather than its waterfall; some services called directly rather than through MCP.",
+        "gapUsed": "Do not extrapolate this exercise into contact-email accuracy or waterfall rankings. Propose contact/employer and CRM preservation tests with no fabricated outcomes.",
+        "publicSourceDerivedWords": 0
+      }
+    ]
+  },
+  "gapCoverageMatrix": [
+    {
+      "buyerIssue": "Provider selection and workflow ownership",
+      "competitorCoverage": "Common in Clay, FullEnrich, Noord50 and Rework lists, generally framed as flexible versus managed.",
+      "articleAddition": "Provider-disable and input-change demonstrations; marginal accepted contribution per provider; named maintenance owner.",
+      "section": "Clay: Buy Configurability With an Operating Owner"
+    },
+    {
+      "buyerIssue": "Identity before contactability",
+      "competitorCoverage": "Hunter discusses company identity explicitly; broad lists often emphasize returned fields and coverage.",
+      "articleAddition": "One employer-change file with namesakes, subsidiary ambiguity and an existing opportunity; business decision stays with CRM owner.",
+      "section": "Start With an Employer Change, Not a Clean Demo List"
+    },
+    {
+      "buyerIssue": "Coverage versus accuracy",
+      "competitorCoverage": "Getcleed and Rework already distinguish unlike metrics.",
+      "articleAddition": "Accepted yield denominator includes all eligible inputs; unresolved and rejected results remain visible by geography and input completeness.",
+      "section": "Catch-All, Accuracy and Coverage Need Separate Decisions"
+    },
+    {
+      "buyerIssue": "Catch-all and API configuration",
+      "competitorCoverage": "Verification is widely mentioned; inspected list passages do not give this three-product status-mapping exercise.",
+      "articleAddition": "Prospeo verified-only default, FullEnrich Probably valid semantics and prohibition on automatic cross-vendor category translation.",
+      "section": "Prospeo: Make the Request Match Your Acceptance Rule"
+    },
+    {
+      "buyerIssue": "Staleness and provenance",
+      "competitorCoverage": "Getcleed covers decay; DataBroker and Hunter discuss provenance.",
+      "articleAddition": "Lookup time versus observation time, job-change timestamp scope, successful provider versus original collection source, and FullEnrich export timing.",
+      "section": "Preserve Freshness and Provenance at Field Level"
+    },
+    {
+      "buyerIssue": "Privacy and permitted data types",
+      "competitorCoverage": "Rework includes laws and vendor badges; DataBroker addresses resale rights.",
+      "articleAddition": "Narrow operational check on FullEnrich recruitment-only personal emails, API availability despite interface toggle, and restrictions protected against enrichment writes.",
+      "section": "Limit Data Collection to the Intended Job"
+    },
+    {
+      "buyerIssue": "CRM handoff and recovery",
+      "competitorCoverage": "Latenode includes staging and overwrite protection; many pages list CRM integrations.",
+      "articleAddition": "HubSpot uncertain-match review plus a six-case evidence table including old opportunity context and timeout/retry reconciliation.",
+      "section": "Make CRM Handoff Reversible"
+    }
+  ],
+  "primarySources": [
+    {
+      "url": "https://university.clay.com/docs/building-a-data-waterfall",
+      "title": "Waterfalls",
+      "readStatus": "Opened and relevant instructions read, lines 97-131.",
+      "sourcePublicationDate": null,
+      "sourceDateNote": "No absolute publication/update date observed in the relevant extracted text.",
+      "claimsSupported": ["Provider reordering, adding, deleting and skipping", "Input mapping and run conditions", "Optional successful-provider output", "Reusable templates"],
+      "unknowns": ["Original collection source for every returned field", "Performance on the buyer's list", "Plan entitlements and complete workflow billing"],
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.fullenrich.com/en/articles/12785389-how-to-enrich-contacts-in-fullenrich-a-step-by-step-guide",
+      "title": "How to Enrich Contacts in FullEnrich: A Step-by-Step Guide",
+      "readStatus": "Opened; input, integration, export and retention passages read, including targeted reopen.",
+      "sourcePublicationDate": null,
+      "sourceDateNote": "Opened page says Updated over a week ago; search snippet displayed September 29, 2026. Neither is promoted to a verified publication date.",
+      "claimsSupported": ["Multi-provider contact enrichment", "Manual, bulk, API and no-code entry points", "Profile URL or name/company matching inputs", "CSV export and HubSpot push", "Enriched contacts deleted three months after enrichment"],
+      "unknowns": ["Whether buyer can exclude underlying providers or reorder them", "Per-field original-source transparency", "Deletion from backups, exports and downstream systems", "Current contracted throughput"],
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.fullenrich.com/en/articles/9541151-how-we-verify-emails",
+      "title": "How We Verify Emails",
+      "readStatus": "Opened; full relevant verification and status text read.",
+      "sourcePublicationDate": null,
+      "sourceDisplayedDate": "2026-10-07",
+      "sourceDateNote": "Absolute displayed date; whether publication or update is not specified.",
+      "claimsSupported": ["Valid, Probably valid, Catch-all and Invalid categories", "High probability API label for Probably valid", "Catch-all mailbox-check limitation", "Activity evidence may be historical"],
+      "unknowns": ["Independent accuracy and bounce outcomes", "Equivalence with another vendor's verification categories"],
+      "excludedClaims": ["Vendor bounce-rate figures", "Vendor benchmark results", "Suggested secondary-domain sending tactic", "Recommendation against all external re-verification"],
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.fullenrich.com/en/articles/12086823-your-1st-hubspot-push",
+      "title": "Your 1st HubSpot Push",
+      "readStatus": "Opened through primary help link; matching, field previews and uncertain-match review read.",
+      "sourcePublicationDate": null,
+      "sourceDisplayedDate": "2025-11-11",
+      "sourceDateNote": "Absolute displayed date; not changed to the article's check date.",
+      "claimsSupported": ["Field-update preview and mapping", "Uncertain matches require review before push"],
+      "unknowns": ["Observed behavior in an authenticated CRM", "Every duplicate scenario", "Other CRM connectors", "Rollback and retry guarantees"],
+      "publicSourceDerivedWordUpperBound": 70,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.fullenrich.com/en/articles/12557237-how-to-activate-personal-email-enrichment",
+      "title": "How to Activate Personal Email Enrichment",
+      "readStatus": "Opened; relevant full text read.",
+      "sourcePublicationDate": null,
+      "sourceDisplayedDate": "2026-05-13",
+      "sourceDateNote": "Absolute displayed date; publication versus update not specified.",
+      "claimsSupported": ["Personal email feature limited to recruitment outreach", "Sales prospecting and advertising tracking excluded", "API availability independent of interface toggle"],
+      "unknowns": ["Application of law to a particular buyer or audience", "Automated enforcement of use restrictions"],
+      "publicSourceDerivedWordUpperBound": 130,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.fullenrich.com/en/articles/13655121-how-to-build-and-enrich-prospect-lists",
+      "requestedUrl": "https://help.fullenrich.com/en/articles/13655121-how-to-build-and-enrich-prospect-lists-with-fullenrich-search",
+      "title": "How to Build and Enrich Prospect Lists",
+      "readStatus": "Opened after redirect; relevant search, filter, list and enrichment instructions read.",
+      "sourcePublicationDate": null,
+      "sourceDateNote": "Relative update label only in opened text.",
+      "claimsSupported": ["Built-in people and company search", "Filtering, enrichment and export workflow"],
+      "unknowns": ["Independent search coverage", "Database ownership architecture", "Plan-specific access"],
+      "publicSourceDerivedWordUpperBound": 65,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://prospeo.io/api-docs/enrich-person",
+      "title": "Enrich a person",
+      "readStatus": "Opened on canonical Prospeo domain; request controls, matching minimums and ambiguity warning read with targeted reopen.",
+      "sourcePublicationDate": null,
+      "sourceDateNote": "No absolute date adopted from this page; search metadata for the API overview is not transferred to this endpoint.",
+      "claimsSupported": ["Name/company, profile URL, work email and person ID matching inputs", "Company-name ambiguity warning and domain recommendation", "only_verified_email defaults false", "Separate mobile request controls"],
+      "unknowns": ["Identity accuracy on incomplete or conflicting buyer inputs", "Guaranteed delivery", "Native CRM entitlements"],
+      "excludedClaims": ["Numerical credit costs", "Repeat billing window as evidence of freshness"],
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://prospeo.io/api-docs/person-object",
+      "title": "Person object",
+      "readStatus": "Opened; identity, nullability, employment, timestamp, mobile and email fields read with targeted reopen.",
+      "sourcePublicationDate": null,
+      "sourceDateNote": "No absolute source date observed in relevant text.",
+      "claimsSupported": ["Nullable fields", "VERIFIED/UNAVAILABLE email status and revealed flag", "SMTP/BOUNCEBAN verification methods", "Multiple current jobs and main-job key", "last_job_change_detected_at means detected job change"],
+      "unknowns": ["Email verification timestamp", "Equivalence to FullEnrich categories", "Original collection source for each field", "Independent verification performance"],
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.prospeo.io/en/article/api-rate-limits-19vqf50/",
+      "title": "API Rate Limits",
+      "readStatus": "Opened; search/enrichment split, bulk counting, limit errors and update label read.",
+      "sourcePublicationDate": null,
+      "sourceDateNote": "Displayed Updated on: 01/07/2026 retained verbatim as ambiguous day/month notation; not normalized.",
+      "claimsSupported": ["Search and enrichment rate limits separated by plan", "Bulk enrichment counts each submitted record", "429 RATE_LIMITED on limit exhaustion"],
+      "unknowns": ["Negotiated account limits", "Client-specific retry implementation", "End-to-end throughput"],
+      "publicSourceDerivedWordUpperBound": 110,
+      "verbatimQuoteWords": 0
+    }
+  ],
+  "sourceBudgetMethod": "Conservative per-page upper bounds cover source-derived body, table, FAQ and repeated positioning. Shared status comparisons are allocated to both relevant sources. Each page remains below 200 words; source titles and field names are factual labels, with no expressive quotations. Competitor expression is not reused. Most article text is original buyer interpretation, scenario design and proposed acceptance criteria.",
+  "claimScopeWarnings": [
+    "No independent accuracy, coverage, delivery, customer or latency outcomes measured or asserted.",
+    "A managed-waterfall starting point is not a claim FullEnrich lacks search; primary search guide explicitly supports the FAQ correction.",
+    "No assertion that Prospeo exposes a buyer-configurable provider cascade, or that BOUNCEBAN equals another vendor's catch-all category.",
+    "Clay successful-provider attribution is not represented as original collection provenance for every field.",
+    "FullEnrich three-month contact retention statement is not represented as deletion across all systems.",
+    "No numerical vendor pricing, legal conclusion, certification guarantee or permission-to-contact conclusion.",
+    "Plan entitlements, provider exclusions, per-field source dates, CRM rollback and end-to-end deletion remain contractual or demonstration requirements.",
+    "Buyer exercises are proposed, including fictional difficult records; no fabricated test results or customers."
+  ],
+  "editorialChecks": {
+    "readableBodyWords": 2170,
+    "readableFaqWords": 278,
+    "readableBodyPlusFaqWords": 2448,
+    "titleWords": 11,
+    "countMethod": "Strip frontmatter from body; retain headings, table cells and link labels; omit Markdown separators, link URLs and markup; count alphanumeric tokens with internal apostrophes, underscores or hyphens as one word. FAQ includes seven questions and seven answers. Title and other frontmatter display metadata reported separately or excluded.",
+    "faqPairs": 7,
+    "duplicateBodyFaq": false,
+    "emDashes": 0,
+    "externalVendorHyperlinksInBody": 0,
+    "numericalVendorPricing": false,
+    "publicInternalResearchProgressProse": false,
+    "dateFields": "2026-12-04",
+    "displayDateLabel": "December 4, 2026",
+    "imageAndSocialImage": "/assets/blog-thumbnails/clay-fullenrich-prospeo-lead-enrichment.webp",
+    "imageScope": "Path reserved and locked; asset creation and integration belong to parent task. No image created or edited.",
+    "secondaryCategoryValidated": "lib/routes.ts includes ai-crm-revops-tools; reference article uses /vendors/ai-crm-revops-tools.",
+    "relatedArticlesValidated": ["content/blog/hubspot-vs-salesforce-vs-attio-crm-operations.md", "content/blog/clay-vs-apollo-vs-instantly-sales-prospecting.md"],
+    "existingArticleDifferentiation": "Existing Clay/Apollo/Instantly guide covers enrichment versus sequencing and suppression. New guide compares three enrichment choices using input identity, status semantics, field freshness, provider contribution and reversible CRM repair.",
+    "writeScope": ["content/blog/clay-vs-fullenrich-vs-prospeo-lead-enrichment.md", "docs/audits/clay-vs-fullenrich-vs-prospeo-lead-enrichment-2026-12-04.json"],
+    "sharedFilesChanged": false,
+    "indexGenerated": false,
+    "assetsEdited": false,
+    "commitPushOrDeploy": false
+  }
+}
