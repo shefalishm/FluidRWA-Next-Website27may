@@ -1,0 +1,289 @@
+{
+  "article": "content/blog/stablecoin-wrong-network-recovery-business-guide.md",
+  "title": "Stablecoin Sent to the Wrong Network: What Businesses Can Recover and What They Cannot",
+  "dataChecked": "2026-12-06",
+  "auditVisibility": "Private editorial audit; not public article copy",
+  "scope": "Business incident triage and procurement readiness for wrong-network stablecoin transfers. Separate from commercial refund entitlement and ledger reconciliation.",
+  "research": {
+    "tool": "web.run search_query, open and one primary-document link click",
+    "initialQueries": [
+      "stablecoin sent wrong network recovery USDC business",
+      "site.help.coinbase.com asset recovery unsupported network",
+      "site.circle.com wrong network USDC recover",
+      "site.help.bridge.xyz wrong network recovery",
+      "crypto sent wrong network recover guide Binance Academy Ledger Koinly",
+      "\"sent\" \"wrong network\" \"recover\" guide -site:reddit.com -site:youtube.com"
+    ],
+    "additionalQueries": [
+      "site.help.coinbase.com \"Recover unsupported\" crypto",
+      "site.support.usdc.circle.com \"wrong\"",
+      "site.help.circle.com \"Sent USDC\" \"wrong\"",
+      "site.help.safe.global wrong chain recover assets",
+      "site.support.metamask.io sent tokens wrong network",
+      "site.support.kraken.com \"deposit\" \"missing\" \"memo\"",
+      "site.help.coinbase.com \"destination tag\" \"memo\" missing",
+      "site.circle.com \"USDC.e\" \"Arbitrum\" \"recoverable\""
+    ],
+    "selection": "Topic-relevant editorial and troubleshooting pages selected from returned search results. Nine distinct competitor/adjacent editorial pages successfully opened with relevant text read; three other relevant editorial opens failed. Nine pages span seven publishers, including three related Crypto University pages. No claim of nine independent publishers or full-market coverage.",
+    "limitations": [
+      "Search results are tool-returned results, not observed Google top-ten rankings. No Google location, personalization or ranking capture was performed.",
+      "No AI answer-engine session or citation placement was observed. No AI citation, citation recovery or search-placement claim is made.",
+      "Read status means relevant extracted article text was read, not every line, embedded media, linked page or authenticated workflow. Some multi-open outputs were truncated; core primary documents were reopened in focused batches.",
+      "LassoCrypto, Raven Wallet and TrueMoneyTalk were found in search but could not be opened. Their snippets are not treated as read articles or factual validation.",
+      "The Safe help article linked from the CLI guide and an initially guessed Kraken missing-memo URL could not be opened. Safe's official technical guide and Kraken's actual deposit-recovery guide were read instead.",
+      "No authenticated recovery tool, production wallet, exchange account, API or deliberate misrouted transfer was tested. No recovery rate, response time or customer result is asserted.",
+      "Search returned unsolicited recovery-oriented videos, social posts and suspicious support-number documents. These were not used for factual claims, contact routes or instructions.",
+      "Searches of help.bridge.xyz produced no usable primary wrong-network article. The required USDC Bridge scope is supported by Circle's USDC Bridge help, not inferred to describe Bridge.xyz or Stripe's Bridge business.",
+      "Current retrieved documentation may have changed since its original publication. The editorial review date is not represented as a source publication date.",
+      "Availability in Coinbase's recovery flow depends on the exact asset, network and account. Public help does not establish equal eligibility for Prime, Commerce or other business products.",
+      "No image was inspected or created. Assigned image path is retained; scene wording in imageAlt is provisional pending the parent's artwork refinement."
+    ],
+    "competitors": [
+      {
+        "url": "https://alignlabs.dev/guides/sent-usdt-to-wrong-network",
+        "titleObserved": "What to do if you send USDT or USDC to the wrong network or address",
+        "readStatus": "Opened; control taxonomy, table, self-custody, Safe, exchange and issuer passages read.",
+        "sourceDisplayedDate": "2026-11-02",
+        "coverage": "Receiving-address control, EVM versus non-EVM, exchange recovery, memos, multisigs, issuer finality and prevention. Commercial payment-provider perspective.",
+        "gapUsed": "Replace broad yes/usually table outcomes with authorization gates; independently verify Coinbase eligibility rather than adopt blanket incorrect-network wording; add replacement-payment approval and evidence minimization.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://cryptouniversity.network/guides/how-to-check-wrong-blockchain-network",
+        "titleObserved": "How to Check Whether You Selected the Wrong Blockchain Network",
+        "readStatus": "Opened; network/address distinction, chain IDs, post-send diagnosis and memo passages read.",
+        "sourceDisplayedDate": "2026-09-18",
+        "coverage": "Network labels and standards, address formats, gas, chain IDs, explorer checks, memo and prevention routine.",
+        "gapUsed": "Do not infer another-chain settlement from transaction-not-found. Preserve queued, unavailable and unresolved states; avoid time-to-diagnose claims and simplistic explorer-label conclusions.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://stablecoininsider.org/how-to-recover-usdc-sent-to-the-wrong-network/",
+        "titleObserved": "How to Recover USDC Sent to the Wrong Network (2026)",
+        "readStatus": "Opened; native-contract matching, self-custody, custodian, contract, CCTP and recovery-closure passages read.",
+        "sourceDisplayedDate": "2026-08-27",
+        "coverage": "Strong asset-identity emphasis, issuer inability to reverse, destination-control taxonomy, CEX evidence and bridging after access.",
+        "gapUsed": "Retain useful token-identity and later-transfer distinction without copying wording. Avoid forcing every wrapper into a counterfeit-or-loss category and avoid blanket non-EVM-loss conclusions. Add account-credit and supplier-acceptance closure gates.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.cjsoi.com/articles/stablecoin-sent-to-wrong-network",
+        "titleObserved": "Stablecoin Sent to the Wrong Network: What Can Be Recovered?",
+        "readStatus": "Opened; triage, address control, self-custody, contract and official support references read; targeted reopen for custodial passage.",
+        "sourceDisplayedDate": "2026-10-27",
+        "coverage": "Chain/token/control checks, exchange support, issuer limitations, contracts and recovery checklist.",
+        "gapUsed": "Topic already includes business-relevant triage. Add explicit role separation, safe evidence sharing, no key-export workflow, product-scoped Coinbase comparison and concrete procurement/tabletop acceptance evidence.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://achivx.org/glossary/wrong-network-transfer/",
+        "titleObserved": "Wrong network transfer",
+        "readStatus": "Opened; glossary definition, Circle source table and bridged-token warning read.",
+        "sourceDisplayedDate": "2026-11-15",
+        "coverage": "Short definition includes unsupported token versions as well as chains; quotes Circle irreversibility and USDC.e deposit warnings.",
+        "gapUsed": "Use primary Circle asset lists and Mint support instead of reusing quotations. Add a route register that includes token identifier, account product and memo, not network label alone.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://cryptouniversity.network/guides/how-to-fix-wallet-wrong-network",
+        "titleObserved": "How to Fix a Wallet That Shows the Wrong Network",
+        "readStatus": "Opened; local display causes, network settings and explorer/balance passages read.",
+        "sourceDisplayedDate": "2026-09-18",
+        "coverage": "Display issue versus actual transfer, token import, chain ID, RPC and testnet mistakes.",
+        "gapUsed": "Do not equate explorer-visible tokens with safety or spending authority. Require approved wallet operation, token identity and chain-specific authorization.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://cryptouniversity.network/guides/fix-wrong-network-error-dapp",
+        "titleObserved": "How to Troubleshoot a dApp That Says Wrong Network",
+        "readStatus": "Opened; relevant introduction and connection-warning distinction read, including targeted reopen.",
+        "sourceDisplayedDate": "2026-09-18",
+        "coverage": "Adjacent troubleshooting topic: chain-ID mismatch in a connected app is not itself a lost-funds event.",
+        "gapUsed": "Keep incident verification ahead of interface changes and do not mistake a wallet banner for evidence of an executed payment. This is adjacent coverage, not a full recovery competitor.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.blog.blockscout.com/sent-crypto-to-wrong-network/",
+        "titleObserved": "Sent Tokens to the Wrong Network? Here's How to Check If They're Actually Lost",
+        "readStatus": "Opened; three-case table, EVM control, exchange deposits, evidence and contract-loss passages read.",
+        "sourceDisplayedDate": "2026-03-04",
+        "coverage": "Explorer-led diagnosis, same-address cases, exchange credit and permanent-loss scenarios. Promotes publisher's explorer and bridge interface.",
+        "gapUsed": "Do not adopt automatic-exchange-resolution expectations, shared-address generalizations or confirmations as universal proof of finality. Require exact provider eligibility and receiving-side credit evidence.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://txsonar.com/kraken-deposit-missing",
+        "titleObserved": "Kraken deposit missing",
+        "readStatus": "Opened; full short relevant diagnostic, support, fee and limitation text read.",
+        "sourceDisplayedDate": "2026-08-11 source-check label, not verified publication date",
+        "coverage": "Confirmation thresholds, route mismatch, memos, minimum deposits, support-only recovery and claimed unrecoverable routes.",
+        "gapUsed": "Verify Kraken process from Kraken, omit numeric fees and unverified route blacklist. Add minimum-aware small-transfer test, no published fixed recovery deadline and case-specific approval conditions.",
+        "publicSourceDerivedWords": 0
+      }
+    ],
+    "unavailableCompetitors": [
+      {"url": "https://lassocrypto.com/guides/sent-crypto-to-the-wrong-network", "status": "Search result found; open returned Internal Error/not accessible. Not counted as read."},
+      {"url": "https://ravenwallet.pro/blog/usdc-wrong-network", "status": "Search result found; open returned Internal Error/not accessible. Not counted as read."},
+      {"url": "https://truemoneytalk.com/article/usdc-sent-to-wrong-network/", "status": "Search result found; open returned Internal Error/not accessible. Not counted as read. Search snippet's same-contract-address claim was not adopted."}
+    ]
+  },
+  "gapCoverageMatrix": [
+    {"buyerIssue": "Self-custody versus custodial versus contract wallet", "competitorCoverage": "Common in Align, CJSOI, Stablecoin Insider and Blockscout.", "articleAddition": "Operational owner and stop conditions for each category, including watch-only and policy restrictions.", "section": "Recovery at a Glance"},
+    {"buyerIssue": "Actual transaction state", "competitorCoverage": "Explorer checks common; Crypto University makes an overly definite not-found inference.", "articleAddition": "Queued order versus hash, unresolved explorer result, failed/pending/completed distinction and two-sided bridge evidence.", "section": "Stop, Verify and Classify Before Trying to Recover"},
+    {"buyerIssue": "Circle finality versus Coinbase recovery", "competitorCoverage": "Issuer and exchange cases often placed alongside broad irreversibility statements.", "articleAddition": "Distinguish non-custodial inability to reverse from eligible custodial return of accessible assets; account-product caveat.", "section": "Custodial Deposits: Eligibility Is the Gate"},
+    {"buyerIssue": "Contract-wallet recovery", "competitorCoverage": "Align and CJSOI mention Safe/contracts; Blockscout discusses no-release contracts.", "articleAddition": "Separate signer ownership from deployment and execution authority; Safe-specific prerequisites without commands or key handling.", "section": "Contract Wallets Need a Different Decision Tree"},
+    {"buyerIssue": "Native versus bridged and memo", "competitorCoverage": "Stablecoin Insider and ACHIVX cover token versions; other guides cover memos.", "articleAddition": "Chain can be right while asset version is unsupported; mismatch requires provenance investigation, not automatic counterfeit conclusion.", "section": "Confirm the Token Version and Memo, Not Just the Network"},
+    {"buyerIssue": "Evidence and support safety", "competitorCoverage": "Hashes and secret-sharing warnings widely covered.", "articleAddition": "Data-minimized evidence table, authenticated disposition approval, technical versus policy refusal and separation of gas from unlock solicitations.", "section": "Build a Safe Evidence Pack"},
+    {"buyerIssue": "Commercial continuity and closure", "competitorCoverage": "Limited supplier-payment governance; Stablecoin Insider defines native balance recovery.", "articleAddition": "Replacement-payment authorization, later-recovery agreement and spendable-balance versus customer-credit closure.", "section": "Decide When to Replace the Payment and When to Close the Case"},
+    {"buyerIssue": "Procurement and safe testing", "competitorCoverage": "Most prevention is a small test and network check; TxSonar includes minimums.", "articleAddition": "Token-network-account route register, escalation ownership, no-secret evidence export and synthetic failure rehearsals with passing evidence.", "section": "Procurement Checklist: Buy Exception Handling Before You Need It"}
+  ],
+  "primaryValidation": [
+    {
+      "url": "https://help.circle.com/support/en/sent-usdc-to-the-wrong-address-or-network?id=support_article_view&sysparm_article=KB0011015",
+      "title": "Sent USDC to the wrong address or network",
+      "readStatus": "Opened and relevant full 22-line text read.",
+      "claimsSupported": ["Wrong-address transactions cannot be reversed by Circle", "Wrong-network view and wallet support checks", "Completed transfer exists on network used"],
+      "unknowns": ["Recovery of arbitrary custodial or contract destinations"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 110,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.circle.com/support/en/what-is-circle-s-role-with-the-usdc-bridge?id=kb_article_view&sysparm_article=KB0011099",
+      "title": "What is Circle's role with the USDC Bridge?",
+      "readStatus": "Opened; non-custodial scope, finality, user error and Customer Care evidence passages read.",
+      "claimsSupported": ["Circle does not custody user funds in USDC Bridge", "Cannot reverse completed bridge transactions or access wallets", "Customer Care for issues other than user error, without guarantee", "Requested technical evidence"],
+      "unknowns": ["Outcome for any individual incident", "Other Circle products' contractual remedies"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/recover-unsupported-crypto",
+      "title": "Recover unsupported crypto",
+      "readStatus": "Opened and reopened; eligibility, requirements, workflow, verification and troubleshooting text read.",
+      "claimsSupported": ["Certain assets and networks only", "Coinbase destination and transaction evidence", "Self-custodial recovery destination", "Browser process and fee review", "Ineligible combinations fail", "Recovery receipt must be verified"],
+      "unknowns": ["Live eligible-asset/network inventory", "Applicability to Prime or Commerce", "Account-specific business or regional access", "Actual incident outcome"],
+      "excludedClaims": ["Numeric fee and threshold", "Universal recovery for any EVM deposit", "Guaranteed authenticity of unsupported assets"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://support.kraken.com/articles/crypto-assets-deposit-recovery",
+      "title": "Crypto assets deposit recovery",
+      "readStatus": "Opened; mistake types, evidence requirements, feasibility, fees and timing passages read.",
+      "sourceDisplayedDate": "2026-09-21",
+      "claimsSupported": ["Missing memos, unsupported routes, expired address and hot-wallet cases", "Support requests transaction details", "Fees disclosed before proceeding", "Variable duration and no guaranteed recovery"],
+      "unknowns": ["Case-specific feasibility, fee, timeline and disposition"],
+      "excludedClaims": ["Numeric recovery fees", "Automatic success for an uncredited deposit", "Third-party unrecoverable-route blacklist"],
+      "publicSourceDerivedWordUpperBound": 150,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://support.metamask.com/manage-crypto/move-crypto/send/funds-sent-on-wrong-network/",
+      "title": "I sent crypto to the wrong place",
+      "readStatus": "Opened canonical support page; pending/success, EVM, contract and scam-warning sections read.",
+      "claimsSupported": ["Pending versus successful transaction distinction", "Supported EVM account network switching", "No guarantee of contract-address recovery", "Official support does not request Secret Recovery Phrase or initiate DMs"],
+      "unknowns": ["Enterprise wallet policy, hardware compatibility and contract-wallet execution"],
+      "excludedClaims": ["Seed phrase universally linked to one network", "Blanket loss for any non-EVM case", "Any instruction to export or import keys"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 195,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+      "title": "USDC contract addresses",
+      "readStatus": "Opened; mainnet identity list, testnet distinction and native/bridged warning read.",
+      "claimsSupported": ["Chain-specific USDC identifiers", "Ticker alone not adequate asset identity"],
+      "unknowns": ["Receiver support for a particular identifier", "Other stablecoin issuers' recovery rules"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 100,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.circle.com/support/en/usdc-supported-blockchains-minting-redemption-faqs?id=kb_article_view&sysparm_article=KB0010590",
+      "title": "USDC supported blockchains | minting, redemption, & FAQs",
+      "readStatus": "Opened; Arbitrum native versus bridged identifiers and support text read. Not all chain sections audited.",
+      "claimsSupported": ["Circle Mint supports native Arbitrum USDC, not bridged USDC.e there"],
+      "unknowns": ["Eligibility or recovery disposition of an actual unsupported Mint deposit"],
+      "excludedClaims": ["Marketing performance claims", "Avalanche section contains an apparent Algorand copy error and is not relied on", "Uniform support in every product"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 90,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://docs.safe.global/advanced/cli-guides/recovery-safe-deployment",
+      "title": "Deploy a Recovery Safe",
+      "readStatus": "Opened; possibility warning, eligible-version examples, creation data and target-contract prerequisites read.",
+      "claimsSupported": ["Some Safe wrong-chain deployments can be recreated", "Not always possible", "Creation configuration and matching-address target-chain contracts are prerequisites"],
+      "unknowns": ["Feasibility for any actual Safe", "Newer wallet versions and modules", "Signer or service restrictions"],
+      "excludedClaims": ["CLI commands and private-key arguments", "Universal same-address deployment guarantee"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 130,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://developers.circle.com/cctp",
+      "title": "Cross-Chain Transfer Protocol",
+      "readStatus": "Opened; native-USDC burn-and-mint mechanism read.",
+      "claimsSupported": ["CCTP natively transfers USDC through burn-and-mint"],
+      "unknowns": ["Available route for an incident", "Operational performance and transaction cost"],
+      "excludedClaims": ["Numeric timing and fee claims", "CCTP as a reverse or recovery mechanism"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 70,
+      "verbatimQuoteWords": 0
+    },
+    {
+      "url": "https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/destination-tag-memo-faq",
+      "title": "Destination tags and memos",
+      "readStatus": "Opened; shared-address routing, receiving-platform requirements and incorrect-tag support passages read.",
+      "claimsSupported": ["Some deposits need tag or memo for account attribution", "Receiver determines requirements", "Omission or error can prevent credit", "Support may assist but not guarantee recovery"],
+      "unknowns": ["Memo requirement for a particular stablecoin route"],
+      "excludedClaims": ["Every stablecoin requires a memo", "Guarantee of credit after ticket submission"],
+      "sourcePublicationDate": null,
+      "publicSourceDerivedWordUpperBound": 130,
+      "verbatimQuoteWords": 0
+    }
+  ],
+  "sourceBudgetMethod": "Per-page conservative source-derived word upper bounds include repeated vendor positioning, table and FAQ statements. Original operational proposals are not presented as vendor capabilities or copied editorial findings. No quotations, competitor statistics, case-study results or vendor numeric prices are reused.",
+  "originalDecisionValue": [
+    "Separate four milestones: locate assets, establish authority, execute supported disposition and confirm usable credit.",
+    "Keep commercial replacement-payment approval distinct from technical recovery; agree later-recovery handling first.",
+    "Treat transaction-not-found as unresolved rather than proof of another chain.",
+    "Data-minimized evidence pack with disposition approval and a documented technical-versus-policy refusal.",
+    "Route-level procurement checks and synthetic failure rehearsals without deliberately losing production funds."
+  ],
+  "editorialChecks": {
+    "onlyAssignedMarkdownAndAuditWritten": true,
+    "generatedHtmlIndexImagesScriptsGitDeployUntouched": true,
+    "allFrontmatterValuesJsonQuotedStrings": true,
+    "dates": "2026-12-06",
+    "faqPairs": 8,
+    "faqBody": false,
+    "externalVendorBodyHyperlinks": false,
+    "numericVendorPricing": false,
+    "emDashes": false,
+    "inventedTestsMetricsOrCustomerOutcomes": false,
+    "publicInternalResearchOrPlacementNotes": false,
+    "primaryReferencesCount": 10,
+    "comparisonItemsAndConsiderationAfterTable": true,
+    "imageFlags": "imageLocked, readerFirst and readerImage are string true",
+    "internalGuideTargets": [
+      "stablecoin-payment-refunds-overpayments-exchange-wallets",
+      "how-to-reconcile-stablecoin-payments-bank-statements",
+      "stablecoin-payment-provider-rfp-questions",
+      "circle-cctp-vs-across-vs-stargate-cross-chain-transfers"
+    ],
+    "internalGuideTargetsExist": true,
+    "publishingBuildRun": false,
+    "reasonNoBuild": "Assignment excludes generated files and scripts; source-only structural checks are sufficient for this handoff."
+  },
+  "remainingRisks": [
+    "Recovery eligibility changes and authenticated account-specific support was not observed; recheck official flow for a real incident.",
+    "Image scene alt text needs parent refinement against actual assigned artwork; image creation is outside scope.",
+    "No live publishing render or generator was run; parent review must confirm rendered table/FAQ/CTA behavior.",
+    "No universal technical loss diagnosis is possible without chain, asset, wallet and transaction evidence; article deliberately avoids certainty.",
+    "Legal, contractual and accounting outcomes require the responsible business reviewers and are not determined by this guide."
+  ]
+}

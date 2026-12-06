@@ -1,0 +1,212 @@
+{
+  "article": "content/blog/common-room-vs-usergems-vs-unify-buying-signals.md",
+  "title": "Common Room vs UserGems vs Unify: Which Buying Signals Should Your Sales Team Act On?",
+  "dataChecked": "2026-12-06",
+  "auditVisibility": "Private editorial audit; not public article copy",
+  "scope": "Buying-signal selection through identity, timing, eligibility, CRM action and held qualified meetings. Not a contact-enrichment ranking or outbound deliverability comparison. Pocus excluded as assigned; no standalone product recommendation or acquisition conclusion is made about it.",
+  "formatModelsRead": [
+    "content/blog/clay-vs-fullenrich-vs-prospeo-lead-enrichment.md",
+    "docs/audits/clay-vs-fullenrich-vs-prospeo-lead-enrichment-2026-12-04.json"
+  ],
+  "research": {
+    "tool": "web.run search_query, open, click and find",
+    "queries": [
+      "Common Room vs UserGems vs Unify buying signals comparison",
+      "site.usergems.com help signals overview",
+      "site.unifygtm.com signals plays docs",
+      "site.help.usergems.com signals-overview",
+      "site.commonroom.io/docs scoring merge contacts playbooks",
+      "site.docs.unifygtm.com signals plays suppression",
+      "Common Room UserGems Unify alternatives comparison buying signal tools",
+      "site.commonroom.io/docs playbooks identity resolution merge",
+      "site.unifygtm.com/docs plays suppression",
+      "site.help.usergems.com Signals Overview",
+      "site.unifygtm.com docs Plays",
+      "site.commonroom.io/docs playbooks",
+      "site.commonroom.io/docs merging",
+      "site.support.unifygtm.com suppression",
+      "site.commonroom.io/docs merge Contacts",
+      "site.commonroom.io/docs Salesforce sync",
+      "site.help.usergems.com duplicate Salesforce"
+    ],
+    "selection": "Ten relevant comparison/alternatives articles successfully opened and relevant extracted passages read, with targeted reopens for comparison and limitation sections. Selected for overlap with the assigned products and buying-signal decision, not presented as a search ranking.",
+    "limitations": [
+      "Search tool results are aggregated and lack controlled engine, geography, personalization and per-query organic placement. No observed Google top-ten claim is supported or made.",
+      "No AI answer engine was tested. No AI citation presence, position or recovery claim is supported or made.",
+      "Read means relevant extracted HTML text, not every line, image, embedded video or authenticated app view. Some combined outputs truncated; relevant product and evaluation passages were reopened separately.",
+      "Search snippets sometimes differ materially from opened text. CUFinder snippets show different pricing statements from opened text; The SDR List snippet says December 4 while opened text says November 17. Source dates and commercial claims were not normalized into verified facts.",
+      "Hackceleration's non-www URL failed; the www version opened successfully. The failed URL was https://hackceleration.com/labs/alternatives/common-room-alternatives .",
+      "https://www.lilachbullock.com/usergems-alternatives/ failed to open and is not counted among the ten read comparisons. Its snippet was not used as product evidence.",
+      "UserGems custom first-party guide https://help.usergems.com/signals/custom-signal-ae160 returned content on an initial click but a targeted reopen failed. No unique claim relies on that page; Signals Overview independently states the imported-input methods used publicly.",
+      "Common Room's Signals and Integrations index includes apparently mismatched descriptions beside several native signal names. The public article relies on the broader onboarding and specific workflow/merge/scoring documents instead of those inconsistent rows.",
+      "Common Room documents contain older plan labels in Business Overview and a public-beta availability statement in AI-Native Scoring. No current all-plan entitlement, report availability or universal CRM parity is inferred.",
+      "Unify's support article and newer reference organize triggers differently. The public timing statement is narrowly tied to the reference's record-match and audience evaluation. Support timing figures are not a contractual latency guarantee or prescribed safety delay.",
+      "No account login, signal ingestion, identity test, CRM write, opt-out experiment or meeting outcome was observed. Proposed scenarios and checks are not findings of product performance.",
+      "Competitor ownership, pricing, conversion multiples, match rates, scores and pipeline claims were not adopted. Product mechanics were validated against primary documentation only."
+    ],
+    "competitors": [
+      {
+        "url": "https://www.usetwl.com/blog/common-room-alternatives",
+        "titleObserved": "Common Room Alternatives for Buyer Signals",
+        "sourceDisplayedDate": "Published October 23, 2026; updated November 17, 2026 in opened text",
+        "readStatus": "Opened and targeted reopen; taxonomy, source matrix, integration boundaries and stay-versus-switch discussion read.",
+        "coverage": "Separates a buyer graph from a sending system; maps community, website, product and social inputs; emphasizes plan entitlements and keeping an existing sender. Founder-authored adjacent-vendor page.",
+        "gapUsed": "Add independently checked person/company output types, source-time backfill behavior and distinct record/event/action duplicate controls. Preserve its useful distinction between absent public evidence and absent capability.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://cufinder.io/blog/buying-signals/buying-signal-tools/",
+        "titleObserved": "8 Best Buying Signal Tools, Scored on 7 Criteria [2026]",
+        "sourceDisplayedDate": null,
+        "readStatus": "Opened and targeted reopen; Common Room, UserGems, scoring criteria and limitations read.",
+        "coverage": "Event versus intent distinction, signal breadth, transparency, actionability and weighted vendor scores. Promotes publisher's own tool; makes experience/bake-off assertions not independently reproduced.",
+        "gapUsed": "Do not inherit scores or the narrow UserGems characterization. Replace categorical signal superiority with primary-documented mechanisms and a held-meeting pilot.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://formanorden.com/blog/buying-signal-platforms/",
+        "titleObserved": "6 Best Buying Signal Platforms in 2026: Coverage, Activation, and Pricing Compared",
+        "sourceDisplayedDate": "July 21, 2026; last updated July 2026",
+        "readStatus": "Opened and targeted reopen; comparative matrix, Unify, Common Room and purchase-risk sections read.",
+        "coverage": "Signal-to-execution handoff, maintenance cost, consolidation and contract/export risks. Pricing and availability differ from later pages.",
+        "gapUsed": "Retain procurement/exit questions without repeating unverified acquisitions or obsolete prices. Add explicit freshness clocks, queued restrictions and fixed-cohort outcomes.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.hackceleration.com/labs/alternatives/common-room-alternatives",
+        "titleObserved": "Common Room Alternatives",
+        "sourceDisplayedDate": "Updated 2026, no exact update date adopted",
+        "readStatus": "Opened successfully at www after non-www failure; quick comparison, reasons to switch, Unify and UserGems passages read; targeted reopen.",
+        "coverage": "Seven alternatives, source families, team fit, plan/contract tradeoffs, CRM read-write versus read-only and export questions. Editorial numeric ratings.",
+        "gapUsed": "Go beyond integration labels to record IDs, source evidence, rejection/retry handling and campaign overlap. Do not adopt product scores or a job-change-only UserGems boundary.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://overloop.com/blog/best-tools-for-buying-signal-outreach",
+        "titleObserved": "8 Best Buying Signal Tools for Outbound in 2026",
+        "sourceDisplayedDate": "August 20, 2026; methodology also mentions September 20 for publisher's entry",
+        "readStatus": "Opened and targeted reopen; evidence/permission distinction, comparison matrix, Common Room and UserGems sections read.",
+        "coverage": "Already distinguishes observed evidence from intent and permission, person from account, and first-party from third-party signals. Discloses publisher self-recommendation and documentation rather than app testing.",
+        "gapUsed": "Do not present those shared distinctions as an exclusive discovery. Add specific default/filter traps, backfill timestamps, independent duplicate layers and a qualified-meeting denominator.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://thesdrlist.com/best/best-common-room-alternatives/",
+        "titleObserved": "Best Common Room alternatives for buying signals and intent",
+        "sourceDisplayedDate": "November 17, 2026 in opened methodology text, different from search snippet",
+        "readStatus": "Opened and targeted reopen; complete short comparison table and relevant selection questions read.",
+        "coverage": "Price-ordered alternatives, signal sources, contract structure, channels and small-team fit. Lists product availability without operational validation.",
+        "gapUsed": "Avoid treating listed price or free access as complete-workflow entitlement. Add source-specific acceptance evidence and active-enrollment restriction tests.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.salesgear.io/blog/signal-based-selling-tools/",
+        "titleObserved": "Best signal-based selling tools in 2026",
+        "sourceDisplayedDate": "November 5, 2026",
+        "readStatus": "Opened and targeted reopen; methodology, source matrix, UserGems, Common Room and Unify positioning read.",
+        "coverage": "Signals named by vendor, what happens after an alert, motion fit, plan boundaries and costs. Publisher sells a competing workflow.",
+        "gapUsed": "Add exact explanation semantics and distinguish score penalties from hard campaign exclusion. Do not use claimed guarantees or numerical conversion claims.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.tamtam.ai/best/best-buying-signal-tools",
+        "titleObserved": "What are the best buying signal tools in 2026?",
+        "sourceDisplayedDate": "Review checks inside entries mention November 6, 2026; not treated as page publication date",
+        "readStatus": "Opened and targeted reopen; Common Room, UserGems and Unify advantages and limitations read.",
+        "coverage": "Signals-to-leads, self-service versus sales-led fit, website company/person boundary for some entries, usage credits and read-write CRM gating. Publisher places itself first.",
+        "gapUsed": "Require the exact purchased configuration and a trace of one qualified but non-enrolled record; no inferred current plan availability from this list.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.theleadseeker.com/insights/lead-intelligence/common-room-alternatives-for-sales-intelligence/",
+        "titleObserved": "Common Room Alternatives for Sales Intelligence",
+        "sourceDisplayedDate": null,
+        "readStatus": "Opened; first-party share test, identity versus verification table and commercial-boundary discussion read.",
+        "coverage": "Separates customer intelligence from prospecting, explicitly labels editorial cohort thresholds, distinguishes identity from contact verification and discusses quote scope. Commercially interested publisher.",
+        "gapUsed": "Do not reuse its numerical thresholds. Compare three buyer scenarios using common action gates and separate relationship strength from contact existence.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.usergems.com/blog/best-buyer-signal-platforms-demand-gen",
+        "titleObserved": "Best buyer signal platforms for demand gen teams (2026)",
+        "sourceDisplayedDate": "September 28, 2026",
+        "readStatus": "Opened and find/reopen; signal taxonomy, comparison, routing, UserGems and Common Room discussion read.",
+        "coverage": "Buying groups, contact/account distinction, ad audiences, CRM and sales-engagement routing. Vendor-authored and contains promotional match-rate and pipeline claims.",
+        "gapUsed": "Do not validate competitors or even the publisher's detailed mechanics from a comparative marketing article. Use primary help pages for scoring and matching, and buyer-defined held-meeting outcomes instead of promotional attribution.",
+        "publicSourceDerivedWords": 0
+      }
+    ]
+  },
+  "gapCoverageMatrix": [
+    {"buyerIssue": "Source families and team fit", "competitorCoverage": "All ten cover variants; twl and Lead Seeker explicitly separate buyer intelligence from sending or prospecting.", "articleAddition": "Three overlapping shortlist starting points, action/hold table and a requirement to demonstrate exact purchased sources.", "section": "At a Glance: Buy for the Decision You Need to Make"},
+    {"buyerIssue": "Person versus company evidence", "competitorCoverage": "Overloop and Lead Seeker already explain the boundary; many grids merely label identity level.", "articleAddition": "Unify company-only visitor trigger followed by selected contacts; no invented personal browsing claim. Common Room uncertain-merge recovery and UserGems Salesforce matching cases.", "section": "Unify: Evaluate Every Transition in a Play"},
+    {"buyerIssue": "Relationship quality", "competitorCoverage": "Champion tracking is common in UserGems entries, sometimes with an overly narrow product description.", "articleAddition": "Separate past buyers from trial users and event attendees, check role relevance and route customer expansion differently.", "section": "UserGems: Evaluate the Relationship, Not Just the Move"},
+    {"buyerIssue": "Freshness", "competitorCoverage": "Speed and refresh are discussed generally, with inconsistent universal claims.", "articleAddition": "Event, ingestion, identity and action clocks; Common Room omitted-timestamp backfill trap; source outage and late-event tests.", "section": "Freshness Has More Than One Clock"},
+    {"buyerIssue": "Duplicate control", "competitorCoverage": "Identity resolution and CRM sync are widely listed; inspected passages do not combine the three scoped duplicate controls used here.", "articleAddition": "Person, underlying event and outreach dedupe separated; activity-type key scope and cross-Play overlap rehearsed.", "section": "Deduplicate People, Events and Outreach Separately"},
+    {"buyerIssue": "Score explanation", "competitorCoverage": "Transparency appears in CUFinder and Overloop; custom model ownership appears in builder comparisons.", "articleAddition": "Percentile is not probability, UserGems grade is not a hard filter, and Unify qualification execution is inspected without asserting an undocumented universal score.", "section": "Common Room: Evaluate the Joined Buyer Record"},
+    {"buyerIssue": "Suppression and access", "competitorCoverage": "Overloop discusses permission explicitly; other lists commonly summarize compliance or badges.", "articleAddition": "Effective Unify policy-versus-ruleset exclusions, queued restriction races, Common Room optional restricted roles and explicit operator privilege checks.", "section": "Suppression Must Override the Score"},
+    {"buyerIssue": "CRM handoff", "competitorCoverage": "Integration destination and sometimes read-write direction are common.", "articleAddition": "Persistent action brief, canonical IDs, protected seller fields, moved-contact opportunity history and visible write-failure recovery.", "section": "Make the CRM Handoff an Action Brief"},
+    {"buyerIssue": "Commercial scope and exit", "competitorCoverage": "twl, Forma Norden, Hackceleration and Tamtam cover gating and contracts usefully.", "articleAddition": "Whole-workflow quote including source access, event volume and review labor, without numeric vendor pricing.", "section": "Procurement and Test Checklist"},
+    {"buyerIssue": "Outcome measurement", "competitorCoverage": "Lists discuss pipeline and meetings; marketing sources supply incompatible attributed outcomes.", "articleAddition": "Fixed eligible-account denominator, held-qualified rule, unique IDs, account-level comparison group and Common Room automation-attribution limitation.", "section": "Measure Held Qualified Meetings, Not Pipeline Labels"}
+  ],
+  "primarySources": [
+    {"url": "https://www.commonroom.io/docs/get-started/onboarding/setup-the-basics/", "title": "Onboarding: Setup the Basics", "sourceDisplayedDate": "September 23, 2026 update", "readStatus": "Opened relevant signal, CRM, scoring and segment instructions.", "claimsSupported": ["Broad source categories", "Salesforce or HubSpot connection", "Segment handoff"], "unknowns": ["Exact buyer plan entitlements", "Custom-object behavior"], "publicSourceDerivedWordUpperBound": 150, "verbatimQuoteWords": 0},
+    {"url": "https://www.commonroom.io/docs/using-common-room/contacts/proposed-merges/", "title": "Merge Contacts", "sourceDisplayedDate": "September 25, 2026 update", "readStatus": "Opened and targeted reopen; matching, review and unmerge instructions read.", "claimsSupported": ["Automatic and proposed contact merges", "Approve/reject workflow", "Support needed for unmerge"], "unknowns": ["Measured false-merge rate", "Recovery SLA", "Downstream repair behavior"], "excludedClaims": ["100% confidence wording as an accuracy guarantee"], "publicSourceDerivedWordUpperBound": 180, "verbatimQuoteWords": 0},
+    {"url": "https://www.commonroom.io/docs/using-common-room/ai-native-scoring/", "title": "AI-Native Scoring (Beta)", "sourceDisplayedDate": "September 25, 2026 update", "readStatus": "Opened and targeted reopens; editable draft, beta, previews and output semantics read.", "claimsSupported": ["Public beta label", "Editable criteria/weights", "Percentile versus point output", "Pre-activation preview"], "unknowns": ["Buyer's beta entitlement", "Outcome calibration"], "publicSourceDerivedWordUpperBound": 185, "verbatimQuoteWords": 0},
+    {"url": "https://www.commonroom.io/docs/using-common-room/workflows/", "title": "Workflows Overview", "sourceDisplayedDate": "September 25, 2026 update", "readStatus": "Clicked and relevant trigger, condition, action and schedule text read.", "claimsSupported": ["Trigger-condition-action workflow", "Specific four-hour set-based triggers", "Webhooks and engagement handoffs"], "unknowns": ["End-to-end detection SLA", "Current plan-specific workflow builder behavior"], "publicSourceDerivedWordUpperBound": 155, "verbatimQuoteWords": 0},
+    {"url": "https://www.commonroom.io/docs/set-preferences/team-access/", "title": "Team Access", "sourceDisplayedDate": "September 25, 2026 update", "readStatus": "Clicked and targeted reopen; role and permission section read.", "claimsSupported": ["Distinct access permissions", "Optional restricted email-visibility roles not default"], "unknowns": ["Export permission boundary in buyer workspace", "Least-privilege configuration for every integration"], "publicSourceDerivedWordUpperBound": 90, "verbatimQuoteWords": 0},
+    {"url": "https://www.commonroom.io/docs/using-common-room/reporting-page/business-overview/", "title": "Business Overview", "sourceDisplayedDate": "September 25, 2026 update", "readStatus": "Opened and targeted reopens; outcome objects, sourced/influenced definitions and automated-action exclusion read.", "claimsSupported": ["Sourced versus influenced definitions", "Automated workflow actions excluded from report user actions", "Booked meeting objects not buyer-defined held-qualified meetings"], "unknowns": ["Current report availability given older plan labels", "Buyer's custom CRM meeting schema", "Independent causal lift"], "publicSourceDerivedWordUpperBound": 135, "verbatimQuoteWords": 0},
+    {"url": "https://www.commonroom.io/playbooks/your-agent-is-working-on-half-the-buyer/", "title": "Your agent is working on half the buyer.", "sourceDisplayedDate": null, "readStatus": "Opened and targeted reopen; context/identity, build-buy and maintenance sections read.", "claimsSupported": ["Vendor's own proposed context/identity and team-owned messaging framework only"], "excludedClaims": ["All case-study outcomes", "Claims about unnamed competing products"], "unknowns": ["Applicability of customer results to buyer"], "publicSourceDerivedWordUpperBound": 90, "verbatimQuoteWords": 0},
+    {"url": "https://api.commonroom.io/docs/community.html", "title": "Common Room Core API", "sourceDisplayedDate": null, "readStatus": "Opened; find returned relevant Add/Edit Activity schema at lines 524-534.", "claimsSupported": ["Activity ID plus activityType deduplication scope", "timestamp default current UTC when omitted"], "unknowns": ["V2 API equivalence", "Deduplication across different external sources"], "publicSourceDerivedWordUpperBound": 130, "verbatimQuoteWords": 0},
+    {"url": "https://help.usergems.com/article/signals-overview", "title": "Signals Overview", "sourceDisplayedDate": null, "readStatus": "Opened and full relevant body read.", "claimsSupported": ["People/company taxonomy", "Broad native signal types", "CSV, Salesforce report and API first-party inputs", "Research Agent"], "excludedClaims": ["Champion conversion multiple", "Funding implies available budget", "Inferred buying authority from all promotions"], "unknowns": ["Signal-specific detection cadence", "Buyer's source coverage"], "publicSourceDerivedWordUpperBound": 185, "verbatimQuoteWords": 0},
+    {"url": "https://help.usergems.com/settings/usergems-scoring", "title": "UserGems Scoring", "sourceDisplayedDate": null, "readStatus": "Opened and relevant formula, tiers, exclusion warning, update and decay sections read.", "claimsSupported": ["Company plus highest prospect score", "Editable priorities", "Company-signal decay", "Disqualifies penalty is not an exclusion", "Configuration update clock distinct from event detection"], "unknowns": ["Signal detection latency", "Probability calibration", "Actual record explanation in buyer tenant"], "publicSourceDerivedWordUpperBound": 195, "verbatimQuoteWords": 0},
+    {"url": "https://help.usergems.com/article/lead-contact-matching-for-contact-tracking", "title": "Lead & Contact Matching for UserGems Prospects", "sourceDisplayedDate": null, "readStatus": "Opened relevant complete matching body.", "claimsSupported": ["Email/name/domain/company/AccountId matching", "Both Leads and Contacts checked", "Conflicting Salesforce duplicate rules block creation"], "unknowns": ["Namesake matching accuracy", "Converted-Lead behavior on pilot data", "Campaign collision prevention"], "publicSourceDerivedWordUpperBound": 150, "verbatimQuoteWords": 0},
+    {"url": "https://help.usergems.com/connected-applications/salesforce", "title": "Salesforce", "sourceDisplayedDate": null, "readStatus": "Opened integration purpose and setup sequence.", "claimsSupported": ["CRM tracking inputs", "Enriched record insertion"], "excludedClaims": ["Real time phrase as an end-to-end SLA", "Accuracy marketing adjective as independently verified"], "unknowns": ["Field-level write protections", "Custom objects", "Rollback guarantees"], "publicSourceDerivedWordUpperBound": 65, "verbatimQuoteWords": 0},
+    {"url": "https://docs.unifygtm.com/reference/signals/overview", "title": "Signals in Unify", "sourceDisplayedDate": null, "readStatus": "Opened full relevant body.", "claimsSupported": ["Website/product activity, champions and new hires", "Audiences and Plays", "CRM context"], "unknowns": ["Plan entitlement", "Detection accuracy"], "publicSourceDerivedWordUpperBound": 115, "verbatimQuoteWords": 0},
+    {"url": "https://docs.unifygtm.com/reference/plays/overview", "title": "Plays", "sourceDisplayedDate": null, "readStatus": "Opened full relevant body.", "claimsSupported": ["Trigger-selected companies/people and connected research/prospecting/outreach actions"], "unknowns": ["Outcome performance"], "publicSourceDerivedWordUpperBound": 80, "verbatimQuoteWords": 0},
+    {"url": "https://docs.unifygtm.com/reference/plays/triggers", "title": "Play triggers", "sourceDisplayedDate": null, "readStatus": "Opened timing, outputs, website trigger and rerun sections.", "claimsSupported": ["Website visitor trigger returns companies", "Prospect or Get People before company-to-sequence action", "Default same-record prevention within Play", "About fifteen-minute record-match/audience evaluation"], "unknowns": ["End-to-end latency", "Global cross-Play deduplication"], "publicSourceDerivedWordUpperBound": 195, "verbatimQuoteWords": 0},
+    {"url": "https://docs.unifygtm.com/reference/plays/actions", "title": "Play actions", "sourceDisplayedDate": null, "readStatus": "Opened qualification, assignment, prospect and routing sections.", "claimsSupported": ["Research-answer qualification", "Owner assignment and prospect selection", "Optional matching-domain filter excludes alternate domains", "Sequence routing"], "unknowns": ["Domain-filter false negatives on buyer population", "Research answer accuracy"], "excludedClaims": ["Numeric credit costs", "Vendor freshest-record quality assertions"], "publicSourceDerivedWordUpperBound": 155, "verbatimQuoteWords": 0},
+    {"url": "https://docs.unifygtm.com/reference/plays/build-a-play", "title": "Build a play", "sourceDisplayedDate": null, "readStatus": "Opened builder, CRM actions, publishing and log sections.", "claimsSupported": ["CRM create/update actions", "Draft, publish and pause", "Execution path and per-action logs"], "unknowns": ["Queued action cancellation boundaries", "CRM write rollback"], "publicSourceDerivedWordUpperBound": 145, "verbatimQuoteWords": 0},
+    {"url": "https://docs.unifygtm.com/reference/sequences/exclusions", "title": "Sequence exclusions", "sourceDisplayedDate": null, "readStatus": "Clicked and targeted reopen; full relevant ruleset, policy and active-enrollment text read.", "claimsSupported": ["Company and person exclusions", "Ruleset selection", "Engagement policy replaces ruleset exclusions for governed users", "Active enrollment reevaluation", "Background updates depend on CRM arrival"], "unknowns": ["Immediate cancellation of a message already committed to transport", "Exact propagation SLA"], "publicSourceDerivedWordUpperBound": 150, "verbatimQuoteWords": 0},
+    {"url": "https://support.unifygtm.com/articles/2097580222-how-do-plays-run-in-order", "title": "How do Plays run, and what controls their order?", "sourceDisplayedDate": "Relative last updated two months ago; no absolute publication date inferred", "readStatus": "Opened and targeted reopens; suppression, sync race, not-enrolled diagnosis and timing notes read.", "claimsSupported": ["Suppression-list exclusion", "CRM sync timing races", "Delayed propagation and non-enrollment investigation"], "unknowns": ["Whether support timing applies identically to every current reference workflow", "Contractual safety SLA"], "excludedClaims": ["A fixed delay guarantees safe sending", "Exact universal exclusion latency"], "publicSourceDerivedWordUpperBound": 120, "verbatimQuoteWords": 0}
+  ],
+  "originalDecisionValue": [
+    "Action-versus-hold matrix keyed to evidence granularity, not number of signals",
+    "Buyer-owned action record linking canonical account, person, underlying event and owner",
+    "Three separate duplicate controls: identity, event and outreach",
+    "Freshness clocks and historical-backfill acceptance case",
+    "Restriction checks before enrollment and while queued, with effective seller policy",
+    "Fixed eligible-account outcome denominator and unique held qualified meeting reconciliation"
+  ],
+  "derivationReview": {
+    "method": "Conservative manual per-source attribution allowance across frontmatter, table and body. Generic buyer scenarios, tests and procurement recommendations are original analysis rather than vendor assertions. Upper bounds recorded above are editorial allowances, not token counts or measured product results.",
+    "competitorTextReused": false,
+    "verbatimQuotesUsed": false,
+    "allPrimaryAllowancesAtMost200Words": true,
+    "watchItems": ["Keep UserGems Scoring and Unify Play triggers below their 195-word allowances when revising; FAQ and table references count too."]
+  },
+  "publicationChecks": {
+    "frontmatterDates": "2026-12-06",
+    "faqPairs": 8,
+    "publicFaqBody": false,
+    "externalBodyVendorLinks": false,
+    "numericVendorPricing": false,
+    "inventedTestsOrMetrics": false,
+    "publicSearchPlacementOrInternalResearchNotes": false,
+    "image": "/assets/blog-thumbnails/common-room-usergems-unify-buying-signals.webp",
+    "imageStatus": "Assigned path only; artwork is parent-owned and not created or modified here. Alt describes intended scene and requires parent refinement against actual artwork.",
+    "relatedGuidesChecked": [
+      "content/blog/hubspot-vs-salesforce-vs-attio-crm-operations.md",
+      "content/blog/clay-vs-fullenrich-vs-prospeo-lead-enrichment.md",
+      "content/blog/lindy-vs-relevance-ai-vs-gumloop-sales-workflows.md"
+    ],
+    "writeScope": "Only the assigned blog markdown and this audit JSON. No generated HTML, index, images, scripts, git or deploy changes."
+  },
+  "remainingRisks": [
+    "Product documentation can change; beta availability and exact integration entitlements need written confirmation in the buyer's proposal.",
+    "No hands-on validation; source freshness, matching, suppression, CRM failure handling and meeting lift remain buyer pilot questions.",
+    "Common Room report documentation includes older plan labels and a scoped automation reporting limitation; do not generalize it to all reports or current products.",
+    "An exclusion checked asynchronously cannot be assumed to retract a message already sent; queued-action timing must be demonstrated.",
+    "Parent must confirm final thumbnail scene and any publication rendering before release."
+  ]
+}

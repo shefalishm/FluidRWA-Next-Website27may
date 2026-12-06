@@ -1,0 +1,617 @@
+{
+  "article": "content/blog/erc-3643-vs-erc-1400-vs-erc-20-restricted-assets.md",
+  "title": "ERC-3643 vs ERC-1400 vs ERC-20: Choosing a Token Standard for Restricted Assets",
+  "dataChecked": "2026-12-06",
+  "auditVisibility": "Private editorial audit; not public article copy",
+  "scope": "Standalone issuer procurement decision guide, not a general tokenization-platform ranking. Compares baseline interface, proposal family, implementation, deployment and operating service separately.",
+  "formatModelsRead": [
+    "content/blog/clay-vs-fullenrich-vs-prospeo-lead-enrichment.md",
+    "docs/audits/clay-vs-fullenrich-vs-prospeo-lead-enrichment-2026-12-04.json"
+  ],
+  "research": {
+    "tool": "web.run search_query, open and find",
+    "initialQueries": [
+      "ERC 3643 vs ERC 1400 vs ERC 20 token standards comparison security tokens",
+      "ERC 1400 ERC 3643 comparison tokenization guide",
+      "ERC1400 ERC3643 comparison token standards transfer restrictions guide -site:solulab.com -site:guardian.security -site:daniilkozin.com -site:adam-boudjemaa.com -site:taurushq.com -site:cmta.ch"
+    ],
+    "selection": "Opened relevant comparison articles returned by the searches, then additional articles to reach ten successfully accessible relevant editorial pages. Also attempted four relevant pages that returned access errors. This was relevance selection, not a measurement of search ranking.",
+    "successfullyReadEditorialPages": 10,
+    "limitations": [
+      "Search results were aggregated tool returns without controlled engine, geography, personalization or per-query organic rank. No observed Google top-ten placement is claimed.",
+      "No AI answer engine was tested. No AI citation inclusion, placement or recovery is claimed.",
+      "Read means relevant extracted article passages were read, not every line, image, embedded video, link or authenticated product interface. Some opens returned introductory windows; follow-up opens targeted comparison and technical passages.",
+      "Search snippets are not independently validated product evidence. Marketing, adoption, jurisdictional and numerical performance claims in competitor pages were not adopted.",
+      "Several official-looking eips.ethereum.org paths for the ERC-1400 family were inaccessible. The actual Ethereum EIPs GitHub proposal records were opened and their Draft frontmatter read instead. Inaccessibility is not by itself evidence of status.",
+      "Displayed article dates and search crawl dates differ. Review date is December 6, 2026; it does not redatetime the underlying sources.",
+      "The initial code read used mutable main-branch URLs. Follow-up verification pinned Token.sol to an exact source commit and matching Git blob, recorded in sourceWordBudgetReview; no deployed-contract equivalence or formal security audit is claimed.",
+      "No contracts were deployed, no wallet/venue/custody compatibility was tested, no investor data was uploaded, and no gas, latency, cost or acceptance metrics were measured.",
+      "No jurisdiction-specific legal conclusion is offered. Offering rights, record authority and permissions remain matters for counsel and the appointed operators.",
+      "The assigned thumbnail was referenced but not created or inspected. Its alt text is a provisional scene description for parent review."
+    ],
+    "competitors": [
+      {
+        "url": "https://www.taurushq.com/blog/security-token-standards-compared-cmtat-solidity-code-vs-erc-1400-vs-erc-3643/",
+        "titleObserved": "Security Token Standards Compared: CMTAT vs ERC-1400 vs ERC-3643",
+        "sourceDisplayedDate": "09.02.2024",
+        "readStatus": "Opened; introduction, scope and comparison table read.",
+        "coverage": ["ERC-20 compatibility", "identity", "whitelists", "document management", "freeze/pause", "forced transfer", "audit and license table"],
+        "limitations": "Explicit January 2024 implementation snapshot, including polymath-core. Not current feature evidence for every deployment.",
+        "gapUsed": "Separate interface from implementation and require a release-bound evidence pack rather than copying historical feature ticks.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://adam-boudjemaa.com/blog/standards-that-ship/2",
+        "titleObserved": "ERC-3643 vs ERC-1400 vs CMTAT: Security Token Standards",
+        "sourceDisplayedDate": "July 16, 2026; updated October 12, 2026",
+        "readStatus": "Opened; takeaways, declared author interest, worked transfer example, ordinary-operation caveat and partition passages read with targeted reopen.",
+        "coverage": ["identity gates", "partitions", "operating overhead", "privacy", "migration lock-in", "ordinary versus privileged paths"],
+        "limitations": "Author discloses ERC-3643 authorship and Tokeny/ONCHAINID involvement. Product claims were independently checked against primary specifications/code.",
+        "gapUsed": "Keep the useful ordinary-transfer distinction and add a current primary-code versus Final-spec mint difference, counterparty evidence and cutover reconciliation.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://daniilkozin.com/guides/erc-3643-vs-erc-1400-token-standards/",
+        "titleObserved": "ERC-3643 vs ERC-1400 vs ERC-20: which token standard a tokenized real-asset deal uses.",
+        "sourceDisplayedDate": "Updated July 2026",
+        "readStatus": "Opened; short answer, standard table and ERC-20 explanation read.",
+        "coverage": ["plain-language distinctions", "permissioning", "liquidity", "operator selection"],
+        "limitations": "Claims ERC-20 is necessarily unrestricted and associates permissioning with legal security status; broad market prevalence claims not independently verified.",
+        "gapUsed": "Explicitly distinguish ERC-20 baseline from custom restricted ERC-20 implementations; do not derive legal classification or liquidity from an interface.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://cmta.ch/news-articles/a-comparison-of-different-security-token-standards-2025",
+        "titleObserved": "A comparison of different security token standards 2025",
+        "sourceDisplayedDate": "September 04, 2025",
+        "readStatus": "Opened; version scope, comparison rows and caveats read.",
+        "coverage": ["specific source revisions", "four frameworks", "modularity", "identity", "licenses", "chain dependencies", "audit status"],
+        "limitations": "July 2025 analysis. Several graphical tick cells were blank in extracted HTML. It assumes a future merge/audit of one version. No inference made from blank cells and linked PDF not inspected.",
+        "gapUsed": "Require exact release and audit coverage; do not treat assumed future audits as completed assurance or feature absence as inherently negative.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://guardian.security/blog/erc-3643-vs-erc-1400/",
+        "titleObserved": "ERC-3643 vs ERC-1400: Choosing a Security Token Standard",
+        "sourceDisplayedDate": "Updated December 1, 2026",
+        "readStatus": "Opened; status, component list, identity flow, override table and attack-surface passages read.",
+        "coverage": ["Final versus Draft", "component proposals", "privileged bypasses", "freeze/recovery", "admin keys", "audit scope"],
+        "limitations": "Commercial audit provider. Strong relevant coverage already exists; status and bypass claims were verified from original records rather than taken as authoritative.",
+        "gapUsed": "Add deployment-specific mint difference, existing-holder policy, nominee/multiple-wallet acceptance checks and a practical migration evidence pack. Do not claim override diligence is unique.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.solulab.com/erc-3643-vs-erc-1400-vs-erc-20/",
+        "titleObserved": "ERC-3643 vs ERC-1400 vs ERC-20: Best Token Standard?",
+        "sourceDisplayedDate": "May 23, 2025",
+        "readStatus": "Opened; introduction, ERC-1400 feature explanation and comparison matrix read with targeted reopen.",
+        "coverage": ["three-standard overview", "tranches", "KYC/AML", "compliance", "application categories"],
+        "limitations": "Commercial developer article; broad identity and ownership feature labels blur baseline and implementation. Market-size numbers excluded.",
+        "gapUsed": "Replace vague compliance/ownership ticks with precise interfaces, operator responsibilities and evidence required before approval.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://growthturbine.com/blogs/erc-3643-vs-erc-1400-vs-erc-20-security-token-standards-compared",
+        "titleObserved": "ERC-3643 vs ERC-1400 vs ERC-20: Which Token Standard Should a Security Token Use?",
+        "sourceDisplayedDate": "November 18, 2026",
+        "readStatus": "Opened; quick answer, situation shortlist, broader standard taxonomy and status/features table read with targeted reopen.",
+        "coverage": ["asset-type choices", "ERC-1400 components", "Final/Draft status", "non-EVM alternatives", "custody/venue implications"],
+        "limitations": "Broad marketing-service guide; generic default recommendations and cross-chain claims not reused as factual evidence.",
+        "gapUsed": "Narrow to three purchase models and provide operation-level acceptance cases rather than expand into a long standard catalog.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://protofire.io/guides/rwa-token-standards/",
+        "titleObserved": "ERC-3643 vs ERC-1400 vs ERC-20: Choosing a Token Standard for Regulated Assets",
+        "sourceDisplayedDate": "Updated October 2026",
+        "readStatus": "Opened; disclosed commercial stake, scorecard, identity/composability discussion and ERC-1400 sections read with targeted reopen.",
+        "coverage": ["permissioned ERC-20", "identity portability", "partitions", "implementation status", "DeFi tradeoffs"],
+        "limitations": "Builder of ERC-3643 systems. Adoption totals and named fund architecture claims not independently validated and not repeated.",
+        "gapUsed": "Keep custom restricted ERC-20 in the shortlist without implying maximum liquidity; require exact counterparty workflow, governance and migration evidence.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.innblockchain.com/academy/erc-3643-vs-erc-1400",
+        "titleObserved": "ERC-3643 vs. ERC-1400: Choosing the Right Token Standard for Your Tokenized Securities Platform",
+        "sourceDisplayedDate": "Oct 14, 2026",
+        "readStatus": "Opened; capability map, custom-code discussion, conformance and specification-body caveats read with targeted reopen.",
+        "coverage": ["capability-first selection", "legal/technical separation", "conformance", "licensing", "partitions", "identity"],
+        "limitations": "Broad jurisdiction-specific legal assertions and one-rule-per-module statements were not used as legal or standards requirements. An extension does not necessarily destroy ERC-20 compatibility.",
+        "gapUsed": "Ask for a rule inventory and interface-level conformance without claiming every rule needs a separate module or that a standard determines prospectus treatment.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.rekord.io/guides/erc-3643-permissioned-tokens-rwa/",
+        "titleObserved": "ERC-3643 (T-REX): Permissioned Tokens for Tokenized RWAs",
+        "sourceDisplayedDate": "Updated Oct 24, 2026",
+        "readStatus": "Opened; identity, compliance, ordinary transfers, mint/forced transfer/burn and issuer-control passages read with targeted reopen.",
+        "coverage": ["interface names", "claim verification", "ordinary-transfer conditions", "privileged operations", "EU framing", "limitations"],
+        "limitations": "Commercial product publisher with substantial direct specification quotations. No quotations, legal conclusions or product claims reused.",
+        "gapUsed": "Convert technical concepts into procurement gates, include reference-source version distinction, and keep legal rights separate from contract behavior.",
+        "publicSourceDerivedWords": 0
+      }
+    ],
+    "unavailableEditorialPages": [
+      {"url": "https://www.hertiv.com/blog/erc-3643-vs-erc-1400", "result": "Open returned Internal Error/not accessible. Search extract visible, but not counted as an opened/read competitor page."},
+      {"url": "https://libertum.io/en/blog/erc-3643-security-token-standard-explained/", "result": "Open returned Internal Error/not accessible. Universal wallet/protocol compatibility wording in snippet not adopted."},
+      {"url": "https://www.code-brew.com/erc-3643-vs-erc-1400-vs-erc-20/", "result": "Open returned Internal Error/not accessible. Not counted as read."},
+      {"url": "https://bifu.co/blog/erc-3643-vs-erc-1400-rwa-token-standards", "result": "Open returned Internal Error/not accessible. Not counted as read."}
+    ]
+  },
+  "gapCoverageMatrix": [
+    {"buyerIssue": "Standard status and conformance", "competitorCoverage": "Guardian, Growth Turbine and Protofire explicitly address non-Final ERC-1400. Older feature grids often flatten the distinction.", "articleAddition": "Final ERC-20/ERC-3643 versus Draft umbrella and component records; conformance statement with omissions and extensions.", "section": "Resolve the Status Distinction First"},
+    {"buyerIssue": "Baseline versus implementation", "competitorCoverage": "Protofire keeps permissioned ERC-20 in consideration; Daniil and InnBlockchain contain overbroad baseline restrictions claims.", "articleAddition": "ERC-20 compatibility does not forbid added restrictions; require enforcement beyond the portal and every movement path.", "section": "ERC-20: A Baseline, Not a Promise of Unrestricted Transfers"},
+    {"buyerIssue": "Identity quality and continued operation", "competitorCoverage": "Common identity-registry descriptions; Adam and Rekord explain claim gates in depth.", "articleAddition": "Operator exit, compromised claim issuer, reacceptance by another offering, existing-holder status and multiple-wallet/nominee policy.", "section": "ERC-3643: Choose the Identity Operating Model Too"},
+    {"buyerIssue": "Partitions and class rights", "competitorCoverage": "All major comparisons mention tranches or partitions.", "articleAddition": "Compare separate contracts; specify reclassification, record dates and aggregate reconciliation; partitions do not themselves establish legal priority.", "section": "ERC-1400: Use Partitions Only When They Earn Their Complexity"},
+    {"buyerIssue": "Privileged operations", "competitorCoverage": "Guardian, Adam and Rekord already cover administrative exceptions.", "articleAddition": "Primary code-versus-Final-spec mint distinction, restriction-preserving recovery and a permission/approval map.", "section": "Administrative Powers Need Their Own Acceptance Review"},
+    {"buyerIssue": "Privacy and rights", "competitorCoverage": "Adam covers correlation risk; InnBlockchain and Rekord discuss legal framing.", "articleAddition": "Field-level public/offchain data map, confidential payload avoidance and authoritative ownership-record decision without jurisdiction-specific legal conclusions.", "section": "Privacy and Legal Rights Stay Separate From the Token Label"},
+    {"buyerIssue": "Wallet/venue acceptance", "competitorCoverage": "Compatibility and composability are widely mentioned, sometimes too universally.", "articleAddition": "Balance display versus complete lifecycle workflow; chain/release-specific counterparty confirmation, partition views and recovery reconciliation.", "section": "Wallet Compatibility Is Not Venue Acceptance"},
+    {"buyerIssue": "Security and maintenance", "competitorCoverage": "Taurus/CMTA compare historical audit and license rows; Guardian asks for override audits.", "articleAddition": "Release-bound audit scope, post-audit additions, maintained source, Tokeny-to-Association repository transition and patch responsibility.", "section": "Procurement and Test Checklist"},
+    {"buyerIssue": "Migration", "competitorCoverage": "Adam discusses long-lived lock-in; broad lists rarely make cutover an acceptance exercise in the inspected passages.", "articleAddition": "Exportable state and third-party evidence, destination trust revalidation, interrupted partial move, old-unit circulation prevention and authoritative-contract cutover.", "section": "Plan the Exit Before Issuance"}
+  ],
+  "primarySources": [
+    {"url": "https://eips.ethereum.org/EIPS/eip-20", "readStatus": "Opened; Final header, baseline methods, events and delegated transfer passages read.", "claimsSupported": ["Final status", "balances/transfers/allowances/events baseline", "no specified identity, partition, freeze or recovery system"], "excludedInference": "Not interpreted as a ban on ERC-20-compatible added controls."},
+    {"url": "https://eips.ethereum.org/EIPS/eip-3643", "readStatus": "Opened with targeted reopens/finds; Final header, requirements, transfer distinction, registry interfaces, compliance and security caveat read.", "claimsSupported": ["Final status", "ordinary and privileged operation distinction", "mint/forced transfer verified-recipient requirement and compliance bypass as described in Final text", "burn eligibility bypass", "audit focus on Tokeny implementation"], "excludedInference": "Final is not regulator approval, code correctness or proof of audit coverage for the buyer's deployment."},
+    {"url": "https://github.com/ethereum/EIPs/issues/1411", "readStatus": "Opened; proposal frontmatter and umbrella/component descriptions read.", "statusObserved": "Closed issue; status: Draft in proposal text", "claimsSupported": ["ERC-1400 library/umbrella", "component list", "not a Final ERC"]},
+    {"url": "https://github.com/ethereum/EIPs/issues/1410", "readStatus": "Opened; Draft frontmatter, partition model and compatibility discussion read.", "statusObserved": "Closed issue; status: Draft", "claimsSupported": ["partition identifiers and balances", "partition-level operations with aggregate holdings", "can be combined with ERC-20"]},
+    {"url": "https://github.com/ethereum/EIPs/issues/1594", "readStatus": "Opened; Draft frontmatter, core transfer checks, data injection and issuance/redemption passages read.", "statusObserved": "Closed issue; status: Draft", "claimsSupported": ["prechecks with reason codes", "data-bearing operations", "signed authorization as possible implementation model"], "excludedInference": "Replay resistance and payload-binding requirements in the article are proposed acceptance criteria, not observed implementation guarantees."},
+    {"url": "https://github.com/ethereum/EIPs/issues/1643", "readStatus": "Opened; Draft frontmatter and document-management interface description read.", "statusObserved": "Closed issue; status: Draft", "claimsSupported": ["document associations and update events", "references and hashes"], "excludedInference": "Not evidence of investor delivery, acceptance or enforceable title."},
+    {"url": "https://github.com/ethereum/EIPs/issues/1644", "readStatus": "Opened; Draft frontmatter, controller-operation description and requirements read.", "statusObserved": "Closed issue; status: Draft", "claimsSupported": ["unilateral controller transfer capability", "transparent forced-transfer operations", "fund recovery use case"], "unknowns": ["authorization and restrictions in any supplier deployment"]},
+    {"url": "https://docs.erc3643.org/erc-3643/smart-contracts-library/onchain-identities", "readStatus": "Opened; identity, keys/claims and private-data passages read.", "claimsSupported": ["ONCHAINID implementation context", "claim issuer attestations", "sensitive identity evidence held offchain in documented model"], "excludedClaims": ["absolute privacy assurance", "all identity rights beyond any organization's control", "unqualified legal compliance"]},
+    {"url": "https://docs.erc3643.org/erc-3643/smart-contracts-library/permissioned-tokens", "readStatus": "Opened; control functions, external-contract interaction and events read.", "claimsSupported": ["pause and freeze controls", "recovery and forced transfers", "token uses external identity/compliance contracts"], "excludedClaims": ["all operations necessarily enforce the same checks", "guaranteed legal compliance", "unmeasured batch cost savings"]},
+    {"url": "https://github.com/ERC-3643/ERC-3643", "readStatus": "Opened; official-suite description and component overview inspected.", "claimsSupported": ["Association repository identified as official suite", "identity, claims and registry architecture"], "unknowns": ["buyer's maintained fork, pinned release, deployment and modules"]},
+    {"url": "https://github.com/ERC-3643/ERC-3643/blob/main/contracts/token/Token.sol", "readStatus": "Opened and targeted finds read for transfer, forcedTransfer, mint, burn, recoveryAddress, freeze and configuration setters.", "claimsSupported": ["ordinary receiver verification plus canTransfer", "mint includes canTransfer(address(0), to, amount)", "forcedTransfer does not call that precheck", "recovery carries frozen amount/wallet-freeze state and deletes old registry entry"], "versionCaveat": "Mutable main path read on December 6, 2026; not a deployed-bytecode assessment. Require exact source revision in procurement.", "unknowns": ["formal correctness", "all downstream module behavior", "production governance", "current deployed contracts"]},
+    {"url": "https://github.com/TokenySolutions/T-REX", "readStatus": "Opened; archive banner, deprecated notice and successor link read.", "claimsSupported": ["old repository marked archived/deprecated", "maintainer directs readers to ERC-3643/ERC-3643"], "excludedInference": "Repository transition does not mean ERC-3643 is obsolete or universally maintained in every vendor fork."}
+  ],
+  "primaryAvailabilityLimitations": [
+    {"url": "https://eips.ethereum.org/EIPS/eip-1400", "result": "Not accessible via web tool. Original GitHub umbrella proposal used."},
+    {"url": "https://eips.ethereum.org/EIPS/eip-1410", "result": "Not accessible via web tool. Original GitHub proposal used."},
+    {"url": "https://eips.ethereum.org/EIPS/eip-1594", "result": "Not accessible via web tool. Original GitHub proposal used."},
+    {"url": "https://eips.ethereum.org/EIPS/eip-1643", "result": "Not accessible via web tool. Original GitHub proposal used."},
+    {"url": "https://eips.ethereum.org/EIPS/eip-1644", "result": "Not accessible via web tool. Original GitHub proposal used."},
+    {"url": "https://docs.erc3643.org/erc-3643/smart-contracts-library", "result": "Not accessible; specific child pages were available."},
+    {"url": "https://docs.erc3643.org/erc-3643/smart-contracts-library/identity-registry", "result": "Not accessible; registry architecture checked in EIP and official suite instead."},
+    {"url": "https://docs.erc3643.org/erc-3643/smart-contracts-library/identity-registry/identity-registry-contract", "result": "Not accessible; not used as evidence."}
+  ],
+"sourceWordBudgetReview": {
+  "checkedDate": "2026-12-06",
+  "scope": "Public body, comparison tables, answer and automatically rendered FAQ frontmatter. Dispersed repeats are included. User-supplied title and original editorial wording are not source paraphrases.",
+  "method": "Conservative whitespace-token counts of the exact passages listed below. Whole mixed paragraphs/FAQ answers are charged where listed, including their original advice. Where a factual clause or first sentence is isolated, the remainder is original buyer analysis rather than source summary. Shared FAQ/status wording is charged to each relevant source, not divided to hide repeats. Different URLs or revisions of Token.sol are grouped as one work. Independent specifications, documentation pages and repository overview are separate works used for their distinct claims, not substitutes for moving an over-limit paraphrase to another URL.",
+  "result": "All twelve primary works remain below 200 charged words; maximum 185 for Token.sol. No narrative trimming was necessary.",
+  "excludedOriginalMaterial": "Human hook, buyer recommendations, legal-rights and privacy diligence questions, scenarios, procurement acceptance criteria, venue test design, cost questions, migration plan and CTA are original analysis, not summaries of competitor text. Competitor-derived public prose is zero. Proper names and interface names alone are not attributed prose.",
+  "perSource": [
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-20",
+      "passages": [
+        {
+          "location": "At-a-glance Standards status / ERC-20",
+          "text": "Final ERC",
+          "words": 2
+        },
+        {
+          "location": "At-a-glance Core model / ERC-20",
+          "text": "Balances, transfers, allowances and events",
+          "words": 5
+        },
+        {
+          "location": "At-a-glance Identity / ERC-20",
+          "text": "Not defined by baseline",
+          "words": 4
+        },
+        {
+          "location": "At-a-glance Restricted transfers / ERC-20",
+          "text": "Added implementation logic required",
+          "words": 4
+        },
+        {
+          "location": "At-a-glance Partitions / ERC-20",
+          "text": "Not defined by baseline",
+          "words": 4
+        },
+        {
+          "location": "At-a-glance Issuer intervention / ERC-20",
+          "text": "Not defined by baseline",
+          "words": 4
+        },
+        {
+          "location": "ERC-20 standardizes",
+          "text": "ERC-20 standardizes balances, transfers, delegated spending and events. It does not define an identity registry, freeze, recovery system or partition model. That absence is not a prohibition on adding such controls while retaining ERC-20 compatibility.",
+          "words": 35
+        },
+        {
+          "location": "faq3a",
+          "text": "Yes. ERC-20 defines the baseline token interface, not a complete restriction system. Implementations can add controls while retaining that interface. Those added controls need separate specification, security review and integration testing.",
+          "words": 31
+        },
+        {
+          "location": "Status sentence",
+          "text": "The official ERC-20 and ERC-3643 pages display Final.",
+          "words": 8
+        },
+        {
+          "location": "answer status clause",
+          "text": "ERC-20 and ERC-3643 are Final;",
+          "words": 5
+        }
+      ],
+      "totalDerivedWordsCharged": 102,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://eips.ethereum.org/EIPS/eip-3643",
+      "passages": [
+        {
+          "location": "At-a-glance Standards status / ERC-3643",
+          "text": "Final ERC",
+          "words": 2
+        },
+        {
+          "location": "At-a-glance Partitions / ERC-3643",
+          "text": "Not a core partition interface",
+          "words": 5
+        },
+        {
+          "location": "ERC-3643's Final specification",
+          "text": "ERC-3643's Final specification explicitly distinguishes ordinary transfers from privileged operations: it describes mint and forced transfer as bypassing compliance rules while still requiring a verified receiver, and burn as bypassing eligibility checks. Its audit discussion also notes that the referenced audits primarily concerned Tokeny's implementation.",
+          "words": 45
+        },
+        {
+          "location": "faq4a",
+          "text": "Not uniformly. The Final specification describes mint and forced transfer as requiring a verified receiver while bypassing compliance rules, and burn as bypassing eligibility checks. The reference Token.sol read for this guide additionally checks compliance on mint. Review the exact deployed release rather than assuming all operations behave alike.",
+          "words": 49
+        },
+        {
+          "location": "faq2a",
+          "text": "No. Final describes its Ethereum standards-process status. It is not approval of an offering, issuer, venue or legal structure. Counsel and accountable operators must establish the applicable rights, permissions and operating rules separately.",
+          "words": 33
+        },
+        {
+          "location": "Status sentence",
+          "text": "The official ERC-20 and ERC-3643 pages display Final.",
+          "words": 8
+        },
+        {
+          "location": "answer status clause",
+          "text": "ERC-20 and ERC-3643 are Final;",
+          "words": 5
+        }
+      ],
+      "totalDerivedWordsCharged": 147,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://github.com/ethereum/EIPs/issues/1411",
+      "passages": [
+        {
+          "location": "At-a-glance Standards status / ERC-1400",
+          "text": "Umbrella proposal and Draft component interfaces, not Final",
+          "words": 8
+        },
+        {
+          "location": "At-a-glance Core model / ERC-1400",
+          "text": "Suite covering partitions, transfer checks, documents and controller operations",
+          "words": 9
+        },
+        {
+          "location": "At-a-glance Identity / ERC-1400",
+          "text": "Identity policy and implementation must be specified",
+          "words": 7
+        },
+        {
+          "location": "faq1a",
+          "text": "No. The ERC-1400 umbrella proposal is recorded in Ethereum EIPs issue 1411 with status Draft. Its ERC-1410, ERC-1594, ERC-1643 and ERC-1644 component proposals also display Draft. Ask suppliers which interfaces and implementation versions they actually support.",
+          "words": 36
+        },
+        {
+          "location": "Status paragraph after Final sentence",
+          "text": "The ERC-1400 record is different: Ethereum EIPs issue 1411 describes a library of security-token interfaces and retains **Draft** in its proposal text. Its component records also retain Draft. Do not describe these as three equally finalized standards.",
+          "words": 37
+        },
+        {
+          "location": "answer umbrella clause",
+          "text": "ERC-1400 is an umbrella proposal with Draft component interfaces.",
+          "words": 9
+        }
+      ],
+      "totalDerivedWordsCharged": 106,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://github.com/ethereum/EIPs/issues/1410",
+      "passages": [
+        {
+          "location": "At-a-glance Partitions / ERC-1400",
+          "text": "ERC-1410 organizes balances into partitions",
+          "words": 5
+        },
+        {
+          "location": "faq1a",
+          "text": "No. The ERC-1400 umbrella proposal is recorded in Ethereum EIPs issue 1411 with status Draft. Its ERC-1410, ERC-1594, ERC-1643 and ERC-1644 component proposals also display Draft. Ask suppliers which interfaces and implementation versions they actually support.",
+          "words": 36
+        },
+        {
+          "location": "Component table full row",
+          "text": "| ERC-1410 | Partition-level balances and operations | Meaning of each partition, permitted movements and aggregate accounting |",
+          "words": 18
+        },
+        {
+          "location": "ERC-1410 can",
+          "text": "ERC-1410 can associate different portions of a holder's balance with distinct partition identifiers. That can be useful when units need different lockup histories or when an instrument requires tranche-level operations. It does not, by itself, create enforceable seniority, a distribution waterfall or different legal rights.",
+          "words": 45
+        }
+      ],
+      "totalDerivedWordsCharged": 104,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://github.com/ethereum/EIPs/issues/1594",
+      "passages": [
+        {
+          "location": "At-a-glance Restricted transfers / ERC-1400",
+          "text": "Implemented rules behind component interfaces",
+          "words": 5
+        },
+        {
+          "location": "faq1a",
+          "text": "No. The ERC-1400 umbrella proposal is recorded in Ethereum EIPs issue 1411 with status Draft. Its ERC-1410, ERC-1594, ERC-1643 and ERC-1644 component proposals also display Draft. Ask suppliers which interfaces and implementation versions they actually support.",
+          "words": 36
+        },
+        {
+          "location": "Component table full row",
+          "text": "| ERC-1594 | Transfer prechecks, reason codes, data-bearing operations and issuance/redemption interfaces | Actual restriction logic and any signed authorization policy |",
+          "words": 22
+        },
+        {
+          "location": "ERC-1594 supplies",
+          "text": "ERC-1594 supplies a way to precheck a transfer and return a reason, and allows data to accompany operations. If the chosen implementation uses signed approvals, require binding to the intended chain, contract, parties and amount, with an expiry and replay-prevention design. These are proposed security requirements, not guarantees supplied by the family name.",
+          "words": 53
+        }
+      ],
+      "totalDerivedWordsCharged": 116,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://github.com/ethereum/EIPs/issues/1643",
+      "passages": [
+        {
+          "location": "faq1a",
+          "text": "No. The ERC-1400 umbrella proposal is recorded in Ethereum EIPs issue 1411 with status Draft. Its ERC-1410, ERC-1594, ERC-1643 and ERC-1644 component proposals also display Draft. Ask suppliers which interfaces and implementation versions they actually support.",
+          "words": 36
+        },
+        {
+          "location": "Component table full row",
+          "text": "| ERC-1643 | Document references, hashes and update events | Authoritative documents, hosting, access and investor acknowledgement |",
+          "words": 18
+        },
+        {
+          "location": "Document references under",
+          "text": "Document references under ERC-1643 are useful for identifying a version. They are not proof that the investor received or accepted it. Preserve that evidence separately. For controller operations, review ERC-1644's interface and the actual implementation together: authorization and the remaining transfer restrictions need to be explicit.",
+          "words": 46
+        }
+      ],
+      "totalDerivedWordsCharged": 100,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://github.com/ethereum/EIPs/issues/1644",
+      "passages": [
+        {
+          "location": "At-a-glance Issuer intervention / ERC-1400",
+          "text": "ERC-1644 controller operations; other controls depend on implementation",
+          "words": 8
+        },
+        {
+          "location": "faq1a",
+          "text": "No. The ERC-1400 umbrella proposal is recorded in Ethereum EIPs issue 1411 with status Draft. Its ERC-1410, ERC-1594, ERC-1643 and ERC-1644 component proposals also display Draft. Ask suppliers which interfaces and implementation versions they actually support.",
+          "words": 36
+        },
+        {
+          "location": "Component table full row",
+          "text": "| ERC-1644 | Controller transfer and redemption operations | Controller authorization and restrictions that still apply |",
+          "words": 17
+        },
+        {
+          "location": "Document references under",
+          "text": "Document references under ERC-1643 are useful for identifying a version. They are not proof that the investor received or accepted it. Preserve that evidence separately. For controller operations, review ERC-1644's interface and the actual implementation together: authorization and the remaining transfer restrictions need to be explicit.",
+          "words": 46
+        }
+      ],
+      "totalDerivedWordsCharged": 107,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://docs.erc3643.org/erc-3643/smart-contracts-library/onchain-identities",
+      "passages": [
+        {
+          "location": "ONCHAINID documentation",
+          "text": "ONCHAINID documentation describes sensitive evidence, such as identity documents and photos, being held offchain by the claim issuer. That is not a guarantee that the resulting deployment reveals no personal information. Review wallet-to-identity links, claim content, country records, transaction history, events and any document locations for exposure and correlation risk.",
+          "words": 50
+        },
+        {
+          "location": "faq5a",
+          "text": "It does not require passport scans onchain. ONCHAINID documentation describes sensitive identity evidence held offchain by claim issuers. Wallet links, claims, country records, events and document references still need a deployment-specific privacy assessment.",
+          "words": 33
+        },
+        {
+          "location": "Identity section ONCHAINID sentence",
+          "text": "ONCHAINID is the identity system described in the implementation documentation.",
+          "words": 10
+        }
+      ],
+      "totalDerivedWordsCharged": 93,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://docs.erc3643.org/erc-3643/smart-contracts-library/permissioned-tokens",
+      "passages": [
+        {
+          "location": "At-a-glance Restricted transfers / ERC-3643",
+          "text": "Identity verification plus offering-rule checks on ordinary transfers",
+          "words": 8
+        },
+        {
+          "location": "At-a-glance Issuer intervention / ERC-3643",
+          "text": "Recovery, freeze, pause and privileged operations",
+          "words": 6
+        },
+        {
+          "location": "faq7a",
+          "text": "No. Wallet recovery addresses access to an investor's token balance. Platform migration must also preserve ownership records, restrictions, identities, documents, history, integrations and operating authority, with a controlled supply reconciliation.",
+          "words": 30
+        }
+      ],
+      "totalDerivedWordsCharged": 44,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://github.com/ERC-3643/ERC-3643",
+      "passages": [
+        {
+          "location": "At-a-glance Core model / ERC-3643",
+          "text": "Token with identity, registry and compliance interfaces",
+          "words": 7
+        },
+        {
+          "location": "At-a-glance Identity / ERC-3643",
+          "text": "Defined identity-linked verification architecture",
+          "words": 4
+        },
+        {
+          "location": "The ERC-3643 ecosystem",
+          "text": "The ERC-3643 ecosystem separates the investor's identity from a wallet address. Its official suite describes identity contracts holding keys and claims, an Identity Registry linking wallets to identities, required claim topics and trusted claim issuers. ONCHAINID is the identity system described in the implementation documentation. This is an eligibility architecture, not an automatic discovery of who an investor really is.",
+          "words": 60
+        },
+        {
+          "location": "answer architecture recommendation",
+          "text": "Evaluate ERC-3643 for a standardized identity-and-compliance architecture, an ERC-1400-family implementation when partitioned balances are essential, and an ERC-20-compatible custom design when you can specify and audit the added restrictions.",
+          "words": 29
+        }
+      ],
+      "totalDerivedWordsCharged": 100,
+      "limit": 200,
+      "passes": true
+    },
+    {
+      "url": "https://github.com/ERC-3643/ERC-3643/blob/debd47113b50f0441977d168c7e116e5ccf27978/contracts/token/Token.sol",
+      "passages": [
+        {
+          "location": "For an ordinary transfer",
+          "text": "For an ordinary transfer, the reference token checks the receiver's verification and the configured compliance decision, alongside pause, freeze and available-balance checks. The verification gate and offering-rule gate answer different questions. A verified investor may still be unable to receive a particular transfer.",
+          "words": 43
+        },
+        {
+          "location": "There is a concrete version",
+          "text": "There is a concrete version distinction to inspect. In the Association's reference Token.sol read for this guide, `mint` additionally calls `canTransfer` from the zero address; `forcedTransfer` does not use that same precheck. That is why a statement about the Final specification must not substitute for a review of the deployed release. The reference recovery routine also carries frozen amounts and wallet-freeze state to the replacement wallet. Recovery is not a way to erase a restriction or reconstruct a lost private key.",
+          "words": 81
+        },
+        {
+          "location": "faq4a",
+          "text": "Not uniformly. The Final specification describes mint and forced transfer as requiring a verified receiver while bypassing compliance rules, and burn as bypassing eligibility checks. The reference Token.sol read for this guide additionally checks compliance on mint. Review the exact deployed release rather than assuming all operations behave alike.",
+          "words": 49
+        },
+        {
+          "location": "Existing-holder caveat first sentence",
+          "text": "Do not assume the receiver gate independently rechecks the sender's current eligibility.",
+          "words": 12
+        }
+      ],
+      "totalDerivedWordsCharged": 185,
+      "limit": 200,
+      "passes": true,
+      "sourceAliasesCountedTogether": [
+        "https://github.com/ERC-3643/ERC-3643/blob/main/contracts/token/Token.sol",
+        "https://github.com/TokenySolutions/T-REX/blob/main/contracts/token/Token.sol",
+        "https://github.com/ERC-3643/ERC-3643/blob/debd47113b50f0441977d168c7e116e5ccf27978/contracts/token/Token.sol"
+      ]
+    },
+    {
+      "url": "https://github.com/TokenySolutions/T-REX",
+      "passages": [
+        {
+          "location": "Check maintenance and licensing",
+          "text": "Check maintenance and licensing rather than assuming a familiar repository is current. The old TokenySolutions T-REX repository is marked deprecated and points to the Association's ERC-3643 repository. That is a repository transition, not evidence that the Final standard is obsolete. Require every supplier to identify its maintained source and patch responsibility.",
+          "words": 51
+        }
+      ],
+      "totalDerivedWordsCharged": 51,
+      "limit": 200,
+      "passes": true
+    }
+  ],
+  "referencePinVerification": {
+    "commit": "debd47113b50f0441977d168c7e116e5ccf27978",
+    "commitDate": "2023-06-05T15:18:51Z",
+    "commitMessageObserved": "Release to main (#145), Version 4.0.1",
+    "permalink": "https://github.com/ERC-3643/ERC-3643/blob/debd47113b50f0441977d168c7e116e5ccf27978/contracts/token/Token.sol",
+    "commitUrl": "https://github.com/ERC-3643/ERC-3643/commit/debd47113b50f0441977d168c7e116e5ccf27978",
+    "historyApiUrl": "https://api.github.com/repos/ERC-3643/ERC-3643/commits?path=contracts/token/Token.sol&per_page=1",
+    "pinnedContentsApiUrl": "https://api.github.com/repos/ERC-3643/ERC-3643/contents/contracts/token/Token.sol?ref=debd47113b50f0441977d168c7e116e5ccf27978",
+    "mainContentsApiUrl": "https://api.github.com/repos/ERC-3643/ERC-3643/contents/contracts/token/Token.sol?ref=main",
+    "gitBlobSha": "4ea309184be4b34cd92c6cf4c983e8b084c320c2",
+    "decodedFileSha256": "754bf46aa42f260fbab50c7dec08769935f65c6a5067a7a70f1ad74a91d34828",
+    "mainAndPinnedBlobMatch": true,
+    "verifiedSourceLines": {
+      "recoveryAddress": "297-322; freeze preservation 311-315",
+      "transfer": "417-426; gates 418-420",
+      "forcedTransfer": "431-449; recipient verification 443; no canTransfer precheck",
+      "mint": "454-459; canTransfer(address(0), _to, _amount) at 456"
+    },
+    "verificationMethod": "Read-only GitHub API calls via curl; decoded returned base64 in memory and read exact functions. Compared contents API blob SHA for main and pinned revision.",
+    "availability": "Web open of API/history/permalink failed; direct GitHub API calls succeeded. Several combined/local network attempts failed DNS before successful direct calls. No local source files, git operations or deployment changes used.",
+    "deploymentCaveat": "This is an exact reference-source commit, not an identified deployed contract commit. No chain/address, bytecode, compiler build or proxy implementation was supplied, so deployed equivalence cannot be established.",
+    "narrativeDisposition": "Pinned source verified the existing mint, forced-transfer and recovery description. Only sourceReferences was changed in public markdown; main narrative and imageAlt left unchanged.",
+    "parentImageInstruction": "Parent will revise alt text for three unlabelled glass gates without an approval desk. No image/alt edit made in this follow-up."
+  }
+},
+  "technicalDecisions": [
+    "Do not write that ERC-20 is necessarily permissionless or cannot be extended with restrictions.",
+    "Do not treat the ERC-1400 umbrella and four Draft components as Final standards; exact original proposal URLs retained.",
+    "Distinguish required identity claims from global offering rules and existing-holder policy. Do not claim the receiver verification gate automatically rechecks every sender.",
+    "Final ERC-3643 text and reference code differ on mint compliance check. State both with scope rather than erase the discrepancy.",
+    "Do not claim every administrative operation honors pause/freeze; require an operation-level check matrix.",
+    "No universal KYC reuse, privacy, venue support, liquidity or gas-cost superiority claim.",
+    "No codebase audit history is treated as audit assurance for a custom deployment.",
+    "No named offering architecture, adoption total, securities-law classification or regulatory endorsement adopted from competitor material."
+  ],
+  "editorialChecks": {
+    "dates": "Publication, modified and reviewed fields set to 2026-12-06.",
+    "frontmatter": "All scalar values JSON-quoted, including reader/image flags; eight FAQ pairs in frontmatter only.",
+    "sourceReferences": "Twelve exact primary URLs; competitor URLs remain private in audit.",
+    "body": "No external hyperlinks or raw external URLs; no em dashes, numeric vendor pricing, public ranking/citation research notes or body FAQ.",
+    "originalValue": "Three buyer scenarios, operation-level acceptance evidence, existing-holder policy, primary-source version discrepancy, maintenance transition and migration cutover checklist. Scenarios and tests are explicitly proposed, not measured.",
+    "internalLinks": "Related guide slugs checked against local content files; existing top-tokenization page read for overlap. Standalone guide expands procurement decisions rather than repeating its baseline summary.",
+    "scope": "Only assigned article markdown and audit JSON created. No generated HTML, index, image, script, git or deployment edits.",
+    "publicationState": "Draft for parent review; not built, deployed or published.",
+    "validationResults": {
+      "method": "Read-only Node validation of the two assigned files; no repository script run or created.",
+      "auditJsonParses": true,
+      "frontmatterJsonQuotedFields": 43,
+      "allFrontmatterValuesAreStrings": true,
+      "faqPairs": 8,
+      "primaryReferenceCount": 12,
+      "bodyWordCountApproximate": 2737,
+      "dateFieldsMatchAssignedDate": true,
+      "emDashPresent": false,
+      "externalBodyUrlPresent": false,
+      "bodyFaqHeadingPresent": false,
+      "missingLinkedInternalGuideFiles": [],
+      "assignedThumbnailFileExists": true,
+      "thumbnailVisuallyReviewed": false
+    }
+  },
+  "remainingRisks": [
+    "Thumbnail exists, but scene/alt-text match requires parent visual review; no image modification authorized.",
+    "A specific vendor deployment may differ from both Final specification and pinned reference-source code. Procurement must verify the deployed build and behavior; no chain/address was supplied here.",
+    "Legal rights, privacy policy, custody and venue acceptance are not validated for a particular issuer or jurisdiction.",
+    "No publication renderer or live integration was exercised because generated output and scripts are outside the assigned work scope."
+  ]
+}

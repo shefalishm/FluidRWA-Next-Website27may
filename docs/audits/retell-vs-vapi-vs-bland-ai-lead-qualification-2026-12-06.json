@@ -1,0 +1,190 @@
+{
+  "article": "content/blog/retell-vs-vapi-vs-bland-ai-lead-qualification.md",
+  "title": "Retell AI vs Vapi vs Bland AI: Voice Agents for Lead Qualification and Appointment Booking",
+  "dataChecked": "2026-12-06",
+  "auditVisibility": "Private editorial audit; not public article copy",
+  "scope": "Buyer comparison for inbound lead intake, authorized outbound qualification, booking correctness, human transfer, failed-call recovery and operational ownership.",
+  "research": {
+    "tool": "web.run search_query, open, find and click",
+    "initialQueries": [
+      "Retell Vapi Bland AI comparison lead qualification appointment booking review",
+      "Retell Vapi Bland comparison voice agents interruptions transfer calendar"
+    ],
+    "selection": "Opened ten distinct relevant comparison pages returned by the combined search. Read relevant extracted comparison, methodology, limitation and selection passages, with targeted reopens. This is a research sample, not an observed Google top ten.",
+    "limitations": [
+      "The search tool combines results and supplies no controlled Google locale, personalization or organic-rank evidence. No Google top-ten placement is asserted.",
+      "No AI answer engine was queried. No AI citation placement or recovery result is asserted.",
+      "Read means relevant extracted text, not every page line, embedded graphic, video, linked source or authenticated application screen. Long multi-page responses sometimes truncated; relevant passages were reopened.",
+      "Search snippets and opened text differ. Voiceflint's search result displayed November 2, 2026 while the opened page displayed September 9, 2026 with different pricing and retention statements. Neither is used to validate product facts.",
+      "vapi.health is a separately hosted sponsored comparison, not treated as official Vapi product documentation.",
+      "Bland's comparison is vendor-authored. Other sampled articles include implementation agencies, an alternative voice platform and a testing supplier, so commercial incentives differ.",
+      "No accounts were signed into; no phone calls, recordings, calendar writes, API requests, latency measurements or procurement quotes were obtained.",
+      "Source publication dates are not the article's check date. Relative crawl/update labels were not promoted to verified publication dates.",
+      "Bland's Warm Transfer page is internally inconsistent: its introduction names Enterprise and Agent Phone Plan; a later statement requires Enterprise. Exact entitlement remains unresolved and is disclosed publicly.",
+      "Bland's inspected dispatch, tools, speech and conversation pages do not establish universal retention duration, deletion scope or ZDR equivalence. No absence-of-feature conclusion is drawn.",
+      "A guessed Bland custom-api-integration path returned an accessibility error. Following the documentation link resolved the actual custom-api page, which was opened and read.",
+      "Retell's Cal.com deprecation .md URL returned an accessibility error; the HTML URL opened successfully and its migration details were read. The successful HTML URL is in sourceReferences.",
+      "Vapi's GitHub documentation search result said ZDR did not require a separate purchase; the opened live documentation says plan availability depends on package. The guide uses the live documentation and makes no free-entitlement claim.",
+      "Documentation establishes configured capabilities, not measured reliability, double-booking prevention, atomic rescheduling, idempotency or actual downstream deletion. These remain proposed tests or contractual requirements."
+    ],
+    "competitors": [
+      {
+        "url": "https://vapi.health/learn/vapi-vs-retell-vs-bland",
+        "titleObserved": "Vapi vs Retell vs Bland: Voice AI Comparison (2026)",
+        "readStatus": "Opened and reopened; positioning, provider flexibility, latency, voice and outbound passages read.",
+        "coverage": "Modular versus managed versus outbound framing, pricing shape, concurrency and naturalness. Sponsored label observed.",
+        "gapUsed": "Avoid adopting generic latency, provider-stack or outbound-exclusivity assertions; compare configured transaction outcomes and operating owners.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://eseospace.com/blog/retell-vs-vapi-vs-bland/",
+        "titleObserved": "Retell vs Vapi vs Bland: Which Voice Platform Fits a Small Business?",
+        "readStatus": "Opened and reopened; comparison, transfer, pricing and scope passages read.",
+        "coverage": "Published terms, concurrency, three transfer implementations, healthcare agreement differences; discloses no product testing.",
+        "gapUsed": "Retain transfer-mode specificity but independently verify primary docs; add dual-call booking race, timezone conversion and failed-transfer evidence rather than numerical rate comparison.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://cozzo.io/benchmarks/vapi-vs-retell-vs-bland",
+        "titleObserved": "Vapi vs Retell vs Bland (2026): Latency on Scripted Calls",
+        "readStatus": "Opened and reopened; result table, route/model configuration and explicit comparability limitations read.",
+        "coverage": "Small scripted phone-call samples, response-time definition, transcripts and billing caveats. Says Bland used a different route and round from the others.",
+        "gapUsed": "Do not reuse measured values or turn a configuration-specific result into a universal ranking. Propose buyer-side timing alongside tool completion and task correctness.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://voiceflint.com/guides/vapi-vs-retell-vs-bland",
+        "titleObserved": "Vapi vs Retell vs Bland: pricing compared",
+        "readStatus": "Opened and reopened; complete short comparison and caveats read.",
+        "coverage": "Alternative platform's pricing table, stack choices, add-ons and migration claims. Opened content differs from search snippet.",
+        "gapUsed": "No numeric vendor prices or migration-time promises adopted. Use workload quote and valid-appointment denominator; mark entitlements as checks.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.testmuai.com/blog/vapi-vs-retell-vs-bland/",
+        "titleObserved": "Vapi vs Retell vs Bland AI: Comparing Voice Agent Platforms in 2026",
+        "readStatus": "Opened and reopened; comparison table, test sections, interruptions, full phone path, task/tool outcomes and latency methodology read.",
+        "coverage": "Builders, providers, pricing, telephony, built-in tests and independent phone-path testing. Already distinguishes invoked tools from actual calendar/CRM effects.",
+        "gapUsed": "Outcome verification is established shared practice, not claimed as a unique discovery. Add qualification corrections, booking conflict/reconciliation, confirmation-channel failure and operational release gates.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.bland.ai/blog/bland-vs-retell-vs-vapi-vs-elevenlabs",
+        "titleObserved": "Bland vs Retell vs Vapi vs ElevenLabs (2026)",
+        "readStatus": "Opened and reopened; stack framing, voice-ranking methodology statements, commercial comparison and enterprise scope read.",
+        "coverage": "Vendor-authored four-platform comparison emphasizing proprietary models, voice realism, headline latency and enterprise features.",
+        "gapUsed": "No marketing performance, certification or competitor product claim is adopted. Product mechanics are independently checked against each platform's own documentation.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://resources.rework.com/tools/ai-agents/vapi-vs-retell-vs-bland",
+        "titleObserved": "Vapi vs Retell vs Bland: Which Voice AI Agent Platform Fits Your Team in 2026?",
+        "readStatus": "Opened and reopened; builder, pricing, carrier, trust and performance-claim passages read.",
+        "coverage": "Broad role/stack choice, call channels, commercial units and trust signals. Explicitly says vendor performance figures are not comparable.",
+        "gapUsed": "Add transaction-level booking and transfer acceptance gates rather than broad vendor ratings. Do not adopt source model lists, pricing or badges.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.visionnexera.com/insights/vapi-vs-retell-vs-bland-ai-for-production-voice-agents-2026-engineering-comparison",
+        "titleObserved": "Vapi vs Retell vs Bland AI for Production Voice Agents (2026)",
+        "readStatus": "Opened and reopened; fit matrix, evaluation criteria, latency, integration and regional caveats read.",
+        "coverage": "Implementation ownership, tool state, observability, versioning, tail latency and compliance-chain questions; also asserts setup-speed and deployment distinctions.",
+        "gapUsed": "Ownership is useful shared coverage. Avoid unmeasured quickest/slowest setup labels and unsupported residency conclusions; define configuration sheet and release-blocking failures.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.empirium.io/blog/ai-phone-agent-platforms",
+        "titleObserved": "AI Phone Agents: Vapi vs Retell vs Bland vs Custom",
+        "readStatus": "Opened and reopened; timing, interruption, voice, telephony and custom-stack comparison read.",
+        "coverage": "Includes custom build option, p50/p99 tables, subjective interruption labels and carrier feature grids.",
+        "gapUsed": "No numeric latency or quality labels reused. Specify call-route tests, speech corrections and separate backend action time.",
+        "publicSourceDerivedWords": 0
+      },
+      {
+        "url": "https://www.farasat.me/blog/vapi-vs-retell-vs-bland-ai-a-voice-agent-platform-comparison",
+        "titleObserved": "Vapi vs. Retell vs. Bland AI: A Voice Agent Platform Comparison",
+        "readStatus": "Opened and reopened; introductory verdict, source notes, commercial/latency positioning and advertised feature coverage read.",
+        "coverage": "GTM-oriented comparison, pricing and latency evidence notes, certifications and an outbound appointment-setting topic; public interactive selection control observed only in text.",
+        "gapUsed": "Avoid largest certification list or quickest CRM integration as purchase proxy. Add missing-data handling, contact identity and accepted qualification rather than universal cost or voice ranking.",
+        "publicSourceDerivedWords": 0
+      }
+    ]
+  },
+  "gapCoverageMatrix": [
+    {"buyerIssue": "Builder and ownership", "competitorCoverage": "Common modular/managed/bundled taxonomy across most sampled pages.", "articleAddition": "Named integration owner, narrow qualification task, current Retell single-prompt-first guidance and explicit supported configuration sheet.", "section": "Vapi: Flexibility Needs a Named Integration Owner"},
+    {"buyerIssue": "Inbound versus outbound", "competitorCoverage": "Often assigns Retell inbound and Bland outbound starting roles; broad pages also list both channels.", "articleAddition": "Correct exclusivity risk with primary documentation; separate direction-specific queues, denominators, permissions and after-hours staffing.", "section": "Separate Inbound Reception From Outbound Follow-Up"},
+    {"buyerIssue": "Calendar correctness", "competitorCoverage": "Booking tools and task completion covered, especially by TestMu; inspected passages do not supply this full race/uncertain-commit exercise.", "articleAddition": "Two callers one slot, committed booking with lost response, confirmation delivery distinct from booking, event-type rules and timezone conversion.", "section": "Treat a Booking as a Confirmed Change"},
+    {"buyerIssue": "Current scheduling limits", "competitorCoverage": "Broad integration labels dominate.", "articleAddition": "Retell legacy Cal.com migration and dynamic required-question default limitation; Vapi UTC/primary-calendar defaults; Bland supported webhook methods.", "section": "Retell AI: Inspect the Booking Configuration, Not Just the Canvas"},
+    {"buyerIssue": "Interruptions", "competitorCoverage": "TestMu supplies interruption scenarios; other pages supply subjective labels or performance numbers.", "articleAddition": "Corrected time must change the saved booking, not just stop audio; background speech, silence and accent coverage without measured rankings.", "section": "Interruptions Must Change the Outcome, Not Merely Stop the Audio"},
+    {"buyerIssue": "Human transfer", "competitorCoverage": "eSEOspace has detailed transfer-mode coverage; several pages mention context.", "articleAddition": "Vapi assistant-mode exclusion and provider matrix, Bland entitlement conflict, five destination states and pending-versus-booked briefing truth.", "section": "Prove a Person Actually Took the Call"},
+    {"buyerIssue": "Qualification quality", "competitorCoverage": "Lead qualification named as use case; technical tables focus on stack and rates.", "articleAddition": "Fictional correction/unknown-budget/evaluator scenario, protected seller fields, stable identity and qualified-appointment denominator.", "section": "Qualify the Lead Without Inventing the Answer"},
+    {"buyerIssue": "Failure recovery and logs", "competitorCoverage": "Engineering and testing pages already discuss observability.", "articleAddition": "No-answer versus reasoning failure; exception queue; Vapi report retry default and duplicate-event handling; raw error/timeline review.", "section": "Failed Calls, Logs and Retention Need an Owner"},
+    {"buyerIssue": "Retention and consent", "competitorCoverage": "Badges, agreements and regional statements common, with conflicting ZDR commercial claims.", "articleAddition": "Separate history/deletion, operational metadata and downstream copies; unresolved Bland retention; operational permissions checklist without legal conclusions.", "section": "Consent and Launch Checklist"}
+  ],
+  "primarySources": [
+    {"url": "https://docs.retellai.com/general/introduction", "title": "Introduction to Retell", "readStatus": "Opened through docs root redirect; relevant product scope inspected.", "claimsSupported": ["Voice-agent platform with build, test, deploy and monitor scope", "Inbound and outbound workflow scope"], "unknowns": ["Actual performance and purchased carrier/number entitlement"], "publicSourceDerivedWordUpperBound": 75},
+    {"url": "https://docs.retellai.com/build/choose-agent-type", "title": "Single prompt vs. conversation flow", "readStatus": "Opened and targeted relevant text read.", "claimsSupported": ["Single-prompt-first recommendation", "Flow design/maintenance tradeoff", "Flow is not fully deterministic"], "publicSourceDerivedWordUpperBound": 160},
+    {"url": "https://docs.retellai.com/integrations/cal-com-functions", "title": "Cal.com agent functions", "readStatus": "HTML and Markdown versions opened; tool list, dynamic-field caveat, permission and timezone test instructions read.", "claimsSupported": ["Availability, booking, lookup, reschedule and cancel tools", "Dynamic event type required custom questions get default values", "Fixed event type exposes custom questions", "Local datetime plus separate timezone, not stripped offset"], "unknowns": ["Atomic conflict prevention", "Idempotency and rescheduling rollback guarantees"], "publicSourceDerivedWordUpperBound": 195},
+    {"url": "https://docs.retellai.com/deprecation-notice/2026/10-31_legacy_calcom_tools", "title": "Cal.com built-in tools", "readStatus": "HTML opened and migration details read; Markdown URL failed.", "claimsSupported": ["Legacy tools replaced by integration", "API freeze September 30 and migration October 31, 2026"], "unknowns": ["Successful migration of a particular buyer's saved tools"], "publicSourceDerivedWordUpperBound": 110},
+    {"url": "https://docs.retellai.com/build/single-multi-prompt/transfer-call", "title": "Transfer call tool (single & multi-prompt agents)", "readStatus": "HTML and Markdown opened; types, phone-only limit and routing settings read.", "claimsSupported": ["Cold, warm, agentic warm transfer", "Phone not web transfer", "Caller ID and provider dependency"], "unknowns": ["Actual downstream call completion"], "publicSourceDerivedWordUpperBound": 135},
+    {"url": "https://docs.retellai.com/build/handle-background-noise", "title": "Handle background speech & noise", "readStatus": "Opened and relevant denoising warning read.", "claimsSupported": ["Denoising/interruption controls", "Aggressive removal may suppress or distort caller"], "excludedClaims": ["Numeric add-on pricing", "Unmeasured accuracy benefit"], "publicSourceDerivedWordUpperBound": 75},
+    {"url": "https://docs.retellai.com/accounts/data-retention", "title": "Data Retention Policy", "readStatus": "Opened and retention/deletion sections read.", "claimsSupported": ["Per-agent retention", "Indefinite default", "Daily expiry deletion", "Basic internal metadata exception"], "unknowns": ["Downstream copies and buyer-specific agreement terms"], "publicSourceDerivedWordUpperBound": 150},
+    {"url": "https://docs.retellai.com/reliability/debug-outbound-call", "title": "Debug outbound connection issues", "readStatus": "Opened and reason list read.", "claimsSupported": ["not_connected and disconnection_reason", "Destination, authentication, provider, blocking, decline, busy and no-answer distinctions"], "publicSourceDerivedWordUpperBound": 90},
+    {"url": "https://docs.vapi.ai/security-and-privacy/data-flow", "title": "Data Flow", "readStatus": "Opened search result full relevant data-flow text read.", "claimsSupported": ["Provider keys/custom transcriber, LLM and voice servers", "Vapi orchestration remains on Vapi infrastructure"], "excludedClaims": ["Internally inconsistent summary advice about HIPAA preventing storage", "All-infrastructure-resides-with-buyer conclusion"], "publicSourceDerivedWordUpperBound": 100},
+    {"url": "https://docs.vapi.ai/phone-systems/twilio", "title": "Twilio", "readStatus": "Opened live documentation; receive/place-call capability list and transfer text read.", "claimsSupported": ["Receive calls and place calls with configured Twilio route"], "unknowns": ["Other routes' exact capabilities"], "publicSourceDerivedWordUpperBound": 55},
+    {"url": "https://docs.vapi.ai/tools/google-calendar", "title": "Google Calendar", "readStatus": "Opened; fields, defaults and instructions read.", "claimsSupported": ["Separate availability and create-event tools", "UTC and primary calendar defaults", "ISO 8601 and timezone guidance"], "unknowns": ["Atomic slot locking or guaranteed no double booking"], "publicSourceDerivedWordUpperBound": 160},
+    {"url": "https://docs.vapi.ai/tools/transfer-call", "title": "Transfer Call tool", "readStatus": "Opened and mode/provider matrix, context and outcome warnings read.", "claimsSupported": ["Blind default", "Traditional message/summary warm modes Twilio-only", "assistant-forwarded-call does not prove answer"], "publicSourceDerivedWordUpperBound": 170},
+    {"url": "https://docs.vapi.ai/calls/assistant-based-warm-transfer", "title": "Configure assistant-based warm transfer", "readStatus": "Opened and prerequisites, acceptance/cancellation, fallback and GPT-Live exclusion read.", "claimsSupported": ["Supported Twilio, Vapi number and own-SIP routes", "Operator acceptance/cancellation", "GPT-Live exclusion"], "unknowns": ["Buyer-specific outcome on actual phone route"], "publicSourceDerivedWordUpperBound": 175},
+    {"url": "https://docs.vapi.ai/security-and-privacy/zero-data-retention", "title": "Zero Data Retention (ZDR)", "readStatus": "Live docs opened; retention table and own-storage scope read.", "claimsSupported": ["No retained call content under ZDR", "Operational metadata remains", "Own storage separately configured", "Package-dependent availability"], "unknowns": ["Each optional provider's retention contract"], "publicSourceDerivedWordUpperBound": 155},
+    {"url": "https://docs.vapi.ai/observability/logs/overview", "title": "Logs overview", "readStatus": "Opened; history windows, deletion and compliance-mode sections read.", "claimsSupported": ["History availability differs from deletion", "Content-deletion add-on does not delete Webhook/API logs"], "publicSourceDerivedWordUpperBound": 100},
+    {"url": "https://docs.vapi.ai/server-url/end-of-call-report", "title": "End-of-call report", "readStatus": "Opened and retry, duplicate delivery, ordering and ZDR passages read.", "claimsSupported": ["One attempt by default", "Configurable backoff", "Deduplicate by call ID", "Report delivery order not guaranteed"], "publicSourceDerivedWordUpperBound": 100},
+    {"url": "https://docs.vapi.ai/security-and-privacy/recording-consent-plan", "title": "Recording consent plan", "readStatus": "Opened; entitlement, overview and mode differences read.", "claimsSupported": ["Enterprise feature", "Consent workflow and mode-specific behavior"], "excludedClaims": ["Vendor statement that a configured feature ensures legal compliance", "Universal legal sufficiency of staying on line"], "publicSourceDerivedWordUpperBound": 85},
+    {"url": "https://docs.bland.ai/agents/dispatch", "title": "Dispatch", "readStatus": "Opened and relevant inbound/outbound and request-ID instructions read.", "claimsSupported": ["Number attachment, inbound answering, outbound calls and batches", "Source phone number does not select agent; intended agent_id needed"], "publicSourceDerivedWordUpperBound": 160},
+    {"url": "https://docs.bland.ai/tutorials/tools/integration-tools", "title": "Integration Tools", "readStatus": "Opened and Cal.com creation/configuration passages read.", "claimsSupported": ["Cal.com booking action", "Connect account, build tool, attach to prompt"], "unknowns": ["End-to-end booking conflict and retry semantics"], "publicSourceDerivedWordUpperBound": 100},
+    {"url": "https://docs.bland.ai/tutorials/tools/custom-api", "title": "Custom API Integration", "readStatus": "Reached through primary documentation link; HTML and Markdown opened and method limitation read.", "claimsSupported": ["Webhook tool calls buyer backend", "Response fields captured", "GET/POST only despite method menu"], "unknowns": ["Supported adapter for buyer's required methods"], "publicSourceDerivedWordUpperBound": 145},
+    {"url": "https://docs.bland.ai/tutorials/warm-transfer", "title": "Warm Transfer", "readStatus": "Opened and entitlement, second-leg briefing, default-disabled and fallback text read.", "claimsSupported": ["Second call briefs human before merge", "Disabled by default", "Unavailable-human handling"], "unknowns": ["Conflicting plan availability text: Enterprise and Agent Phone Plan versus Enterprise required"], "publicSourceDerivedWordUpperBound": 180},
+    {"url": "https://docs.bland.ai/tutorials/agent-speech", "title": "Agent Speech", "readStatus": "Opened and interruption/resumption definitions read.", "claimsSupported": ["Configurable interruptibility", "Adaptive resumption"], "excludedClaims": ["Always/never behavioral guarantees", "Independent interruption performance"], "publicSourceDerivedWordUpperBound": 65},
+    {"url": "https://docs.bland.ai/agents/conversations", "title": "Conversations", "readStatus": "HTML/Markdown opened; investigation views, failed/no-answer views and status caveat read.", "claimsSupported": ["Call timeline/detail/log views", "Recording where available", "Error fields and failed/no-answer views", "Status label alone insufficient"], "unknowns": ["Universal retention and deletion terms"], "publicSourceDerivedWordUpperBound": 135}
+  ],
+  "sourceDatePolicy": "Unless a dated deprecation notice is named, no verified absolute publication date is assigned to primary pages. Check date is December 6, 2026. HTML and Markdown variants are the same source for attribution budgeting.",
+  "sourceBudgetMethod": "Conservative per-page upper bounds cover source-derived body, repeated table/answer positioning and FAQ. Each remains under 200 words. No expressive quotations reused. Competitor prose is not reused; shared practical topics are acknowledged in the coverage matrix rather than presented as uniquely discovered.",
+  "claimScopeWarnings": [
+    "No hands-on tests, latency rankings, conversion improvements, customer metrics or fabricated results.",
+    "Shortlist starting points are editorial judgments, not exclusive product capabilities.",
+    "No numeric vendor pricing or certification guarantees.",
+    "Double-booking prevention, idempotency, safe rescheduling and downstream reconciliation are proposed system acceptance criteria, not proven product guarantees.",
+    "Calendar event, caller permission, recording permission and marketing permission remain separate records.",
+    "Consent guidance is an operational checklist for responsible reviewers, not legal advice or permission to contact.",
+    "Bland retention and warm-transfer entitlement, Vapi package/mode/provider access, and buyer-specific Retell migration success require confirmation.",
+    "No scripts, generated HTML, index, images, git operations or deployment are part of this assignment."
+  ],
+  "editorialChecks": {
+    "validation": "JSON audit parsed; every frontmatter value parsed as a JSON string; seven FAQ pairs; all three related-guide targets exist; category route exists. No site generation or publication run.",
+    "competitorPagesOpenedAndRead": 10,
+    "primarySourceReferenceCount": 23,
+    "emDashes": 0,
+    "externalBodyHyperlinks": 0,
+    "numericVendorPricing": false,
+    "faqPairs": 7,
+    "duplicateBodyFaq": false,
+    "dateFields": "2026-12-06",
+    "displayDateLabel": "December 6, 2026",
+    "imageAndSocialImage": "/assets/blog-thumbnails/retell-vapi-bland-voice-agents.webp",
+    "imageScope": "Existing assigned artwork only; no asset edits. Alt uses full title, FluidRWA and parent-provided actual scene.",
+    "sourceReferencesPolicy": "Exact primary-documentation URLs only; no external vendor body hyperlinks.",
+    "secondaryCategoryValidated": "lib/routes.ts includes ai-sales-outreach-tools.",
+    "relatedArticlesValidated": [
+      "content/blog/hubspot-vs-salesforce-vs-attio-crm-operations.md",
+      "content/blog/lindy-vs-relevance-ai-vs-gumloop-sales-workflows.md",
+      "content/blog/zapier-vs-make-vs-n8n-operations-automation.md"
+    ],
+    "writeScope": [
+      "content/blog/retell-vs-vapi-vs-bland-ai-lead-qualification.md",
+      "docs/audits/retell-vs-vapi-vs-bland-ai-lead-qualification-2026-12-06.json"
+    ],
+    "sharedFilesChanged": false,
+    "indexGenerated": false,
+    "assetsEdited": false,
+    "commitPushOrDeploy": false
+  }
+}

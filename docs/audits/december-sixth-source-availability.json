@@ -1,0 +1,13 @@
+{
+  "checkedDate": "2026-12-06",
+  "method": "Direct Node fetch of sourceReferences in the four completed buying-signals, standards, wrong-network and NAV drafts; 10-second per-request timeout. This is source availability, not claim verification. Voice guide sources are recorded separately in its editorial audit.",
+  "exceptions": [
+    {"url":"https://docs.erc3643.org/erc-3643/smart-contracts-library/onchain-identities","directFetch":"timeout","interpretation":"Not established broken; article research accessed documentation through web tool."},
+    {"url":"https://docs.erc3643.org/erc-3643/smart-contracts-library/permissioned-tokens","directFetch":"timeout","interpretation":"Not established broken; article research accessed documentation through web tool."},
+    {"url":"https://github.com/ERC-3643/ERC-3643","directFetch":"timeout","interpretation":"Repository source file succeeded; timeout is not evidence repository is unavailable."},
+    {"url":"https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/recover-unsupported-crypto","directFetch":"403","webTool":"accessible and read","interpretation":"Automation restriction, not a proven dead source or proof that claims are correct."},
+    {"url":"https://help.coinbase.com/en/coinbase/trading-and-funding/sending-or-receiving-cryptocurrency/destination-tag-memo-faq","directFetch":"403","interpretation":"Automation restriction; content research recorded separately in recovery audit."}
+  ],
+  "remainingDirectFetchResults": "Other checked references returned HTTP 200. A successful HTTP response alone does not verify a factual claim, financial reporting date or investor-specific eligibility.",
+  "historicalData": "No Network Explorer data observations or verification dates changed."
+}

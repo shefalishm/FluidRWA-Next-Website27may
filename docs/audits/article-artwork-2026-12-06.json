@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-06",
+  "entries": [
+    {
+      "subject": "signals",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. Asset: FluidRWA editorial blog thumbnail, landscape 16:9. A premium physical glass signal observatory on a bright white studio table: three sculptural receivers in cobalt blue, teal and yellow gather distinct fine signal beams from a small calendar tile, a company building model and a contact card, merging into a clear lens that illuminates one selected account card. Make the main subject large, dimensional and instantly readable at thumbnail size, polished architectural product photography, restrained reflections, vivid clean FluidRWA blue/teal/yellow. No text, no letters, no logos, no watermark, no floating decorative orbs, no generic dashboard or stacked bar icon. Purpose: choosing actionable buying signals, not collecting more noise.",
+      "original": "/Users/shefalisharma/.codex/generated_images/019e812e-3a4a-72b3-9865-e89c5bc4b1cc/exec-33d4a98b-d09c-4ca8-bbbd-27ed56a18212.png",
+      "savedPath": "assets/blog-thumbnails/common-room-usergems-unify-buying-signals.webp",
+      "publicMirror": "public/assets/blog-thumbnails/common-room-usergems-unify-buying-signals.webp",
+      "dimensions": "1200x675",
+      "compression": "WebP, quality reduced only as needed to remain <=80KiB; original illustration inspected inline"
+    },
+    {
+      "subject": "voice",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. FluidRWA premium editorial thumbnail, landscape 16:9, bright white studio. A large sculptural translucent cobalt telephone handset curves around a clear glass microphone; a teal audio ribbon flows through a yellow physical routing switch into either a human operator headset or a precise glass calendar with one highlighted booking tile. An elegant metallic pause lever at center suggests safe handoff. Sophisticated architectural product render with vivid cobalt teal and yellow accents, substantial objects, strong silhouettes readable small, realistic reflections. No text, no letters, no logos, no watermark, no generic dashboard, no decorative floating orbs. Subject is voice-agent call qualification, reliable booking and human transfer.",
+      "original": "/Users/shefalisharma/.codex/generated_images/019e812e-3a4a-72b3-9865-e89c5bc4b1cc/exec-2ccedd97-a306-46ad-9d36-688ef09478e0.png",
+      "savedPath": "assets/blog-thumbnails/retell-vapi-bland-voice-agents.webp",
+      "publicMirror": "public/assets/blog-thumbnails/retell-vapi-bland-voice-agents.webp",
+      "dimensions": "1200x675",
+      "compression": "WebP, quality reduced only as needed to remain <=80KiB; original illustration inspected inline"
+    },
+    {
+      "subject": "standard",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. FluidRWA premium editorial blog thumbnail, landscape 16:9, white studio. A precise physical permission checkpoint: three large transparent glass token tiles in cobalt teal and clear glass approach three different architectural gates; one simple open gate, one partitioned multi-lane gate, and one bright yellow gate with a glass identity card reader. A teal card unlocks the last gate while an unmatched clear token waits safely on a side tray. Elegant coherent sculpture showing different token permission architectures, sharp objects, vivid blue teal yellow, real materials, readable at small size, classy not toy-like. No writing, letters, numbers, logos, watermark, no abstract decorative orbs, no generic dashboard. Do not depict guaranteed regulatory approval.",
+      "original": "/Users/shefalisharma/.codex/generated_images/019e812e-3a4a-72b3-9865-e89c5bc4b1cc/exec-068c8d77-8700-42ec-895f-51b8d9d2e480.png",
+      "savedPath": "assets/blog-thumbnails/erc3643-erc1400-erc20-restricted-assets.webp",
+      "publicMirror": "public/assets/blog-thumbnails/erc3643-erc1400-erc20-restricted-assets.webp",
+      "dimensions": "1200x675",
+      "compression": "WebP, quality reduced only as needed to remain <=80KiB; original illustration inspected inline"
+    },
+    {
+      "subject": "wrong-network",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. FluidRWA sophisticated editorial thumbnail, landscape 16:9. A clear glass payment token sits at the disconnected end of a cobalt track, opposite a teal wallet-shaped receiving vault on a parallel incompatible track. A large yellow mechanical safety stop and a magnifying lens inspect the gap; a small evidence folder holds a glass transaction receipt. Concrete wrong-network transfer diagnosis scene, no automatic recovery arrow, no magic rescuer or guarantee. Large realistic glass and polished metal objects, premium product render on bright white studio, vivid cobalt teal yellow accents, crisp composition at thumbnail size. No words, letters, numbers, logos, watermark, no generic dashboard, no decorative orbs.",
+      "original": "/Users/shefalisharma/.codex/generated_images/019e812e-3a4a-72b3-9865-e89c5bc4b1cc/exec-331c0219-51e4-4a31-977c-dae868fdcd64.png",
+      "savedPath": "assets/blog-thumbnails/stablecoin-wrong-network-recovery.webp",
+      "publicMirror": "public/assets/blog-thumbnails/stablecoin-wrong-network-recovery.webp",
+      "dimensions": "1200x675",
+      "compression": "WebP, quality reduced only as needed to remain <=80KiB; original illustration inspected inline"
+    },
+    {
+      "subject": "fund-nav",
+      "mode": "built-in image_gen",
+      "prompt": "Use case: stylized-concept. FluidRWA premium editorial thumbnail, landscape 16:9. A large elegant glass balance on white studio table: left pan holds transparent teal fund-share tiles and a small official document block; right pan holds a cobalt market quotation tile represented by a simple sculpted bid-and-ask pair without text. Beside the scale sits a clear clock with yellow hands and a small cash settlement tray. Show valuation versus executable market value as an architectural physical still life, accurate premium materials, vivid cobalt teal yellow, strong simple composition readable at thumbnail size, sophisticated professional glass look. No text, no letters, no numbers, no logos, no watermark, no decorative orbs, no generic dashboard.",
+      "original": "/Users/shefalisharma/.codex/generated_images/019e812e-3a4a-72b3-9865-e89c5bc4b1cc/exec-892f1f83-aeb5-4d06-be05-fc028aba7bee.png",
+      "savedPath": "assets/blog-thumbnails/tokenized-fund-nav-market-price.webp",
+      "publicMirror": "public/assets/blog-thumbnails/tokenized-fund-nav-market-price.webp",
+      "dimensions": "1200x675",
+      "compression": "WebP, quality reduced only as needed to remain <=80KiB; original illustration inspected inline"
+    }
+  ]
+}

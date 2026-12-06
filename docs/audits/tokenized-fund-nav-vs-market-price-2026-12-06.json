@@ -1,0 +1,31 @@
+{
+  "slug": "tokenized-fund-nav-vs-market-price",
+  "checkedDate": "2026-12-06",
+  "searchMethod": "Web search and opened competitor pages. Not a captured Google top-ten SERP or AI citation replacement audit.",
+  "queries": ["tokenized funds NAV market price premium discount investor guide", "tokenized treasury NAV oracle price liquidity premium discount"],
+  "competitors": [
+    {"url":"https://www.tokenizedxonchain.com/glossary/nav-premium","status":"opened/read","coverage":"Premium formula, timing and price divergence","addition":"Bid/ask size and comparable-unit gates; avoid claiming all gaps small or a depeg"},
+    {"url":"https://rwaweekly.io/articles/state-of-tokenized-treasuries/","status":"opened/read","coverage":"Supply times NAV and income models","addition":"No copied totals; observation dates differ between search preview and opened snapshot"},
+    {"url":"https://tokenisation.org.uk/resources/tokenised-assets/valuation-and-reporting","status":"opened relevant content","coverage":"Valuation, reporting, income and missing evidence","addition":"Buyer quote file, timestamp dictionary and exact fund scope"},
+    {"url":"https://dwkitalpha.com/rwa/class/tokenized-treasury","status":"opened/read","coverage":"Currency, supply and NAV availability limitations","addition":"Separate unit mapping and FX rather than reproduce uncertain live totals"},
+    {"url":"https://dune.com/guides/tokenized-money-market-funds-data-guide","status":"opened/read","coverage":"Fund lifecycle, income structures and access","addition":"Do not generalize every tokenized fund as stable-NAV or automatic burn redemption"},
+    {"url":"https://altstreet.investments/reference/mechanics/price-vs-nav","status":"opened/read","coverage":"Premium, eligibility, timing and worked example","addition":"Original 400-share bid/ask example; avoid estimated accrual presented as official NAV"},
+    {"url":"https://ml-data.io/blog/tokenized-treasuries-nav-vs-market-price","status":"open failed; search preview only","coverage":"Preview discusses NAV versus trade price","addition":"No claims verified from inaccessible body"},
+    {"url":"https://www.coingabbar.com/en/on-chain-tokens-trade-while-fund-nav-stands-still","status":"opened/read","coverage":"NAV clock, premium, restrictions and pretrade list","addition":"Valuation/publication/quote timestamps; corrections and share mapping; avoid universal one-token-one-share assumption"},
+    {"url":"https://www.redstone.finance/blog/nav-onchain-how-tokenized-fund-pricing-works-and-why-oracle-design-matters","status":"opened/read","coverage":"Oracle design and authoritative NAV","addition":"Separate price transmission from portfolio verification; no copied provider appointments"},
+    {"url":"https://yield.ly/blog/tokenized-treasury","status":"open failed; search preview only","coverage":"Preview distinguishes exit routes","addition":"No independent verification claimed"}
+  ],
+  "primarySources": [
+    {"url":"https://www.investor.gov/introduction-investing/investing-basics/glossary/net-asset-value","supports":"NAV versus per-share NAV and deductions; general investment-company education"},
+    {"url":"https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins-24","supports":"ETF bid/ask, NAV and participant distinctions, explicitly not applied as a token-fund legal classification"},
+    {"url":"https://docs.ondo.finance/qualified-access-products/ousg/overview","supports":"Business-day NAV and onchain update; no current yield or AUM reproduced"},
+    {"url":"https://docs.ondo.finance/qualified-access-products/ousg/yield","supports":"Business-day manual updates, accumulation and entitlement; no performance claims"},
+    {"url":"https://docs.ondo.finance/qualified-access-products/ousg/redeeming","supports":"Instant/noninstant route separation"},
+    {"url":"https://docs.openeden.com/tbill/token-price","supports":"NAV per token, accumulation expectation and mark-to-market risk"},
+    {"url":"https://www.sec.gov/Archives/edgar/data/1786958/000165558926001138/c497k.htm","reportingDate":"2026-08-01","supports":"FOBXX stable share-price objective, loss risk and no insured-bank-account status"}
+  ],
+  "originalBuyerValue": ["Six-number taxonomy", "Comparable-unit bid/ask exercise", "Three-timestamp data dictionary", "Income double-counting check", "Route-level net-proceeds worksheet", "Quote-file evidence pack", "Safe tabletop exceptions"],
+  "limits": ["No runtime trades, oracle calls, fund audit or individualized legal interpretation", "No conclusion that tokenized funds universally have a secondary market", "No existing Network Explorer observations or verification dates refreshed", "Competitor coverage informs scope, not copied prose or a measurable 40 percent superiority claim"],
+  "independentTests": false,
+  "wordCountRule": "Completeness and buyer usefulness, no mandatory minimum."
+}
