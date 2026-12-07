@@ -12,10 +12,16 @@ import robinhoodAssets from "@/data/issuer-api-robinhood.json";
 import wisdomtreeFunds from "@/data/issuer-funds-wisdomtree.json";
 import infrastructureRelationships from "@/data/asset-infrastructure-relationships.json";
 import fundDisclosureHistory from "@/data/fund-disclosure-history.json";
+import decemberAdditions from "@/data/issuer-additions-december7.json";
+import issuerListingChecks from "@/data/issuer-listing-checks-december7.json";
 
 export { snapshot, ramp, fundDisclosureHistory };
 export { infrastructureRelationships };
-export const issuerListSelections = [ondoTokenList.selection, issuerAdditions.selection, october30.selection, dinari.selection, xstocksTokenList.selection, robinhoodAssets.selection, wisdomtreeFunds.selection, november4.selection, novemberExpansion.selection];
+export { decemberAdditions, issuerListingChecks };
+const listingCheckById = new Map(issuerListingChecks.records.map(row => [row.assetId, row]));
+export const rampReviewed = ramp.rows.map(row => row.checked).sort().at(-1) || ramp.checked;
+export const regulatoryReviewed = snapshot.regulations.map(row => row.sourceChecked).sort().at(-1) || snapshot.reviewed;
+export const issuerListSelections = [ondoTokenList.selection, issuerAdditions.selection, october30.selection, dinari.selection, xstocksTokenList.selection, robinhoodAssets.selection, wisdomtreeFunds.selection, november4.selection, novemberExpansion.selection, decemberAdditions.selection];
 export const explorerViews = ["fund-comparison", "supply", "assets", "registry", "networks", "vendors", "jurisdictions", "research", "methodology"] as const;
 export type ExplorerView = "overview" | typeof explorerViews[number];
 export type Asset = typeof snapshot.assets[number];
@@ -37,6 +43,7 @@ export const assetRegistry = [
   ...dinari.assets,
   ...november4.assets,
   ...novemberExpansion.assets,
+  ...decemberAdditions.assets,
   ...xstocksTokenList.assets,
   ...robinhoodAssets.assets,
   ...wisdomtreeFunds.assets.map(({ symbol, reportedValueUsd }) => ({
@@ -48,7 +55,8 @@ export const assetRegistry = [
     reportedValueUsd: reportedValueUsd as number | null, reportedMetric: wisdomtreeFunds.reportedMetric as string | null, reportedAsOf: wisdomtreeFunds.reportedAsOf as string | null,
     freshnessDays: 35, contractEvidence: null as string | null
   }))
-].sort((a,b) => a.name.localeCompare(b.name));
+].map(asset => ({ ...asset, issuerListingCheck: listingCheckById.get(asset.id) || null }))
+  .sort((a,b) => a.name.localeCompare(b.name));
 export const registryUpdated = [...assetRegistry.map(asset => asset.sourceReviewed), ...infrastructureRelationships.map(row => row.reviewed)].sort().at(-1) || snapshot.reviewed;
 export type RegistryAsset = typeof assetRegistry[number];
 export function fundDisclosureChange(asset: RegistryAsset) {

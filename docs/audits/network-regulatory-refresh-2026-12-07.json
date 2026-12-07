@@ -1,0 +1,81 @@
+{
+  "reviewDate": "2026-12-07",
+  "target": "data/network-intelligence.json",
+  "mode": "proposal-only; target not edited",
+  "inventory": {
+    "requestedEntries": 7,
+    "observedEntries": 6,
+    "observedIds": ["hk-framework", "hk-anchorpoint", "hk-hsbc", "eu-mica", "sg-payments", "sg-dpt"],
+    "gap": "The regulations array contained six entries at initial inspection. No seventh entry was fabricated; any additional parent-added entry requires separate review."
+  },
+  "method": "Official source-page content reviewed. Availability alone is not claim verification. No register downloads, full entity-licence audit, company-permission inference or legal interpretation. Review dates are distinct from source revision dates, effective dates and historical asOf values.",
+  "entries": [
+    {
+      "id": "hk-framework", "jurisdiction": "Hong Kong", "activity": "Stablecoin issuance",
+      "source": "https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/",
+      "checked": "2026-12-07", "existingAsOf": "2026-07-13", "existingEffective": "2025-08-01",
+      "section": "Regulatory Regime for Stablecoin Issuers",
+      "finding": "HKMA continues to describe the fiat-referenced stablecoin issuer regime implemented on 1 August 2025 and links its register and licensing guidance.",
+      "result": "existing-narrow-framework-description-supported",
+      "proposedChanges": [],
+      "limits": "No new legal perimeter analysis; no exchange, custody, securities or particular-product permission inferred. Retain existing caveat and historical dates."
+    },
+    {
+      "id": "hk-anchorpoint", "jurisdiction": "Hong Kong", "activity": "Stablecoin issuance",
+      "source": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
+      "checked": "2026-12-07", "existingAsOf": "2026-04-23", "sourceLastRevision": "2026-04-23", "existingEffective": "2026-04-10",
+      "section": "Register table; Last revision date",
+      "finding": "Anchorpoint Financial Limited remains displayed as FRS01, effective 10 April 2026. The displayed register still has the same two entries and April 23 revision date.",
+      "result": "appears-unchanged-not-new-licence",
+      "proposedChanges": [],
+      "limits": "Preserve historical asOf/effective values. No token launch, volume, affiliate permissions or investment safety inferred."
+    },
+    {
+      "id": "hk-hsbc", "jurisdiction": "Hong Kong", "activity": "Stablecoin issuance",
+      "source": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
+      "checked": "2026-12-07", "existingAsOf": "2026-04-23", "sourceLastRevision": "2026-04-23", "existingEffective": "2026-04-10",
+      "section": "Register table; Last revision date",
+      "finding": "The Hongkong and Shanghai Banking Corporation Limited remains displayed as FRS02, effective 10 April 2026.",
+      "result": "appears-unchanged-not-new-licence",
+      "proposedChanges": [],
+      "limits": "Same April-revised two-entry register; not an endorsement or group-wide/product-wide approval. Preserve historical dates."
+    },
+    {
+      "id": "eu-mica", "jurisdiction": "European Union", "activity": "Crypto-asset services",
+      "source": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
+      "checked": "2026-12-07", "existingAsOf": "2026-09-09", "existingEffective": null, "displayedRegisterUpdate": "2026-12-03",
+      "section": "Interim MiCA Register; About Interim MiCA Register; Update frequency",
+      "finding": "Five resource categories remain linked. The landing page displays Last update: 3 December 2026 and warns that listed white papers are not reviewed or approved by competent authorities.",
+      "result": "resource-description-supported-not-entity-audit",
+      "proposedChanges": [
+        {
+          "kind": "optional-source-metadata-only",
+          "suggestedFields": {"sourceChecked": "2026-12-07", "sourceRegisterUpdate": "2026-12-03"},
+          "integrationCondition": "Parent may add only if schema supports separately labelled source metadata; do not overwrite historical asOf or treat this as a new authorisation."
+        }
+      ],
+      "limits": "Linked register contents were not downloaded or audited. No entity counts, authorisation verification or new permissions claimed. Landing page still describes interim CSV resources and a mid-2026 IT-integration plan; that historical plan is not proof of completed migration."
+    },
+    {
+      "id": "sg-payments", "jurisdiction": "Singapore", "activity": "Payment services",
+      "source": "https://www.mas.gov.sg/regulation/payments",
+      "checked": "2026-12-07", "existingAsOf": null, "existingEffective": null,
+      "section": "Payment Services Act; Directories and Listing",
+      "finding": "Payment-services regulatory resources and a Financial Institutions Directory link are present.",
+      "result": "resource-description-supported-not-entity-audit",
+      "proposedChanges": [],
+      "limits": "No named company permissions, complete licensing audit or legal perimeter assessment. Preserve null asOf/effective rather than converting resource access into verification."
+    },
+    {
+      "id": "sg-dpt", "jurisdiction": "Singapore", "activity": "Digital payment token services",
+      "source": "https://eservices.mas.gov.sg/fid/institution?activity=Digital+Payment+Token+Service",
+      "checked": "2026-12-07", "existingAsOf": null, "existingEffective": null, "displayedPageLastUpdated": "2026-12-07",
+      "section": "Filter Result: Activity/Business Type; directory footer",
+      "finding": "The requested Digital Payment Token Service activity filter is displayed. Footer update date is page metadata, not entity-licence verification.",
+      "result": "directory-filter-supported-not-entity-audit",
+      "proposedChanges": [],
+      "limits": "No directory entries copied, counts adopted, individual permission audits or company-specific approvals. Preserve null asOf/effective."
+    }
+  ],
+  "parentHandoff": "No material correction to the six existing narrow descriptions established. Optional ESMA source-date metadata is separate from historical reporting dates. Parent alone decides integration. No financial, network-intelligence, generated asset, script, import, build, UI, git or deployment edits performed."
+}

@@ -1,0 +1,162 @@
+{
+  "reviewDate": "2026-12-07",
+  "dataset": "data/ramp-onboarding-dataset.json",
+  "history": "data/ramp-onboarding-review-history.json",
+  "method": "Claim-specific reading of official public documentation, not URL availability alone. Each row below identifies the evidence section and remaining limits. No authenticated calls, partner dashboards, sandbox flows or production transactions were tested.",
+  "dateSemantics": "Row checked dates mean public-document claim review on this date, not provider publication dates, reporting periods, licence checks or production guarantees. The original top-level checked date remains historical. Relative documentation update labels were not converted into exact publication dates.",
+  "cohort": {"rowsReviewed": 18, "providers": ["MoonPay", "Transak", "Banxa"], "exhaustiveMarketSample": false},
+  "edits": [
+    "Correct Transak Lite KYC terminology to Simple KYC as shown in the current limitations table; retain API card support and Standard KYC hand-off.",
+    "Replace the older Transak custodial-wallet-information observation with directly supported Headless Cards wallet fields and invalid-address error documentation; preserve the former observation and URL in the historical snapshot.",
+    "Advance individual row checked dates only after the evidence sections listed below were reviewed; preserve all unresolved-question fields."
+  ],
+  "claimMatrix": [
+    {
+      "provider": "MoonPay", "dimension": "Integration model", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://dev.moonpay.com/api-reference/widget/overview",
+      "section": "Overview; On-ramp; Off-ramp",
+      "finding": "Buy/sell quotes and transaction lookups remain documented.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Widget API only; partner, corridor and method eligibility not tested."
+    },
+    {
+      "provider": "MoonPay", "dimension": "KYC hand-offs", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://dev.moonpay.com/api-reference/widget/overview",
+      "section": "Overview and Customers navigation",
+      "finding": "Overview does not establish a complete KYC responsibility arrangement.",
+      "result": "reviewed-unresolved-not-verified",
+      "limits": "No collection, decision, retention, reliance or escalation responsibility map inferred. This does not establish absence of KYC features elsewhere."
+    },
+    {
+      "provider": "MoonPay", "dimension": "Configuration discovery", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://dev.moonpay.com/api-reference/widget/overview",
+      "section": "Data",
+      "finding": "Country, currency and payment-method discovery remains listed.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "No live coverage lookup or customer-specific combination tested."
+    },
+    {
+      "provider": "MoonPay", "dimension": "Order tracking", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://dev.moonpay.com/api-reference/widget/webhooks/overview",
+      "section": "Delivery, retries and ordering",
+      "finding": "Signing, duplicate deliveries and out-of-order events remain explicit.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Documented delivery behavior is not measured reliability, event retention or contracted support."
+    },
+    {
+      "provider": "MoonPay", "dimension": "Wallet / network controls", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://dev.moonpay.com/api-reference/widget/getbuytransaction",
+      "section": "200 response example: walletAddress; currency.metadata.chainId and networkCode",
+      "finding": "Destination wallet and network metadata remain in the response.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Schema fields are not tested address validation, wallet ownership or recovery."
+    },
+    {
+      "provider": "MoonPay", "dimension": "Reconciliation", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://dev.moonpay.com/api-reference/widget/getbuytransaction",
+      "section": "200 response example: status, currency amounts, fee fields and cryptoTransactionId",
+      "finding": "Status, amounts, fees and chain identifier remain documented.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "No completed transaction, accounting export, settlement cut-off or dispute adjustment review."
+    },
+    {
+      "provider": "Transak", "dimension": "Integration model", "checked": "2026-12-07", "priorChecked": "2026-10-23",
+      "source": "https://docs.transak.com/integration/api",
+      "section": "Current Limitations & Known Constraints",
+      "finding": "API card/wallet-payment and bank support remains listed; Standard KYC uses provider widget; Off Ramp remains No.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Whitelabel limitations, not all products or partner enablement."
+    },
+    {
+      "provider": "Transak", "dimension": "KYC hand-offs", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.transak.com/integration/api",
+      "section": "Current Limitations & Known Constraints; Check KYC status",
+      "finding": "Simple KYC replaces Lite wording; Standard KYC document/liveness hand-off remains.",
+      "result": "updated-terminology",
+      "limits": "Reliance, retention and escalation remain unresolved."
+    },
+    {
+      "provider": "Transak", "dimension": "Configuration discovery", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.transak.com/integration/api",
+      "section": "Lookup",
+      "finding": "Reference lookups and quotes remain documented; no user login does not mean no headers.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "No live geography/method availability test."
+    },
+    {
+      "provider": "Transak", "dimension": "Order tracking", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.transak.com/features/webhooks",
+      "section": "Supported Webhook Types; Add or Update Webhook; How Delivery Works",
+      "finding": "Order and KYC webhooks remain documented; production registration follows KYB approval. KYC events are Whitelabel-only. Documentation says failed deliveries are not retried and describes failed-event lookup plus order-status recovery.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "No observed recovery guarantee, retention period or support commitment."
+    },
+    {
+      "provider": "Transak", "dimension": "Wallet / network controls", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.transak.com/payments/headless-cards",
+      "priorSource": "https://docs.transak.com/integration/api",
+      "section": "Place order using the saved card; Create a transaction session; API Errors",
+      "finding": "walletAddress is tied to selected asset/network; invalid-address errors link to Verify Wallet Address. The reviewed overview no longer directly supports the former custodial-information detail.",
+      "result": "narrowed-and-relinked-claim",
+      "limits": "Headless Cards only. No ownership, enforcement effectiveness or wrong-address recovery test; former claim retained as history, not disproved."
+    },
+    {
+      "provider": "Transak", "dimension": "Reconciliation", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.transak.com/integration/api",
+      "section": "Track Order",
+      "finding": "Get User Order By ID supports status tracking.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Not settlement exports or refund/fee reconciliation."
+    },
+    {
+      "provider": "Banxa", "dimension": "Integration model", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.banxa.com/products/native-api/docs/how-it-works/integration-overview",
+      "section": "Beta (v0) version label; Integration Overview; Prerequisites",
+      "finding": "Native API/SDK model and signed-agreement access remain explicit; not self-serve.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "No partner approval, version commitment or enabled-method determination."
+    },
+    {
+      "provider": "Banxa", "dimension": "KYC hand-offs", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.banxa.com/products/native-api/docs/how-it-works/identity-kyc",
+      "supportingSource": "https://docs.banxa.com/products/native-api/docs/transaction-lifecycle/webhooks",
+      "section": "How identity works; How eligibility fits in; KYC Webhooks",
+      "finding": "KYC outcome remains distinct from transaction eligibility; re-check eligibility for the intended transaction. VERIFIED is not a universal permission to transact.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Native Beta (v0); approved buyer model and ongoing responsibilities unresolved."
+    },
+    {
+      "provider": "Banxa", "dimension": "Configuration discovery", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.banxa.com/products/native-api/openapi/configuration",
+      "section": "Configuration; Key Operations; Operations",
+      "finding": "Method, fiat, country and cryptocurrency configuration operations remain listed.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Native Beta (v0); no customer/direction/amount/asset availability test."
+    },
+    {
+      "provider": "Banxa", "dimension": "Order tracking", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.banxa.com/products/native-api/docs/transaction-lifecycle/webhooks",
+      "section": "Ramp Webhooks; Identity Webhooks; KYC Webhooks; Securing Webhooks",
+      "finding": "Ramp, identity and KYC notifications and signing remain documented; KYC webhook enablement requires contacting Banxa.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Beta (v0); no replay, retention, escalation or delivery guarantee tested."
+    },
+    {
+      "provider": "Banxa", "dimension": "Wallet / network controls", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.banxa.com/products/native-api/openapi/configuration",
+      "section": "Configuration; List cryptocurrencies",
+      "finding": "Cryptocurrency choices remain documented for transaction setup, not destination-control effectiveness.",
+      "result": "retained-limited-claim-controls-unresolved",
+      "limits": "Native Beta (v0); wallet ownership, network enforcement and recovery not established by this configuration page."
+    },
+    {
+      "provider": "Banxa", "dimension": "Reconciliation", "checked": "2026-12-07", "priorChecked": "2026-10-07",
+      "source": "https://docs.banxa.com/products/native-api/docs/transaction-lifecycle/webhooks",
+      "section": "Ramp Webhooks payload and field descriptions",
+      "finding": "Amounts and fees remain present; transaction_hash is FULFILLED-only and can be null.",
+      "result": "retained-supported-documentation-claim",
+      "limits": "Native Beta (v0); no bank settlement, statement completeness or corrections/refund matching established."
+    }
+  ],
+  "parentHandoff": "No generated downloads, script changes, imports, UI edits, builds, git operations or deployment performed. Parent owns derived assets and any rendered date text. Historical top-level checked remains 2026-10-07; current row review is 2026-12-07."
+}

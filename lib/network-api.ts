@@ -1,4 +1,4 @@
-import { assetRegistry, infrastructureRelationships, registryUpdated, registryValueStatus } from "@/lib/network-intelligence";
+import { assetRegistry, infrastructureRelationships, issuerListingChecks, registryUpdated, registryValueStatus } from "@/lib/network-intelligence";
 import { providerGroup } from "@/lib/fund-comparison";
 
 export const networkApiVersion = "1.0";
@@ -53,6 +53,7 @@ export function coverage() {
     sourceListedContractRecords: assetRegistry.filter(asset => asset.contractEvidence && !("networkAssetId" in asset && asset.networkAssetId)).length,
     sourceListedChainAssetRecords: assetRegistry.filter(asset => "networkAssetId" in asset && asset.networkAssetId).length,
     documentedRelationships: infrastructureRelationships.length,
+    issuerListingChecks: { checked: issuerListingChecks.checked, records: issuerListingChecks.records.length, matched: issuerListingChecks.records.filter(row => row.status === "Issuer listing matched").length, scope: issuerListingChecks.scope },
     relationshipAssets: new Set(infrastructureRelationships.map(edge => edge.assetId)).size,
     relationshipProviders: new Set(infrastructureRelationships.map(edge => edge.provider)).size,
     providerNameGroups: new Set(infrastructureRelationships.map(edge => providerGroup(edge.provider))).size,

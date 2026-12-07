@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowDownToLine, ArrowUpRight } from "lucide-react";
-import { assetRegistry, dated, infrastructureRelationships, issuerListSelections, money, registryUpdated, registryValueStatus, type RegistryAsset } from "@/lib/network-intelligence";
+import { assetRegistry, dated, decemberAdditions, infrastructureRelationships, issuerListingChecks, issuerListSelections, money, registryUpdated, registryValueStatus, type RegistryAsset } from "@/lib/network-intelligence";
 import styles from "./IntelligenceExplorer.module.css";
 
 const classes = [...new Set(assetRegistry.map(asset => asset.assetClass))];
@@ -11,6 +11,13 @@ const robinhoodCount = assetRegistry.filter(asset => asset.issuer === "Robinhood
 const loftyCount = assetRegistry.filter(asset => asset.cohort === "Lofty property listings").length;
 const xstocksCount = assetRegistry.filter(asset => asset.issuer === "Backed Assets (JE) Limited").length;
 const openingBellCount = assetRegistry.filter(asset => asset.cohort === "Superstate Opening Bell shares").length;
+const ondoCount = assetRegistry.filter(asset => asset.id.startsWith("ondo-")).length;
+
+function ListingEvidence({ asset }: { asset: RegistryAsset }) {
+  const check = asset.issuerListingCheck;
+  if (!check) return null;
+  return <small><a href={check.source} target="_blank" rel="noopener noreferrer">{check.status} <ArrowUpRight size={13} /></a> · Listing checked {dated(check.checked)}</small>;
+}
 
 function ChainEvidence({ asset }: { asset: RegistryAsset }) {
   if (!asset.contractEvidence) return null;
@@ -25,6 +32,8 @@ export function RegistryCoverage({ now }: { now: number }) {
     <div className={styles.sectionHead}><div><h2>Network coverage</h2><p>Research profiles and dated issuer-list records, counted separately.</p></div><a href="/network-explorer/registry">Open asset registry <ArrowUpRight size={15} /></a></div>
     <div className={styles.coverageStats}>
       <div><strong>{assetRegistry.length}</strong><span>Identified assets</span></div>
+      <div><strong>{decemberAdditions.assets.length}</strong><span>Added 7 Dec 2026</span></div>
+      <div><strong>{issuerListingChecks.records.length}</strong><span>Issuer listings checked 7 Dec</span></div>
       <div><strong>{assetRegistry.filter(asset => asset.cohort === "Research profile").length}</strong><span>Research profiles</span></div>
       <div><strong>{assetRegistry.filter(asset => asset.cohort === "Ondo issuer list").length}</strong><span>Ondo issuer list</span></div>
       <div><strong>{xstocksCount}</strong><span>xStocks products</span></div>
@@ -42,7 +51,7 @@ export function RegistryCoverage({ now }: { now: number }) {
       const valued = records.filter(asset => asset.reportedValueUsd !== null).length;
       return <div key={assetClass}><span>{assetClass}</span><div className={styles.coverageTrack} role="img" aria-label={`${valued} of ${records.length} ${assetClass} records have a dated value`}><span style={{width:`${100*valued/records.length}%`}} /></div><strong>{valued}/{records.length}</strong></div>;
     })}</div>
-    <p className={styles.disclosure}>Coverage includes 475 Ondo-listed tokens, 25 historical RealT property-linked references, {xstocksCount} xStocks products, {openingBellCount} native share classes listed by Superstate, {robinhoodCount} Robinhood Chain products, {loftyCount} Lofty property tokens on Algorand, and 14 WisdomTree digital funds whose blockchain record is secondary. Property rights and current trading are not verified. Different issuers may track the same underlying; repeated chain deployments of one product are not counted. This is not a census of RWA products or validation of active trading. Values with different metrics and reporting dates are never added together.</p>
+    <p className={styles.disclosure}>Coverage includes {ondoCount} Ondo-listed tokens, 25 historical RealT property-linked references, {xstocksCount} xStocks products, {openingBellCount} native share classes listed by Superstate, {robinhoodCount} Robinhood Chain products, {loftyCount} Lofty property tokens on Algorand, and 14 WisdomTree digital funds whose blockchain record is secondary. Listing checks confirm issuer-list identities and deployments, not trading access, property rights or independent contract assurance. Different issuers may track the same underlying; repeated chain deployments of one product are not counted. This is not a census of RWA products or validation of active trading. Values with different metrics and reporting dates are never added together.</p>
   </section>;
 }
 
@@ -67,10 +76,10 @@ export function AssetRegistry({ query, now, onDownload }: { query: string; now: 
     <RegistryCoverage now={now} />
     <section className={styles.section}>
       <div className={styles.sectionHead}><div><h2>Asset registry</h2><p>Named assets found in official issuer or platform material. Research profiles and issuer-list rows carry different evidence depth.</p></div><button className={styles.iconButton} aria-label="Download registry CSV" title="Download filtered registry CSV" onClick={() => onDownload(rows)}><ArrowDownToLine size={18} /></button></div>
-      <p><a href="/assets/datasets/network-asset-registry.json" download>Download complete registry JSON <ArrowDownToLine size={15} /></a></p>
+      <p className={styles.downloads}><a href="/assets/datasets/network-asset-registry.json" download>Download complete registry JSON <ArrowDownToLine size={15} /></a><a href="/assets/datasets/network-issuer-listing-checks.json" download>Download issuer listing checks <ArrowDownToLine size={15} /></a></p>
       <div className={styles.controls}><label>Cohort<select value={cohort} onChange={event => setCohort(event.target.value)}><option>All cohorts</option>{[...new Set(assetRegistry.map(asset => asset.cohort))].sort().map(value => <option key={value}>{value}</option>)}</select></label><label>Asset class<select value={assetClass} onChange={event => setAssetClass(event.target.value)}><option>All asset classes</option>{classes.map(value => <option key={value}>{value}</option>)}</select></label><label>Value status<select value={status} onChange={event => setStatus(event.target.value)}>{statuses.map(value => <option key={value}>{value}</option>)}</select></label><span>{rows.length} of {assetRegistry.length} records</span></div>
-      <div className={`${styles.tableWrap} ${styles.registryTable}`}><table><caption className={styles.sr}>Source-linked asset registry and value coverage</caption><thead><tr><th>Asset / organization</th><th>Class and structure</th><th>Value coverage</th><th>Reviewed evidence</th></tr></thead><tbody>{displayedRows.map(asset => <tr key={asset.id}><td><strong>{asset.name}</strong><small>{asset.issuer} · {asset.cohort}</small></td><td>{asset.assetClass}<small>{asset.structure}</small></td><td><strong>{registryValueStatus(asset,now)}</strong><small>{asset.reportedValueUsd === null ? "No comparable figure recorded" : `${money(asset.reportedValueUsd)} · ${asset.reportedMetric} · ${dated(asset.reportedAsOf)}`}</small></td><td><a href={asset.source} target="_blank" rel="noopener noreferrer">{asset.sourceLabel} <ArrowUpRight size={13} /></a><small>{asset.sourcePublished ? `List dated ${dated(asset.sourcePublished)} · ` : ""}Reviewed {dated(asset.sourceReviewed)}</small><small>{asset.contractEvidence ? <ChainEvidence asset={asset} /> : "Contract map not verified"}</small><small>{asset.notes}</small></td></tr>)}</tbody></table></div>
-      <div className={styles.registryCards}>{displayedRows.map(asset => <article key={asset.id}><div><h3>{asset.name}</h3><span>{asset.assetClass}</span></div><p>{asset.issuer} · {asset.cohort} · {asset.structure}</p><strong>{registryValueStatus(asset,now)}</strong><p>{asset.reportedValueUsd === null ? "No comparable figure recorded" : `${money(asset.reportedValueUsd)} · ${asset.reportedMetric} · ${dated(asset.reportedAsOf)}`}</p><a href={asset.source} target="_blank" rel="noopener noreferrer">{asset.sourceLabel} <ArrowUpRight size={13} /></a><small>{asset.sourcePublished ? `List dated ${dated(asset.sourcePublished)} · ` : ""}Reviewed {dated(asset.sourceReviewed)}</small>{asset.contractEvidence && <ChainEvidence asset={asset} />}<p>{asset.notes}</p></article>)}</div>
+      <div className={`${styles.tableWrap} ${styles.registryTable}`}><table><caption className={styles.sr}>Source-linked asset registry and value coverage</caption><thead><tr><th>Asset / organization</th><th>Class and structure</th><th>Value coverage</th><th>Reviewed evidence</th></tr></thead><tbody>{displayedRows.map(asset => <tr key={asset.id}><td><strong>{asset.name}</strong><small>{asset.issuer} · {asset.cohort}</small></td><td>{asset.assetClass}<small>{asset.structure}</small></td><td><strong>{registryValueStatus(asset,now)}</strong><small>{asset.reportedValueUsd === null ? "No comparable figure recorded" : `${money(asset.reportedValueUsd)} · ${asset.reportedMetric} · ${dated(asset.reportedAsOf)}`}</small></td><td><a href={asset.source} target="_blank" rel="noopener noreferrer">{asset.sourceLabel} <ArrowUpRight size={13} /></a><small>{asset.sourcePublished ? `List dated ${dated(asset.sourcePublished)} · ` : ""}Reviewed {dated(asset.sourceReviewed)}</small><ListingEvidence asset={asset} /><small>{asset.contractEvidence ? <ChainEvidence asset={asset} /> : "Contract map not verified"}</small><small>{asset.notes}</small></td></tr>)}</tbody></table></div>
+      <div className={styles.registryCards}>{displayedRows.map(asset => <article key={asset.id}><div><h3>{asset.name}</h3><span>{asset.assetClass}</span></div><p>{asset.issuer} · {asset.cohort} · {asset.structure}</p><strong>{registryValueStatus(asset,now)}</strong><p>{asset.reportedValueUsd === null ? "No comparable figure recorded" : `${money(asset.reportedValueUsd)} · ${asset.reportedMetric} · ${dated(asset.reportedAsOf)}`}</p><a href={asset.source} target="_blank" rel="noopener noreferrer">{asset.sourceLabel} <ArrowUpRight size={13} /></a><small>{asset.sourcePublished ? `List dated ${dated(asset.sourcePublished)} · ` : ""}Reviewed {dated(asset.sourceReviewed)}</small><ListingEvidence asset={asset} />{asset.contractEvidence && <ChainEvidence asset={asset} />}<p>{asset.notes}</p></article>)}</div>
       {visible < rows.length && <button className={styles.button} type="button" onClick={() => setVisible(visible + 30)}>Show 30 more</button>}
       {!rows.length && <p className={styles.empty}>No asset records match these filters.</p>}
       <p className={styles.disclosure}>{issuerListSelections.join(" ")} Identification confirms the cited material was reviewed; the source lists are not independent live-contract audits. Inclusion does not imply FluidRWA vetting, current trading, current fund size, investor eligibility or a complete market map. WisdomTree says its fund blockchain records are secondary. Missing figures are not zeros.</p>

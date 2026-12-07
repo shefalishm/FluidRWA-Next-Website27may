@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-04",
+  "updated": "2026-12-07",
   "metric": "Reported fund assets under management",
   "currency": "USD",
   "scope": "Selected issuer-reported fund AUM, including book-entry shares. Not circulating token value, investment performance, net flows or a market total. No missing dates are filled.",
@@ -101,6 +101,41 @@
       "value": 10030430,
       "checked": "2026-11-04",
       "source": "https://superstate.com/assets/vbdc"
+    },
+    {
+      "assetId": "ustb",
+      "reportedAsOf": "2026-12-03",
+      "value": 789669734,
+      "checked": "2026-12-07",
+      "source": "https://superstate.com/assets/ustb"
+    },
+    {
+      "assetId": "uscc",
+      "reportedAsOf": "2026-12-03",
+      "value": 93029286,
+      "checked": "2026-12-07",
+      "source": "https://superstate.com/assets/uscc"
+    },
+    {
+      "assetId": "vbdc",
+      "reportedAsOf": "2026-12-03",
+      "value": 9832437,
+      "checked": "2026-12-07",
+      "source": "https://superstate.com/assets/vbdc"
+    },
+    {
+      "assetId": "cushy",
+      "reportedAsOf": "2026-09-30",
+      "value": 27671353,
+      "checked": "2026-10-26",
+      "source": "https://superstate.com/assets/cushy"
+    },
+    {
+      "assetId": "cushy",
+      "reportedAsOf": "2026-11-01",
+      "value": 27885595,
+      "checked": "2026-12-07",
+      "source": "https://superstate.com/assets/cushy"
     }
   ]
 }

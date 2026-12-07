@@ -1,7 +1,7 @@
 {
   "title": "Ramp onboarding: documented capabilities",
   "checked": "2026-10-07",
-  "lastPartialReview": "2026-10-23",
+  "lastPartialReview": "2026-12-07",
   "method": "Existing article cohort, not a ranked or exhaustive market sample. Official public documentation only; no authenticated APIs or production transactions tested.",
   "rows": [
     {
@@ -11,7 +11,7 @@
       "scope": "Widget API overview; not a review of every MoonPay product.",
       "unknown": "Not verified: eligibility for a specific partner, corridor or payment method.",
       "source": "https://dev.moonpay.com/api-reference/widget/overview",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "MoonPay",
@@ -20,7 +20,7 @@
       "scope": "Reviewed Widget API overview; insufficient evidence for a complete KYC responsibility map.",
       "unknown": "Request the collection, decision, retention and escalation responsibilities in writing.",
       "source": "https://dev.moonpay.com/api-reference/widget/overview",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "MoonPay",
@@ -29,7 +29,7 @@
       "scope": "Endpoint discovery; not a live supported-country audit.",
       "unknown": "Not verified: the exact asset/network/method combination for the intended customer.",
       "source": "https://dev.moonpay.com/api-reference/widget/overview",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "MoonPay",
@@ -38,7 +38,7 @@
       "scope": "Widget webhook lifecycle only.",
       "unknown": "Not verified: contracted support response and event retention.",
       "source": "https://dev.moonpay.com/api-reference/widget/webhooks/overview",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "MoonPay",
@@ -47,7 +47,7 @@
       "scope": "Response fields, not a tested destination-address validation control.",
       "unknown": "Not verified: wallet ownership checks and wrong-network recovery.",
       "source": "https://dev.moonpay.com/api-reference/widget/getbuytransaction",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "MoonPay",
@@ -56,7 +56,7 @@
       "scope": "API schema example; not an accounting export or completed transaction test.",
       "unknown": "Not verified: statement exports, settlement cut-offs and dispute adjustments.",
       "source": "https://dev.moonpay.com/api-reference/widget/getbuytransaction",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Transak",
@@ -65,16 +65,16 @@
       "scope": "The API page lists OffRamp as unsupported in its limitations table.",
       "unknown": "Not verified: which features are enabled for a particular partner.",
       "source": "https://docs.transak.com/integration/api",
-      "checked": "2026-10-23"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Transak",
       "dimension": "KYC hand-offs",
-      "observation": "The API page distinguishes Lite KYC from a hosted Standard KYC document/liveness step.",
+      "observation": "The API page distinguishes API-supported Simple KYC (personal and address details) from a hosted Standard KYC document/liveness step.",
       "scope": "Whitelabel journey; not a universal native onboarding claim.",
       "unknown": "Not verified: reliance acceptance, data retention and escalation for the buyer.",
       "source": "https://docs.transak.com/integration/api",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Transak",
@@ -83,7 +83,7 @@
       "scope": "API documentation, not a live corridor coverage test.",
       "unknown": "Not verified: availability for the customer's exact geography and method.",
       "source": "https://docs.transak.com/integration/api",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Transak",
@@ -92,16 +92,16 @@
       "scope": "Partner webhook integration.",
       "unknown": "Not verified: recovery guarantees, event retention and contracted support.",
       "source": "https://docs.transak.com/features/webhooks",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Transak",
       "dimension": "Wallet / network controls",
-      "observation": "Create Order documents a destination wallet and additional custodial-wallet information.",
-      "scope": "Whitelabel Create Order flow; not an ownership-check test.",
+      "observation": "Headless Cards documents walletAddress for the selected cryptocurrency and network, and an invalid-address error with a wallet-verification reference.",
+      "scope": "Whitelabel Headless Cards flow; documented fields and errors, not a tested validation or ownership control.",
       "unknown": "Not verified: incorrect network/address handling and recovery.",
-      "source": "https://docs.transak.com/integration/api",
-      "checked": "2026-10-07"
+      "source": "https://docs.transak.com/payments/headless-cards",
+      "checked": "2026-12-07"
     },
     {
       "provider": "Transak",
@@ -110,7 +110,7 @@
       "scope": "Status polling, not evidence of a complete accounting feed.",
       "unknown": "Not verified: settlement exports and refund/fee-adjustment reconciliation.",
       "source": "https://docs.transak.com/integration/api",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Banxa",
@@ -119,7 +119,7 @@
       "scope": "Documentation labelled Beta (v0); Native is not self-serve access.",
       "unknown": "Not verified: partner access, version commitments and enabled payment methods.",
       "source": "https://docs.banxa.com/products/native-api/docs/how-it-works/integration-overview",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Banxa",
@@ -128,7 +128,7 @@
       "scope": "Native identity and eligibility flow.",
       "unknown": "Not verified: the buyer's approved KYC model and ongoing responsibilities.",
       "source": "https://docs.banxa.com/products/native-api/docs/how-it-works/identity-kyc",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Banxa",
@@ -137,7 +137,7 @@
       "scope": "Native configuration endpoints; not a production coverage test.",
       "unknown": "Not verified: exact customer, direction, amount and asset/network availability.",
       "source": "https://docs.banxa.com/products/native-api/openapi/configuration",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Banxa",
@@ -146,7 +146,7 @@
       "scope": "Signed webhook documentation, not a tested delivery guarantee.",
       "unknown": "Not verified: contracted replay, retention and escalation arrangements.",
       "source": "https://docs.banxa.com/products/native-api/docs/transaction-lifecycle/webhooks",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Banxa",
@@ -155,7 +155,7 @@
       "scope": "Configuration scope only; destination-wallet controls were not established.",
       "unknown": "Not verified: wallet ownership, network enforcement and wrong-address recovery.",
       "source": "https://docs.banxa.com/products/native-api/openapi/configuration",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     },
     {
       "provider": "Banxa",
@@ -164,7 +164,7 @@
       "scope": "Webhook payload scope; not proof of bank settlement or ledger completeness.",
       "unknown": "Not verified: settlement statements, corrections and refund matching.",
       "source": "https://docs.banxa.com/products/native-api/docs/transaction-lifecycle/webhooks",
-      "checked": "2026-10-07"
+      "checked": "2026-12-07"
     }
   ]
 }

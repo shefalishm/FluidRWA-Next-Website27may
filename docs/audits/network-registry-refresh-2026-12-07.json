@@ -1,0 +1,85 @@
+{
+  "checked": "2026-12-07",
+  "baseline": "c6b419fd56e8ba986a4e64e5bb74e96839319935",
+  "priorRecords": 2006,
+  "addedRecords": 324,
+  "expectedRecords": 2330,
+  "sourceCaptures": {
+    "hashes": {
+      "xstocks-page0.json": "01536ac518a886d0d44fa62804b3f7403e563a5c6472515d4ec8232d101d88fa",
+      "xstocks-page1.json": "f46503f1570b50fe305ceeb2b252f6bf47c245ac3d203584603ff11507d62843",
+      "xstocks-page2.json": "79f333df8628390a7676c3c48bebbd1fc426ae2bab9461775f425fe1c2df83b9",
+      "xstocks-page3.json": "aa491d47386dfa9e2c06f4cf41f7548dc2da1de74548d8df77c5094acaea02bb",
+      "xstocks-page4.json": "15a10805b258ad400dc3270e904659e1536119d36f518eded5a8a76099a73b63",
+      "xstocks-page5.json": "c4c5c79188160c585168f3cc2e9c8326d87c850b7b826919c2cef9cb80367ed1",
+      "xstocks-page6.json": "86312faedfe89c2a0849b6548c71b13c2d1f389d684f79bf368fbdcc87a81780",
+      "xstocks-page7.json": "5abb0f3b2dbc514457204805d9b209c2ddef0ad9212ed10ad45723bcd1476582",
+      "xstocks-page8.json": "c64e47a775c84f1a846b6527ec9e53e0fcdf8777f193ca441af07a093c0d3206",
+      "xstocks-page9.json": "17025835245553384aa7750188f3fd9650fc3ad602c8bbc344fe8ef02c0a733a",
+      "xstocks-page10.json": "f0e0906bdb76ba3ffb3e1e7809ec1162d8002704ea36a82b7c680cb77ebacc5a",
+      "xstocks-page11.json": "c282de2feb7e3e42df28a16d1549e63c664451bdf00874c7a3761103d8a5e0f2",
+      "xstocks-page12.json": "e319fe79cdcb43d0e33078af8629f1266980f3c528b7ede82dfd47efb6f7bc49",
+      "xstocks-page13.json": "e06f909a0e48f49957cc06549957eb57832430c0b0689df2b2a97b3a8fa3482e",
+      "xstocks-page14.json": "f6541abacc214564deb7cc687a13701242da16ec100c8ba199eff1f32162186a",
+      "xstocks-page15.json": "314ec808d4c9bd94ac263b0b14284b499698311a3d1b1ca6df91eb011ade03e7",
+      "ondo-tokenlist-pinned.json": "913d2418814574823e849681981e9b3ea2bbdaa504621185e49367be5f8a3127",
+      "ondo-commits.json": "b8180a9a83d217d5aac0723717e515b44d7e4dd127be9128bc269ed47b6bb0e9",
+      "robinhood-assets.json": "3c2757a6b5fa30d52063a5bd783c6ee901858049fc12766ca90536569d485261"
+    },
+    "ondoCommit": "c2741088e2a3b323ee8c42bcbf6f010cd7476f86",
+    "ondoPublished": "2026-11-16T22:49:27Z",
+    "ondoListTimestamp": "2026-11-16T00:00:00Z",
+    "xstocksPages": 16,
+    "xstocksProducts": 1520,
+    "robinhoodProducts": 205
+  },
+  "listingChecks": {
+    "total": 2191,
+    "byStatus": {
+      "Issuer listing matched": 2191
+    }
+  },
+  "excluded": [
+    {
+      "id": "30560d00-da90-48cc-9599-5a0c2b6c8ee3",
+      "symbol": "PLCEx",
+      "reason": "Did not meet identity, Ethereum deployment or observed issuer-operation gates."
+    },
+    {
+      "id": "2398a216-5793-475d-8d9b-3574009dd892",
+      "symbol": "KPTIx",
+      "reason": "Did not meet identity, Ethereum deployment or observed issuer-operation gates."
+    },
+    {
+      "id": "9d51e4b5-abc4-448e-bbd6-e4252453021f",
+      "symbol": "SITMx",
+      "reason": "Did not meet identity, Ethereum deployment or observed issuer-operation gates."
+    },
+    {
+      "id": "0bc80b5c-c24c-4aa6-860b-10e6b4d2b3fc",
+      "symbol": "Tx",
+      "reason": "Did not meet identity, Ethereum deployment or observed issuer-operation gates."
+    },
+    {
+      "id": "5931b206-ed0a-490f-b35c-603ad0b97e39",
+      "symbol": "AXPx",
+      "reason": "Did not meet identity, Ethereum deployment or observed issuer-operation gates."
+    },
+    {
+      "id": "928e9695-da0f-4900-830c-6d7d63a3ddba",
+      "symbol": "WBDx",
+      "reason": "Did not meet identity, Ethereum deployment or observed issuer-operation gates."
+    },
+    {
+      "id": "7f14e6f3-c5c4-4588-843f-016401ec8cf7",
+      "symbol": "VSTx",
+      "reason": "Did not meet identity, Ethereum deployment or observed issuer-operation gates."
+    }
+  ],
+  "limitations": [
+    "Listing status is not financial valuation, live trading, contract verification or individual legal eligibility.",
+    "New Ondo and Robinhood products not added without separate review of product scope; the xStocks cohort alone exceeds 100 new distinct products.",
+    "Existing issuer snapshots and research dates retained; current listing comparison is supplemental evidence.",
+    "No different issuer products or deployment supplies added into a market-value total."
+  ]
+}

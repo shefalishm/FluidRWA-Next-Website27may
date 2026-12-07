@@ -1,0 +1,160 @@
+{
+  "reviewDate": "2026-12-07",
+  "mode": "Read-only source and claim comparison; this audit is the only file written.",
+  "scope": {
+    "relationshipFile": "data/asset-infrastructure-relationships.json",
+    "relationshipFileRows": 94,
+    "reviewedStoredRoleIds": [
+      "ustb-bny-custody", "ustb-pwc-auditor", "ustb-navfund-nav", "ustb-invesco-manager", "ustb-superstate-transfer",
+      "uscc-ey-auditor", "uscc-superstate-subadvisor", "uscc-anchorage-custody", "uscc-navfund-nav", "uscc-superstate-transfer", "uscc-bitwise-manager",
+      "cushy-coinbase-manager", "cushy-coinbase-custody", "cushy-northern-trust-admin", "cushy-superstate-transfer",
+      "vbdc-valinor-manager", "vbdc-alpaca-custody", "vbdc-nav-admin", "vbdc-superstate-transfer",
+      "fobxx-ftis-transfer", "usdc-circle-issuer", "usdc-blackrock-reserve-manager", "usdc-bny-reserve-custodian", "wtgxx-bitgo-shareholder-servicing"
+    ],
+    "wisdomTreeCompanions": ["WTSYX", "FLTTX", "WTPIX", "WTTSX", "WTSTX", "WTLGX", "TIPSX", "SPXUX", "TECHX", "WTSIX", "EQTYX", "LNGVX", "MODRX", "CRDYX"],
+    "companionLimit": "No companion-specific rows exist in the 94-row relationship file. Suite-level documentation was examined, not fourteen fund-specific appointment documents.",
+    "comparisonFilesRead": ["data/research/tokenized-fund-infrastructure-2026-10-v2.json", "data/research/fund-aum-2026-11-v1.json"],
+    "exclusions": "Not a recheck of all 94 relationships or all October comparison sources. No report totals, data, dates, scripts, generated assets, imports, builds, git operations or deployments changed. Parent asset integration is outside this review."
+  },
+  "summary": {
+    "concreteChangedNamedAppointments": [],
+    "confirmedImportantBrokenPublicLinks": [],
+    "additiveNamedDisclosure": "CUSHY page names Deloitte & Touche Chartered Accountants as auditor; this is absent from the relationship file, not evidence of a newly effective appointment or a replacement.",
+    "unresolvedAccessIssue": "WisdomTree document index and viewer wrappers are reachable; embedded WTGXX document content was not readable through the web tool. No custody/admin claim is inferred."
+  },
+  "roleChecks": [
+    {
+      "assetId": "ustb",
+      "source": "https://superstate.com/assets/ustb",
+      "availability": "Issuer product page readable; crawler reported today.",
+      "locator": "Service providers",
+      "status": "Stored named roles supported by current page; no replacement observed.",
+      "namedRoles": {"custodian": "The Bank of New York Mellon", "auditor": "PricewaterhouseCoopers LLP", "navCalculationAgent": "NAV Fund Services", "investmentManager": "Invesco Advisers, Inc.", "transferAgent": "Superstate Services LLC"},
+      "appointmentEffectiveDate": null,
+      "limits": "Product-level public disclosure, not executed mandates, investor-wallet custody, completed audit assurance or independent NAV validation. NAV calculation does not establish fund administration."
+    },
+    {
+      "assetId": "uscc",
+      "source": "https://superstate.com/assets/uscc",
+      "availability": "Issuer product page readable; crawler reported today.",
+      "locator": "Service providers",
+      "status": "Stored named roles supported by current page; no replacement observed.",
+      "namedRoles": {"custodian": "Anchorage Digital", "auditor": "Ernst & Young LLP", "navCalculationAgent": "NAV Fund Services", "investmentManager": "Bitwise Investment Manager, LLC", "subAdvisor": "Superstate Advisers LLC", "transferAgent": "Superstate Services LLC"},
+      "appointmentEffectiveDate": null,
+      "limits": "Custodian legal entity is not resolved beyond the displayed brand. Crypto carry fund, not Treasury-only. No inferred fund administrator or audit opinion."
+    },
+    {
+      "assetId": "vbdc",
+      "source": "https://superstate.com/assets/vbdc",
+      "availability": "Issuer product page readable; crawler reported today.",
+      "locator": "Service providers",
+      "status": "Four stored named roles supported; auditor remains unnamed.",
+      "namedRoles": {"custodian": "Alpaca Securities LLC", "investmentManager": "Valinor Digital Capital LLC", "fundAdministrator": "NAV Consulting, Inc.", "transferAgent": "Superstate Services LLC"},
+      "appointmentEffectiveDate": null,
+      "auditorStatus": "Page says appointment will precede the first annual audit; no named auditor is established.",
+      "limits": "BDC equity exposure is not direct loan origination. No wallet-custody or completed-audit claim."
+    },
+    {
+      "assetId": "cushy",
+      "source": "https://superstate.com/assets/cushy",
+      "availability": "Issuer product page readable; crawler reported today.",
+      "locator": "Service providers; Details; page heading and metadata",
+      "status": "Four stored roles supported; additional auditor disclosure not represented in relationship file.",
+      "namedRoles": {"custodian": "Coinbase Custody Trust Company, LLC and other qualified custodians", "auditor": "Deloitte & Touche Chartered Accountants", "investmentManager": "Coinbase Asset Management, LLC", "fundAdministrator": "Northern Trust Global Fund Services Cayman Limited", "transferAgent": "Superstate Services LLC"},
+      "appointmentEffectiveDate": null,
+      "limits": "Custody is explicitly nonexclusive. Heading uses Coinbase USD Stablecoin Yield Fund while page metadata retains feeder wording. Cayman domicile is displayed; exact legal vehicle and jurisdiction-specific eligibility still require offering documents. The auditor name is not evidence of an audit report or temporal appointment change."
+    },
+    {
+      "assetId": "usdc",
+      "sources": ["https://www.circle.com/usdc", "https://www.circle.com/banks"],
+      "availability": "Both Circle pages readable; crawler reported today.",
+      "locator": "Product issuer disclosure; Banks Reserves and transparency section",
+      "status": "Circle issuer identity and named BlackRock/BNY reserve-fund roles remain supported.",
+      "namedRoles": {"issuerBrand": "Circle", "reserveFundManager": "BlackRock", "reserveFundPortfolioCustodian": "BNY Mellon"},
+      "appointmentEffectiveDate": null,
+      "limits": "Banks text concerns the majority of the Circle Reserve Fund portfolio, not all USDC reserves or holders' tokens. Legal issuer and redemption rights remain jurisdiction-specific. No legal or attestation-opinion review performed."
+    },
+    {
+      "assetId": "fobxx",
+      "source": "https://www.sec.gov/rules-regulations/no-action-interpretive-exemptive-letters/division-investment-management-staff-no-action-interpretive-letters/franklin-templeton-081226",
+      "availability": "SEC staff letter readable; crawler reported today.",
+      "sourceDate": "2026-08-12",
+      "locator": "Background, FTIS and Integrated System paragraphs",
+      "status": "Historical letter continues to support the stored FTIS transfer-agent and ownership-record claim.",
+      "namedRoles": {"transferAgent": "Franklin Templeton Investor Services LLC", "officialRecordOperator": "Franklin Templeton Investor Services LLC"},
+      "limits": "August representations do not independently confirm every appointment today. Integrated-system administration is not inferred fund administration. Letter availability is not SEC endorsement or a new legal permission."
+    },
+    {
+      "assetId": "wtgxx",
+      "source": "https://bitgo.com/resources/blog/bitgo-to-add-native-mint-and-burn-for-wisdomtrees-tokenized-money-market-fund/",
+      "availability": "Participant announcement readable; crawler reported today.",
+      "sourceDate": "2026-10-27",
+      "locator": "What is BitGo's role; Understand the fund's risks and BitGo's role",
+      "status": "Stored shareholder-servicing/sub-accounting relationship supported; no replacement observed.",
+      "namedRoles": {"shareholderServicingAndSubAccounting": "BitGo Bank & Trust, N.A.", "agreementCounterparty": "WisdomTree Digital Management, Inc."},
+      "limits": "Participant statement, not the executed agreement. Future-tense access and transfer descriptions remain conditional. Not fund-asset custody, distribution or transfer agency; European ETP crypto custody is a separate product scope. No launch or eligibility verification."
+    }
+  ],
+  "fundComparisonFollowUp": {
+    "heading": "Fund Comparison Sources",
+    "frozenOctoberReportAltered": false,
+    "findings": [
+      {
+        "subject": "WisdomTree transfer agency and official records",
+        "source": "https://www.wisdomtree.com/onchain/prospectus-and-regulatory-information",
+        "availability": "Issuer page readable; crawler reported today.",
+        "status": "Consistent with October suite-level transfer/records claims.",
+        "namedRoles": {"officialOffchainShareRegister": "WisdomTree Transfers, Inc.", "digitalFundDistributor": "WisdomTree Securities, Inc."},
+        "limits": "Suite-level evidence is not fund-specific custody or administration. Secondary principal liquidity is conditional, not an exchange or continuous fund redemption facility. No fund-by-fund mandate or jurisdiction-wide permission inferred."
+      },
+      {
+        "subject": "WisdomTree roster and document access",
+        "sources": ["https://www.wisdomtree.com/onchain/tokenized-funds", "https://prospectusconnect.com/digital_funds"],
+        "availability": "Issuer roster readable with crawler reporting today; linked document index extracted from a six-day-old crawl.",
+        "status": "Index is available through the tool; October's historical viewer-access limitation is not silently overwritten.",
+        "viewerUrls": ["https://prospectusconnect.com/pdf-viewer/stationary_prospectus/114/bXVsdGlwbGVfdXBsb2FkZWQvMTc5Mzk4NzgzN182OGhkY3Z2UFlLLnBkZg==/1", "https://prospectusconnect.com/pdf-viewer/statement/114/bXVsdGlwbGVfdXBsb2FkZWQvMTc5Mzk4NzkzMl96RmlJSWpmSklOLnBkZg==/1"],
+        "viewerResult": "Both wrappers return fund titles and embedded frames, not document text. Following the statement frame fails in the tool; cached frame references include a short-lived signed resource. No signed credential URL is stored here.",
+        "limits": "Tool access failure is not proof the public link is broken. Fund-specific custodian/admin appointments remain unverified; no replacements inferred from reachable wrappers."
+      },
+      {
+        "subject": "CUSHY identity and added auditor disclosure",
+        "source": "https://superstate.com/assets/cushy",
+        "status": "Current heading/metadata wording merits legal-vehicle reconciliation in a future comparison edition. Existing custody/admin/transfer names still agree with October observations.",
+        "limits": "No newly effective appointment date is established. Auditor is outside the October report's four-role counting framework; do not recalculate its totals."
+      },
+      {
+        "subject": "USTB custody naming",
+        "source": "https://superstate.com/assets/ustb",
+        "status": "Current page uses The Bank of New York Mellon; October comparison used BNY. This is not evidence of a custodian replacement.",
+        "limits": "Do not reinterpret brand/legal-name wording as a new mandate."
+      },
+      {
+        "subject": "FOBXX manager disclosure encountered in earlier financial review today",
+        "source": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-",
+        "resolvedUrl": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund/FOBXX",
+        "availability": "Live rendered product page read earlier in this chat on December 7; raw HTTP was an application shell. Not reopened for this follow-up.",
+        "status": "Product notice describes Western Asset Management Company, LLC as sub-advisor under an agreement with Franklin Advisers, Inc., effective May 18, 2026.",
+        "limits": "Material named manager context, but predates October and no conflicting manager row exists in the reviewed relationship/report data. Not a newly discovered December replacement; no transfer-agent change established."
+      },
+      {
+        "subject": "November AUM comparison",
+        "localSource": "data/research/fund-aum-2026-11-v1.json",
+        "status": "Its November 2/12 observations are historical and are not invalidated by newer December fund values.",
+        "limits": "No historical value, reporting date, performance claim or flow inference changed."
+      }
+    ]
+  },
+  "availabilityVsClaimLimits": [
+    "Reachable issuer pages support only the explicit scoped role statements examined, not full current mandate verification.",
+    "A December 7 review date is not an appointment effective date, a financial reporting date or an audit completion date.",
+    "No new named replacement appointment or confirmed important broken public source was established in this bounded review; this is not a whole-register or whole-report assurance.",
+    "All 94 stored reviewed dates, all financial files and frozen October report artifacts remain unchanged by this follow-up."
+  ],
+  "readOnlyReferenceHashesSha256": {
+    "data/asset-infrastructure-relationships.json": "93f4a55491a66b636ae018b0ec737d351dad040c3f6dc4efd0395bef2777bdef",
+    "data/research/tokenized-fund-infrastructure-2026-10-v2.json": "a1e39360356bd6d35ecab14684981f060d6d9a6dc9c3ace09703fbd42ae2ded0",
+    "data/research/tokenized-fund-infrastructure-2026-10-v1.json": "3c4a623b21a1735c2078e301cae870fdb39edfe3dcfa298782fe489303f4fb85",
+    "data/research/tokenized-fund-infrastructure-2026-10-v1-summary.json": "0e1eebaa5b06c52e70617c7261e97da1e7f31849647034473d1c8a83ba5028b0",
+    "data/research/fund-aum-2026-11-v1.json": "05c6a906bc2e6be526fd7a2fcbca378ce4ae2f8c9db1a0dfb58087b6607fd26c"
+  }
+}

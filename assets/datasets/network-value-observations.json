@@ -306,6 +306,168 @@
       "value": 585800,
       "reportedAsOf": "2026-11-02",
       "checked": "2026-11-04"
+    },
+    {
+      "assetId": "usdc",
+      "metric": "Reported circulation",
+      "value": 67200000000,
+      "currency": "USD",
+      "reportedAsOf": "2026-12-03",
+      "checked": "2026-12-07",
+      "source": "https://www.circle.com/usdc"
+    },
+    {
+      "assetId": "fobxx",
+      "metric": "Reported total net assets",
+      "value": 667960000,
+      "currency": "USD",
+      "reportedAsOf": "2026-09-30",
+      "checked": "2026-10-26",
+      "source": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-"
+    },
+    {
+      "assetId": "fobxx",
+      "metric": "Reported total net assets",
+      "value": 833550000,
+      "currency": "USD",
+      "reportedAsOf": "2026-10-31",
+      "checked": "2026-12-07",
+      "source": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-"
+    },
+    {
+      "assetId": "wtgxx",
+      "metric": "Reported assets under management",
+      "value": 710779780,
+      "currency": "USD",
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-wtsyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 1056610,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-flttx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 1891930,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-wtpix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 1596420,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-wttsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 1239670,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-wtstx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 915320,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-wtlgx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 745130,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-tipsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 912860,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-spxux",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 18168940,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-techx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 6306360,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-wtsix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 1293070,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-eqtyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 1192270,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-lngvx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 566640,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-modrx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 517800,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
+    },
+    {
+      "assetId": "wisdomtree-crdyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "value": 550120,
+      "reportedAsOf": "2026-12-04",
+      "checked": "2026-12-07"
     }
   ]
 }

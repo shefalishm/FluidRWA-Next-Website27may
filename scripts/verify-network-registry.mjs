@@ -13,6 +13,8 @@ const robinhoodList = JSON.parse(fs.readFileSync('data/issuer-api-robinhood.json
 const wisdomtreeList = JSON.parse(fs.readFileSync('data/issuer-funds-wisdomtree.json', 'utf8'));
 const roles = JSON.parse(fs.readFileSync('data/asset-infrastructure-relationships.json', 'utf8'));
 const fundHistory = JSON.parse(fs.readFileSync('data/fund-disclosure-history.json', 'utf8'));
+const decemberAdditions = JSON.parse(fs.readFileSync('data/issuer-additions-december7.json', 'utf8'));
+const issuerListingChecks = JSON.parse(fs.readFileSync('data/issuer-listing-checks-december7.json', 'utf8'));
 const errors = [];
 // Editorial review dates use the research team's calendar, not the worker's UTC day.
 const today = new Intl.DateTimeFormat('en-CA', { timeZone: 'Asia/Kolkata', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date());
@@ -108,7 +110,28 @@ for (const row of novemberExpansion.assets) {
     expansionKeys.add(key);
   }
 }
-const expectedRegistry = [...rows, ...november4.assets, ...novemberExpansion.assets].map(row => row.id).sort();
+const decemberKeys = new Set([...rows, ...november4.assets, ...novemberExpansion.assets].flatMap(row => [row.contractAddress?.toLowerCase(), row.issuerProductId, row.productIsin].filter(Boolean)));
+if (decemberAdditions.assets.length < 100) errors.push('December expansion must have at least 100 distinct new products');
+for (const row of decemberAdditions.assets) {
+  if (ids.has(row.id) || row.cohort !== 'xStocks December issuer API' || row.sourceReviewed !== '2026-12-07' ||
+      !row.name || row.issuer !== 'Backed Assets (JE) Limited' || row.chainId !== 1 ||
+      !/^https:\/\/api\.xstocks\.fi\/api\/v2\/public\/assets\?page=\d+$/.test(row.source) ||
+      !/^0x[a-f0-9]{40}$/i.test(row.contractAddress) || !/^[A-Z]{2}[A-Z0-9]{9}[0-9]$/.test(row.productIsin) ||
+      !/^[A-Z]{2}[A-Z0-9]{9}[0-9]$/.test(row.underlyingIsin) ||
+      [row.reportedValueUsd, row.reportedMetric, row.reportedAsOf, row.sourcePublished].some(value => value !== null)) errors.push(`Invalid December record: ${row.id}`);
+  ids.add(row.id);
+  for (const key of [row.contractAddress?.toLowerCase(), row.issuerProductId, row.productIsin]) {
+    if (decemberKeys.has(key)) errors.push(`Duplicate December product/deployment: ${row.id}`);
+    decemberKeys.add(key);
+  }
+}
+const checkedIds = new Set();
+for (const check of issuerListingChecks.records) {
+  if (!ids.has(check.assetId) || checkedIds.has(check.assetId) || check.checked !== '2026-12-07' || !https(check.source) ||
+      !['Issuer listing matched', 'Deployment differs', 'Not found in latest listing'].includes(check.status)) errors.push(`Invalid listing check: ${check.assetId}`);
+  checkedIds.add(check.assetId);
+}
+const expectedRegistry = [...rows, ...november4.assets, ...novemberExpansion.assets, ...decemberAdditions.assets].map(row => row.id).sort();
 const registryPath = 'assets/datasets/network-asset-registry.json';
 const download = fs.readFileSync(`public/${registryPath}`, 'utf8');
 if (download !== fs.readFileSync(registryPath, 'utf8') ||
@@ -144,5 +167,5 @@ if (errors.length) {
   console.error(errors.join('\n'));
   process.exitCode = 1;
 } else {
-  console.log(`Network registry valid: ${expectedRegistry.length} assets, including ${novemberExpansion.assets.length} expansion records; ${roles.length} sourced roles.`);
+  console.log(`Network registry valid: ${expectedRegistry.length} assets; ${decemberAdditions.assets.length} December additions; ${issuerListingChecks.records.length} current listing checks; ${roles.length} sourced roles.`);
 }

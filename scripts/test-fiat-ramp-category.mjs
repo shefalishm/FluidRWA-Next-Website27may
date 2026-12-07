@@ -39,7 +39,18 @@ const faq=graph.find(x=>x['@type']==='FAQPage');assert.equal(faq.mainEntity.leng
 for(const q of faq.mainEntity){assert.ok(main.text.includes(q.name));assert.ok(main.text.includes(q.acceptedAnswer.text));}
 assert.ok(main.text.split(/\s+/).length>3500);
 assert.ok(fs.existsSync('public/downloads/fiat-ramp-corridor-brief.txt'));
-const dataset='data/ramp-onboarding-dataset.json';assert.equal(fs.readFileSync(dataset,'utf8'),execFileSync('git',['show',`4c6f1f2:${dataset}`],{encoding:'utf8'}),'Do not silently refresh historical evidence');
+const dataset='data/ramp-onboarding-dataset.json';
+const historical=JSON.parse(execFileSync('git',['show',`4c6f1f2:${dataset}`],{encoding:'utf8'}));
+const archive=JSON.parse(fs.readFileSync('data/ramp-onboarding-review-history.json','utf8'));
+assert.deepEqual(archive.records[0].snapshot,historical,'Preserve the complete historical evidence snapshot');
+const current=JSON.parse(fs.readFileSync(dataset,'utf8'));
+assert.equal(current.checked,historical.checked,'Keep the original edition date');
+assert.equal(current.lastPartialReview,'2026-12-07');
+assert.equal(current.rows.length,historical.rows.length);
+for(const [i,row] of current.rows.entries()){
+ assert.equal(row.checked,'2026-12-07');
+ assert.equal(row.unknown,historical.rows[i].unknown,'A documentation review must not resolve untested controls');
+}
 if(process.argv[2]){
  assert.ok(root.querySelector('meta[property="og:image"]').getAttribute('content').endsWith('/fiat-on-off-ramp-providers-glass-v1.jpg'));
  const r=await fetch(new URL('/downloads/fiat-ramp-corridor-brief.txt',process.argv[2]));assert.equal(r.status,200);assert.ok((await r.text()).includes('FluidRWA Fiat Ramp Corridor Brief'));

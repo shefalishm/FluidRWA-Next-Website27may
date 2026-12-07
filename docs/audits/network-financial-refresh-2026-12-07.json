@@ -1,0 +1,512 @@
+{
+  "reviewDate": "2026-12-07",
+  "scope": "Financial observations only. Free primary issuer pages. Availability alone is not claim verification. No legal interpretation, net flows, cross-fund totals, contract verification, asset import, build, git action or deployment.",
+  "priorReview": "/Users/shefalisharma/Documents/FluidRWA/evidence-reviews/network-explorer-2026-12-07.json",
+  "provenance": "Issuer page text opened on review date; Franklin additionally rendered in a fresh browser because search extraction was cached and raw HTTP returned only an application shell.",
+  "sourceAvailability": [
+    {
+      "source": "https://www.circle.com/usdc",
+      "checked": "2026-12-07",
+      "available": true,
+      "method": "Primary issuer page extracted via web open; crawler reported today."
+    },
+    {
+      "source": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-",
+      "checked": "2026-12-07",
+      "available": true,
+      "method": "Live browser Fund Facts and Portfolio Assets sections; fund-level footnote confirmed."
+    },
+    {
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "available": true,
+      "method": "Primary issuer page extracted via web open; crawler reported today."
+    },
+    {
+      "source": "https://superstate.com/assets/ustb",
+      "checked": "2026-12-07",
+      "available": true,
+      "method": "Primary issuer page extracted via web open; crawler reported today."
+    },
+    {
+      "source": "https://superstate.com/assets/uscc",
+      "checked": "2026-12-07",
+      "available": true,
+      "method": "Primary issuer page extracted via web open; crawler reported today."
+    },
+    {
+      "source": "https://superstate.com/assets/vbdc",
+      "checked": "2026-12-07",
+      "available": true,
+      "method": "Primary issuer page extracted via web open; crawler reported today."
+    },
+    {
+      "source": "https://superstate.com/assets/cushy",
+      "checked": "2026-12-07",
+      "available": true,
+      "method": "Primary issuer page extracted via web open; crawler reported today."
+    }
+  ],
+  "franklinResolvedUrl": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-government-money-fund/FOBXX",
+  "claims": [
+    {
+      "assetId": "usdc",
+      "metric": "Reported circulation",
+      "currency": "USD",
+      "before": {
+        "value": 69800000000,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 67200000000,
+        "reportedAsOf": "2026-12-03"
+      },
+      "source": "https://www.circle.com/usdc",
+      "checked": "2026-12-07",
+      "displayedValue": "67.2",
+      "displayedUnits": "USD billion",
+      "multiplier": 1000000000,
+      "claimVerified": true,
+      "scope": "Rounded issuer-reported circulation, not independently calculated supply or total stablecoin market value."
+    },
+    {
+      "assetId": "fobxx",
+      "metric": "Reported total net assets",
+      "currency": "USD",
+      "before": {
+        "value": 667960000,
+        "reportedAsOf": "2026-09-30",
+        "checked": "2026-10-26"
+      },
+      "after": {
+        "value": 833550000,
+        "reportedAsOf": "2026-10-31"
+      },
+      "source": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-",
+      "checked": "2026-12-07",
+      "displayedValue": "833.55",
+      "displayedUnits": "USD million",
+      "multiplier": 1000000,
+      "claimVerified": true,
+      "scope": "Dated fund-level total net assets. Not token circulating market capitalization or a current on-chain balance."
+    },
+    {
+      "assetId": "wtgxx",
+      "metric": "Reported assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 668412990,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 710779780,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "710,779.78",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Issuer-reported fund AUM, converted from the table's USD-thousands unit. Not token circulation or a network allocation."
+    },
+    {
+      "assetId": "wisdomtree-wtsyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 1009500,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 1056610,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "1,056.61",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-flttx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 1891800,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 1891930,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "1,891.93",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-wtpix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 1649590,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 1596420,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "1,596.42",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-wttsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 964050,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 1239670,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "1,239.67",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-wtstx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 922090,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 915320,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "915.32",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-wtlgx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 756100,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 745130,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "745.13",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-tipsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 932790,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 912860,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "912.86",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-spxux",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 18562740,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 18168940,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "18,168.94",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-techx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 6332760,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 6306360,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "6,306.36",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-wtsix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 1274430,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 1293070,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "1,293.07",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-eqtyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 1170310,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 1192270,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "1,192.27",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-lngvx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 578160,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 566640,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "566.64",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-modrx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 527610,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 517800,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "517.80",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "wisdomtree-crdyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 585800,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 550120,
+        "reportedAsOf": "2026-12-04"
+      },
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "checked": "2026-12-07",
+      "displayedValue": "550.12",
+      "displayedUnits": "USD thousands",
+      "multiplier": 1000,
+      "claimVerified": true,
+      "scope": "Individual US Digital Fund AUM; no network allocation or token-supply inference. Access and jurisdictional eligibility not reverified."
+    },
+    {
+      "assetId": "ustb",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 635618049,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 789669734,
+        "reportedAsOf": "2026-12-03"
+      },
+      "source": "https://superstate.com/assets/ustb",
+      "checked": "2026-12-07",
+      "displayedValue": "789,669,734",
+      "displayedUnits": "USD",
+      "multiplier": 1,
+      "claimVerified": true,
+      "scope": "Fund-level AUM including tokenized and book-entry shares, not circulating token value. Existing product and jurisdiction scope retained."
+    },
+    {
+      "assetId": "uscc",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 177579856,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 93029286,
+        "reportedAsOf": "2026-12-03"
+      },
+      "source": "https://superstate.com/assets/uscc",
+      "checked": "2026-12-07",
+      "displayedValue": "93,029,286",
+      "displayedUnits": "USD",
+      "multiplier": 1,
+      "claimVerified": true,
+      "scope": "Fund-level AUM including tokenized and book-entry shares, not circulating token value. Existing product and jurisdiction scope retained."
+    },
+    {
+      "assetId": "vbdc",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 10030430,
+        "reportedAsOf": "2026-11-02",
+        "checked": "2026-11-04"
+      },
+      "after": {
+        "value": 9832437,
+        "reportedAsOf": "2026-12-03"
+      },
+      "source": "https://superstate.com/assets/vbdc",
+      "checked": "2026-12-07",
+      "displayedValue": "9,832,437",
+      "displayedUnits": "USD",
+      "multiplier": 1,
+      "claimVerified": true,
+      "scope": "Fund-level AUM including tokenized and book-entry shares, not circulating token value. Existing product and jurisdiction scope retained."
+    },
+    {
+      "assetId": "cushy",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "before": {
+        "value": 27671353,
+        "reportedAsOf": "2026-09-30",
+        "checked": "2026-10-26"
+      },
+      "after": {
+        "value": 27885595,
+        "reportedAsOf": "2026-11-01"
+      },
+      "source": "https://superstate.com/assets/cushy",
+      "checked": "2026-12-07",
+      "displayedValue": "27,885,595",
+      "displayedUnits": "USD",
+      "multiplier": 1,
+      "claimVerified": true,
+      "scope": "Fund-level AUM including tokenized and book-entry shares, not circulating token value. Existing product and jurisdiction scope retained."
+    }
+  ],
+  "historyPolicy": "All original rows retained unchanged and in order. Append missing prior FOBXX and CUSHY snapshots using their original review dates, then append new observations. Duplicate date/metric/source observations are not inserted.",
+  "limitations": [
+    "FOBXX remains dated October 31 and CUSHY November 1; no newer AUM date was established. Both exceed their stored 35-day freshness windows on December 7.",
+    "USDC is rounded circulation, not independent chain supply, reserve audit or redemption eligibility.",
+    "WisdomTree AUM is USD thousands multiplied by 1000, once per fund; September WTGXX net assets remain a different historical metric.",
+    "USCC network amounts do not reconcile with headline AUM; CUSHY network amounts also differ from headline AUM. No network allocation is imported.",
+    "No other null registry financial values were filled. Product, jurisdiction, contract, regulatory and service-provider claims were not reverified; their unknowns and earlier evidence dates remain.",
+    "Shared registry sourceReviewed is advanced only on four financially updated rows; it denotes the AUM review, not blanket verification of all row claims.",
+    "Snapshot release version/updated/reviewed metadata is left to the parent release task. Generated assets and UI were not touched."
+  ],
+  "validation": {
+    "originalHistoryPrefixesPreserved": true,
+    "untouchedRegistryRecordsPreserved": true,
+    "nonFinancialSnapshotSectionsPreserved": true,
+    "displayedUnitConversionsChecked": true,
+    "reproducibleCommand": "node scripts/update-network-financial-december7.mjs",
+    "readOnlyCheck": "node scripts/update-network-financial-december7.mjs --check"
+  }
+}

@@ -1,6 +1,6 @@
 {
-  "version": "2026-11-04.1",
-  "updated": "2026-11-04",
+  "version": "2026-12-07.1",
+  "updated": "2026-12-07",
   "reviewed": "2026-10-19",
   "assets": [
     {
@@ -9,10 +9,10 @@
       "issuer": "Circle",
       "category": "Stablecoins",
       "metric": "Reported circulation",
-      "value": 69800000000,
+      "value": 67200000000,
       "currency": "USD",
-      "asOf": "2026-11-02",
-      "sourceReviewed": "2026-11-04",
+      "asOf": "2026-12-03",
+      "sourceReviewed": "2026-12-07",
       "source": "https://www.circle.com/usdc",
       "sourceLabel": "Circle USDC disclosure",
       "scope": "Rounded issuer-reported circulation, not independently calculated supply or total stablecoin market value.",
@@ -26,10 +26,10 @@
       "issuer": "Franklin Templeton",
       "category": "Digital funds",
       "metric": "Reported total net assets",
-      "value": 667960000,
+      "value": 833550000,
       "currency": "USD",
-      "asOf": "2026-09-30",
-      "sourceReviewed": "2026-10-26",
+      "asOf": "2026-10-31",
+      "sourceReviewed": "2026-12-07",
       "source": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386/SINGLCLASS/franklin-on-chain-u-s-",
       "sourceLabel": "Franklin OnChain U.S. Government Money Fund product disclosure",
       "scope": "Dated fund-level total net assets. Not token circulating market capitalization or a current on-chain balance.",
@@ -43,14 +43,14 @@
       "issuer": "WisdomTree",
       "category": "Digital funds",
       "metric": "Reported assets under management",
-      "value": 668412990,
+      "value": 710779780,
       "currency": "USD",
-      "asOf": "2026-11-02",
-      "sourceReviewed": "2026-11-04",
+      "asOf": "2026-12-04",
+      "sourceReviewed": "2026-12-07",
       "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
       "sourceLabel": "WisdomTree Onchain fund table, AUM in USD thousands",
       "scope": "Issuer-reported fund AUM, converted from the table's USD-thousands unit. Not token circulation or a network allocation.",
-      "notes": "The fund table reports 668,412.99 in USD thousands on 2 November 2026. The separately dated NAV is not AUM. Prior AUM and September net assets remain in the observation archive; they do not establish net flows. Contract evidence remains the earlier September factsheet and was not reverified. The transfer agent maintains ownership; blockchain representations are not a separate security.",
+      "notes": "The fund table reports 710,779.78 in USD thousands on 4 December 2026. The separately dated NAV is not AUM. Prior AUM and September net assets remain in the observation archive; they do not establish net flows. Contract evidence remains the earlier September factsheet and was not reverified. The transfer agent maintains ownership; blockchain representations are not a separate security.",
       "logo": null,
       "freshnessDays": 35
     }
@@ -109,7 +109,8 @@
       "asOf": "2026-07-13",
       "source": "https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/",
       "summary": "HKMA describes a licensing framework for regulated fiat-referenced stablecoin issuance under the Stablecoins Ordinance.",
-      "caveat": "Scope depends on the regulated activity and statutory definitions. This is not permission for exchanges, custody or securities offerings."
+      "caveat": "Scope depends on the regulated activity and statutory definitions. This is not permission for exchanges, custody or securities offerings.",
+      "sourceChecked": "2026-12-07"
     },
     {
       "id": "hk-anchorpoint",
@@ -122,7 +123,8 @@
       "asOf": "2026-04-23",
       "source": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
       "summary": "The HKMA register lists Anchorpoint Financial Limited with licence FRS01 and effective date 10 April 2026.",
-      "caveat": "Applies to the named legal entity and licensed activity. Does not establish token launch, volume, group-wide permissions or investment safety."
+      "caveat": "Applies to the named legal entity and licensed activity. Does not establish token launch, volume, group-wide permissions or investment safety.",
+      "sourceChecked": "2026-12-07"
     },
     {
       "id": "hk-hsbc",
@@ -135,7 +137,8 @@
       "asOf": "2026-04-23",
       "source": "https://www.hkma.gov.hk/eng/regulatory-resources/registers/register-of-licensed-stablecoin-issuers/",
       "summary": "The HKMA register lists this legal entity with licence FRS02 and effective date 10 April 2026.",
-      "caveat": "A named register entry is not an endorsement or blanket approval of all HSBC products or affiliates."
+      "caveat": "A named register entry is not an endorsement or blanket approval of all HSBC products or affiliates.",
+      "sourceChecked": "2026-12-07"
     },
     {
       "id": "eu-mica",
@@ -148,7 +151,8 @@
       "asOf": "2026-09-09",
       "source": "https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/markets-crypto-assets-regulation-mica",
       "summary": "ESMA provides separate register resources for service providers, token issuers, white papers and non-compliant entities.",
-      "caveat": "White-paper inclusion is not regulatory approval. MiCA is not the framework for every tokenized financial instrument; classification and national implementation require separate review."
+      "caveat": "White-paper inclusion is not regulatory approval. MiCA is not the framework for every tokenized financial instrument; classification and national implementation require separate review.",
+      "sourceChecked": "2026-12-07"
     },
     {
       "id": "sg-payments",
@@ -161,7 +165,8 @@
       "asOf": null,
       "source": "https://www.mas.gov.sg/regulation/payments",
       "summary": "MAS provides payment services regulatory resources and a route to its licensed payment service provider directory.",
-      "caveat": "No company-specific permission or full legal perimeter assessment is inferred from this resources page."
+      "caveat": "No company-specific permission or full legal perimeter assessment is inferred from this resources page.",
+      "sourceChecked": "2026-12-07"
     },
     {
       "id": "sg-dpt",
@@ -174,7 +179,8 @@
       "asOf": null,
       "source": "https://eservices.mas.gov.sg/fid/institution?activity=Digital+Payment+Token+Service",
       "summary": "The Financial Institutions Directory supports filtering by Digital Payment Token Service activity.",
-      "caveat": "Consult the live named-entity record and permitted activities. No directory entries are copied or counted as licensed providers in this release."
+      "caveat": "Consult the live named-entity record and permitted activities. No directory entries are copied or counted as licensed providers in this release.",
+      "sourceChecked": "2026-12-07"
     }
   ]
 }
