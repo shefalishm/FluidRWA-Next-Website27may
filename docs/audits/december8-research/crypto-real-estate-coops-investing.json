@@ -1,0 +1,378 @@
+{
+  "article": {
+    "title": "Crypto-Based Co-ops for Real Estate Investing: Rights, Risks and Buyer Checks",
+    "slug": "crypto-real-estate-coops-investing",
+    "editorialDate": "2026-12-08",
+    "status": "draft_only_not_published",
+    "approvalContext": "User-approved fifth unique article, using the sixth CSV row after combining duplicate tokenization queries. This approval context was supplied by the user; the CSV was not independently re-opened in this task.",
+    "ownedFiles": [
+      "/Users/shefalisharma/Documents/FluidRWA/evidence-reviews/bing-december8-drafts/crypto-real-estate-coops-investing.md",
+      "/Users/shefalisharma/Documents/FluidRWA/evidence-reviews/bing-december8-drafts/crypto-real-estate-coops-investing-research.json"
+    ],
+    "productionBoundary": "FluidRWA-Publishing was read only. No git, build, deployment, transaction, purchase or production-file edit was performed.",
+    "authoring": "Both deliverables authored with apply_patch. No parallel writing assistant was required."
+  },
+  "discovery": {
+    "tool": "web.run search_query, open and click",
+    "interpretation": "Search results are tool-returned discovery candidates, not observed Google positions, verified Bing rankings, search volumes or AI citations. No ranking or AI-citation claim is made. Click-discovered documentation pages are distinguished below from search-discovered pages.",
+    "queries": [
+      "\"crypto\" \"real estate\" \"co-ops\" Subunit",
+      "CoOwn RECoin BlockEstateDAO real estate cooperative",
+      "Subunit terms service investment club DAO LLC securities",
+      "\"CoOwn\" \"real estate\" blockchain cooperative",
+      "Blocksquare token legal rights corporate resolution",
+      "Lofty legal ownership LLC governance operating agreement",
+      "site.ica.coop cooperative identity democratic member control",
+      "site.ag.ny.gov cooperative apartment shares proprietary lease offering plan",
+      "site.sec.gov investment clubs securities passive members",
+      "site.blocksquared.io OR site.blocksquare.io OR site.docs.blocksquare.io corporate resolution token rights real estate",
+      "site.irs.gov LLC partnership members schedule K-1 distributions taxable income",
+      "site.sec.gov DAO report voting rights securities 2017",
+      "site.learn.lofty.ai governance property ownership legal LLC",
+      "housing cooperative ownership shares proprietary lease NCB NAHC",
+      "\"Lofty\" \"S-22-3480\" date",
+      "\"crypto-based co-ops\" \"real estate\"",
+      "site.neic.coop cooperative real estate member owned one member one vote",
+      "site.consumerfinance.gov mortgage foreclosure lender sell home loan not paid",
+      "site.dfi.wa.gov \"Lofty AI\" \"hearing\" December 2026"
+    ],
+    "accessibleSubstantiveComparisonPages": 11,
+    "countDefinition": "Eleven substantive commercial, conventional co-op and adjacent explainer pages listed in comparisonPages were opened with readable content. This is a page count, not eleven independent vendors or eleven observed top-ranking results. Thin documentation indexes, unreadable candidates and neutral regulatory verification pages are excluded from that count."
+  },
+  "comparisonPages": [
+    {
+      "id": "C01",
+      "url": "https://subunit.gitbook.io/subunit-docs/legal/terms-of-service",
+      "title": "Terms of Service | Subunit Docs",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_text_708_lines",
+      "observedHeadingsOrSectionLabels": ["Terms of Service", "1. Acceptance of Terms and Membership Criteria", "1.3 Membership Model", "3.3 Legal Entity Structure", "4.3 Distributions and Member Benefits", "4.6 Regulatory Structure and Acknowledgment", "5.6 Subunit Protocol DAO Governance", "7.3 Investment Club Engagement"],
+      "coverage": "Provider claims property DAO LLC membership and an active investment-club model; terms discuss participation-conditioned distributions and distinct protocol governance.",
+      "gaps": "No agency approval established. Public terms do not independently establish offering legality, title, enforceability or actual participation.",
+      "editorialUse": "Attribute the classification rationale to Subunit, challenge any universal exemption inference, request operating agreement and forfeiture terms.",
+      "limit": "Provider-authored terms, displaying April 2025 update label; not a legal opinion or property-specific signed packet."
+    },
+    {
+      "id": "C02",
+      "url": "https://www.recoin.one/",
+      "title": "RECoin | Own part of a home. On the deed.",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_html",
+      "observedHeadingsOrSectionLabels": ["Own part of a home. On the deed.", "Buy real estate the way you buy everything else.", "Your share. Your name. On the deed.", "Sell real estate without the all-or-nothing.", "The other side of every deal.", "From Sign-up to Deed in Four Steps"],
+      "coverage": "Claims recorded undivided deed interests, escrow and a blockchain record mirroring title.",
+      "gaps": "No county record or completed conveyance inspected; model cannot be treated as verified direct ownership for a live offering.",
+      "editorialUse": "Contrast claimed deed model with LLC membership, explicitly requiring actual recorded evidence.",
+      "limit": "Marketing claims only. No legal or operational certification. Name must not be conflated with historical unrelated projects using similar spelling."
+    },
+    {
+      "id": "C03",
+      "url": "https://www.recoin.one/terms",
+      "title": "Terms of Service | RECoin",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_html_88_lines",
+      "observedHeadingsOrSectionLabels": ["Terms of Service", "2. Eligibility", "5. Investments & Risks", "6. Property Tokens & Blockchain", "8. Marketplace Trading", "9. Compliance & Regulatory", "15. Governing Law"],
+      "coverage": "Eligibility, blockchain risks, trading and a no-guaranteed-liquidity clause.",
+      "gaps": "General service terms do not replace an instrument-specific agreement or establish title transfer.",
+      "editorialUse": "Separate availability to list from ability to sell.",
+      "limit": "Effective date shown as February 2026; no account or private offering documents accessed."
+    },
+    {
+      "id": "C04",
+      "url": "https://www.lofty.ai/how-it-works",
+      "title": "How Lofty Works: Fractional Real Estate Investing Explained | Lofty",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_html_305_lines_despite_javascript_notice",
+      "observedHeadingsOrSectionLabels": ["How Lofty Works", "Start investing in minutes", "Compare that to buying a rental yourself", "Two ways to earn", "Two ways to trade", "Where the properties come from", "Real ownership, real votes", "Community"],
+      "coverage": "Property-specific LLC interests, ownership-weighted voting, property operations and trading description.",
+      "gaps": "Marketing statements do not demonstrate legal availability, guaranteed distributions or exit performance; deal documents remain necessary.",
+      "editorialUse": "Illustrate LLC membership and voting rather than resident occupancy rights.",
+      "limit": "No investment, trade or liquidity measurement performed. Washington regulator notice separately checked."
+    },
+    {
+      "id": "C05",
+      "url": "https://lofty-2.gitbook.io/faqs/faq/who-owns-the-properties-that-are-being-listed-on-your-platform",
+      "title": "Who owns the properties that are being listed on your platform? | Welcome to Lofty's FAQ",
+      "discovery": "search_result_then_open",
+      "access": "substantive_short_markdown_page_5_lines",
+      "observedHeadingsOrSectionLabels": ["Who owns the properties that are being listed on your platform?"],
+      "coverage": "Explains membership in the property-holding LLC and the LLC closing with the title company.",
+      "gaps": "Does not establish current property-level title, loan priority or signed membership admission.",
+      "editorialUse": "Explain the legal ownership chain.",
+      "limit": "Short provider FAQ; no update date relied on."
+    },
+    {
+      "id": "C06",
+      "url": "https://docs.blocksquare.io/docs/infrastructure/tokenization-protocol",
+      "title": "Tokenization protocol · Docs | Blocksquare",
+      "discovery": "search_discovered_docs_then_click",
+      "access": "substantive_readable_html_44_lines",
+      "observedHeadingsOrSectionLabels": ["Tokenization protocol", "Overview", "Protocol main components:", "Protocol highlights:"],
+      "coverage": "Corporate resolution and token contract link a defined revenue arrangement to a property-owning issuer.",
+      "gaps": "Published protocol is not proof of enforceability or performance of each issuer's resolution.",
+      "editorialUse": "Show contractual economic participation is distinct from cooperative membership and deed title.",
+      "limit": "Issuer-specific resolution and jurisdictional enforceability not verified. Separate corporate-resolution detail page failed to open."
+    },
+    {
+      "id": "C07",
+      "url": "https://docs.blocksquare.io/docs/faq/tokenization-protocol/structuring-and-issuance",
+      "title": "Structuring and issuance · Docs | Blocksquare",
+      "discovery": "documentation_click_not_observed_search_rank",
+      "access": "substantive_readable_html_51_lines",
+      "observedHeadingsOrSectionLabels": ["Structuring and issuance", "How many tokens can be issued for each property?", "Is it possible to tokenize 100% of a property?", "Can the tokenization be structured to create a debt-like liability in the capital stack?", "Is it possible to tokenize a property with already existing debt in place?", "Are changes to the capital stack registered on-chain?"],
+      "headingNote": "Question labels are visible paragraph-style FAQ prompts, not all semantic HTML headings.",
+      "coverage": "Discusses existing senior debt and multiple capital-stack layers.",
+      "gaps": "Flexible software does not establish lender consent, lien priority or regulatory treatment.",
+      "editorialUse": "Prompt separate debt and seniority review.",
+      "limit": "Do not adopt lender-related protocol claims as universal property law."
+    },
+    {
+      "id": "C08",
+      "url": "https://cooperatornews.com/article/co-ops-condos-crypto",
+      "title": "Some Basics Boards Should Know - Co-ops, Condos, & Crypto - CooperatorNews New York, The Co-op & Condo Monthly",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_html_325_lines",
+      "observedHeadingsOrSectionLabels": ["Co-ops, Condos, & Crypto Some Basics Boards Should Know", "It's Already Happening", "What Is Crypto?", "Valuing Crypto as an Asset", "Proof of Value", "Tax Implications"],
+      "headingNote": "Apostrophes normalized to ASCII in this audit; visible source typography uses curly apostrophes.",
+      "coverage": "Conventional co-op boards assessing buyers' crypto assets, conversion and reserves.",
+      "gaps": "Different intent from pooled tokenized investing; several categorical legal statements are not suitable as universal guidance.",
+      "editorialUse": "Intent contrast only. Do not repeat the suggestion that buyers reveal keys or passwords. Draft explicitly prohibits seed/private-key disclosure.",
+      "limit": "January 2024 article with live navigation and news widgets. Secondary commentary, not current law."
+    },
+    {
+      "id": "C09",
+      "url": "https://www.mahc.coop/faq",
+      "title": "FAQ | Midwest Association of Housing Cooperatives",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_html_167_lines",
+      "observedHeadingsOrSectionLabels": ["Membership Directory", "Frequently Asked Questions", "How does a housing cooperative work?", "What is a housing cooperative?", "What does a member of a housing cooperative own?", "How are cooperatives governed?", "How is the purchase of a housing unit financed?"],
+      "headingNote": "FAQ prompts appear as question labels; page also contains unrelated placeholder text above the substantive FAQ.",
+      "coverage": "Resident membership, occupancy agreements, cooperative types, board governance and share borrowing.",
+      "gaps": "No crypto wrapper, wallet recovery or offering-level securities analysis.",
+      "editorialUse": "Conventional ownership and financing comparison; primary regulator sources used for public legal framing.",
+      "limit": "Broad benefits and tax assertions not generalized or reproduced."
+    },
+    {
+      "id": "C10",
+      "url": "https://www.illinoislegalaid.org/legal-information/housing-cooperatives",
+      "title": "Housing cooperatives (FAQ) | Illinois Legal Aid Online",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_html_222_lines",
+      "observedHeadingsOrSectionLabels": ["House & Apartment", "Housing cooperatives FAQ", "What is a housing cooperative?", "How is a co-op different from a condo or rental?", "What questions should I ask before buying into a cooperative?"],
+      "coverage": "Occupancy versus deed ownership, carrying charges, financing and reserves.",
+      "gaps": "Illinois housing context does not classify a global tokenized investment product.",
+      "editorialUse": "Conventional buyer-question benchmark.",
+      "limit": "Page display includes December 5, 2026 date; not treated as statutory text or universal legal advice."
+    },
+    {
+      "id": "C11",
+      "url": "https://www.neic.coop/faq",
+      "title": "FAQ — NorthEast Investment Cooperative",
+      "discovery": "search_result_then_open",
+      "access": "substantive_readable_html_115_lines",
+      "observedHeadingsOrSectionLabels": ["Frequently Asked Questions.", "What type of business is NEIC?", "Why a Cooperative?", "How is NEIC governed?", "Who can become a member owner?", "What kind of return do I get on my investment?", "Can I sell my membership back?"],
+      "coverage": "Conventional member-owned property investment, equal votes, different capital classes and discretionary buyback.",
+      "gaps": "No token system; member geography and governing law are specific to this cooperative.",
+      "editorialUse": "Concrete investment-cooperative counterexample to the assumption that every co-op is resident housing or instant liquidity.",
+      "limit": "Provider's own public account, not independent financial verification. Historical performance and prices omitted."
+    }
+  ],
+  "limitedOrExcludedCandidates": [
+    {
+      "url": "https://www.joincoown.com/",
+      "title": "CoOwn — Fractional Real Estate Investing",
+      "access": "Search supplied product text; repeated opens returned zero readable lines or URL only.",
+      "headings": [],
+      "coverageFromSearchOnly": "Fractional property investing and secondary-market language.",
+      "decision": "Not counted as a substantive opened page. No specific rights, availability or chain claims adopted in public draft."
+    },
+    {
+      "url": "https://blockestatedao.com/site/wp-content/uploads/2025/03/BL-OPS-05-BlockEstateDAO-White-Paper-Rev-9.pdf",
+      "title": "BlockEstateDAO White Paper",
+      "access": "Search returned older PDF fragments and a different current-site description. Opens, including page fragment, returned text/html with no PDF body or URL only.",
+      "headings": [],
+      "coverageFromSearchOnly": "Older fragments discuss economic participation; current indexed site text describes professional capital formation and governance-only token rights.",
+      "decision": "Do not reconcile contradictory versions by invention. No whitepaper-specific token entitlement adopted. Not counted as accessible."
+    },
+    {
+      "url": "https://blockestatedao.com/docs",
+      "title": "BlockEstateDAO",
+      "access": "Search showed BlockEstateDAO — Protocol Book and a product-preview warning; open returned no readable lines.",
+      "headingsFromSearchOnly": ["BlockEstateDAO — Protocol Book"],
+      "decision": "Not counted; no claim that the PDF was substantively read."
+    },
+    {
+      "url": "https://blockestatedao.com/",
+      "title": "BlockEstateDAO",
+      "access": "Open returned no readable lines.",
+      "headings": [],
+      "decision": "No current operating status verified."
+    },
+    {
+      "url": "https://docs.blocksquare.io/docs/infrastructure/tokenization-protocol/corporate-resolution",
+      "title": null,
+      "access": "Click from observed Corporate resolution link failed with internal access error.",
+      "headings": [],
+      "decision": "Use readable parent protocol page only."
+    },
+    {
+      "url": "https://docs.blocksquare.io/docs/certified-partners/legal",
+      "title": "Legal · Docs | Blocksquare",
+      "access": "Readable template index, 18 lines.",
+      "headings": ["Legal"],
+      "decision": "Thin index excluded from substantive comparison count; templates not treated as executed contracts."
+    },
+    {
+      "url": "https://docs.blocksquare.io/docs/faq/tokenization-protocol",
+      "title": "Tokenization protocol · Docs | Blocksquare",
+      "access": "Readable FAQ index, 20 lines.",
+      "headings": ["Tokenization protocol"],
+      "decision": "Index excluded from substantive count; followed link to Structuring and issuance."
+    },
+    {
+      "url": "https://www.coown.com/",
+      "title": "CoOwn",
+      "access": "Search discovery only; not opened.",
+      "decision": "Editorial co-ownership comparison site not assumed to be joincoown.com. Likewise coown.space describes digital infrastructure, not a verified equivalent real estate issuer."
+    }
+  ],
+  "primaryVerification": [
+    {
+      "id": "P01",
+      "url": "https://www.ica.coop/en/cooperatives/cooperative-identity",
+      "title": "Cooperative identity, values & principles | ICA",
+      "access": "opened_readable",
+      "headings": ["Definition of a Cooperative", "Cooperative values", "Cooperative Principles", "2. Democratic Member Control", "3. Member Economic Participation"],
+      "supports": "Equal member voting in primary cooperatives as a cooperative principle; contrast with capital-weighted tokens.",
+      "limit": "Identity principles, not a substitute for national cooperative statutes."
+    },
+    {
+      "id": "P02",
+      "url": "https://ag.ny.gov/resources/individuals/tenants-homeowners/cooperatives",
+      "title": "Cooperatives | New York Attorney General",
+      "access": "opened_readable",
+      "headings": ["Cooperatives", "Tenants"],
+      "supports": "New York corporate shares allocated to an apartment and proprietary lease.",
+      "limit": "Explicitly jurisdiction-specific, not a universal token right."
+    },
+    {
+      "id": "P03",
+      "url": "https://ag.ny.gov/you-buy-co-op-or-condo",
+      "title": "Before You Buy a Co-op or Condo | New York Attorney General",
+      "access": "opened_readable",
+      "headings": ["Before You Buy A Co-Op or Condo", "The Physical Aspects", "New Construction"],
+      "supports": "Full offering-plan review, building condition and written material representations.",
+      "limit": "Housing offering context; extrapolated document checks are editorial diligence proposals, not rules for all investment vehicles."
+    },
+    {
+      "id": "P04",
+      "url": "https://www.sec.gov/files/investor/pubs/invclub.htm",
+      "title": "Investor Bulletin: Investment Clubs | Investor.gov",
+      "access": "opened_readable_169_lines",
+      "headings": ["Investor Bulletin: Investment Clubs", "Do the SEC and/or the states regulate investment clubs?", "When does an investment club have to register the offer and sale of its membership interests with the SEC?", "When does an investment club have to register with the SEC as an investment company?"],
+      "headingNote": "Some visible questions are paragraph labels rather than semantic headings.",
+      "supports": "Potential securities status, passive members and separate investment-company analysis.",
+      "limit": "March 20, 2018 bulletin is guidance, not a current product-specific determination. No automatic exemption inferred."
+    },
+    {
+      "id": "P05",
+      "url": "https://www.sec.gov/files/litigation/investreport/34-81207.pdf",
+      "requestedUrl": "https://www.sec.gov/litigation/investreport/34-81207.pdf",
+      "title": "Report of Investigation Pursuant to Section 21(a) of the Securities Exchange Act of 1934: The DAO",
+      "access": "opened_readable_pdf_18_pages_734_lines",
+      "headings": ["I. Introduction and Summary", "II. Facts", "A. Background"],
+      "supports": "DAO technology and governance do not themselves resolve securities status.",
+      "limit": "Historical fact-specific July 25, 2017 report. No blanket claim that all tokens or all DAOs are securities. No screenshot needed for the textual finding used."
+    },
+    {
+      "id": "P06",
+      "url": "https://www.irs.gov/instructions/i1065sk1",
+      "title": "Partner's Instructions for Schedule K-1 (Form 1065) (2025) | Internal Revenue Service",
+      "access": "opened_readable_2387_lines",
+      "headings": ["General Instructions", "Purpose of Schedule K-1", "Sale or Exchange of Partnership Interest", "Specific Instructions"],
+      "supports": "Partner income allocation and potential tax without distribution.",
+      "limit": "Displayed tax-year instructions, not a determination of any co-op's classification or every investor's tax form."
+    },
+    {
+      "id": "P07",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-foreclosure-work-en-287/",
+      "title": "How does foreclosure work? | Consumer Financial Protection Bureau",
+      "access": "opened_readable_55_lines",
+      "headings": ["How does foreclosure work?"],
+      "supports": "Mortgage collateral sale risk and state-varying process.",
+      "limit": "Consumer mortgage explanation, not a universal commercial-property liquidation priority schedule. Actual priority reserved for counsel."
+    },
+    {
+      "id": "P08",
+      "url": "https://dfi.wa.gov/securities-enforcement-actions/lofty-ai-inc",
+      "title": "Lofty AI, Inc. - Statement of Charges",
+      "access": "Official search-indexed summary readable through search; direct open and trailing-slash retry failed.",
+      "headingsFromSearch": ["Case summary", "Order details", "Allegations", "Order file"],
+      "supports": "Official summary dates Statement of Charges S-22-3480-26-SC01 November 13, 2026, describes registration allegations and right to request hearing.",
+      "limit": "Not counted as an accessible opened page. No final adjudication, hearing request, disposition or current permission to operate established. Public draft uses allegations only, no monetary amounts."
+    },
+    {
+      "id": "P09",
+      "url": "https://dfi.wa.gov/sites/default/files/documents/securities-orders/S-22-3480-26-SC01.pdf",
+      "title": "Lofty AI, Inc. - Statement of Charges - S-22-3480-26-SC01",
+      "access": "Search supplied page-specific indexed text; attempted PDF open failed.",
+      "headingsFromSearch": ["STATEMENT OF CHARGES", "TENTATIVE FINDINGS OF FACT", "Respondent", "The Lofty AI Platform"],
+      "supports": "Discovery cross-check of the case identifier and November 13, 2026 signature date.",
+      "limit": "Full PDF not substantively opened or visually inspected; public summary claim relies on P08. Indexed tentative findings not presented as final findings."
+    }
+  ],
+  "editorialSynthesis": {
+    "readerDecision": "Whether the proposed membership or instrument supplies the desired occupancy, democratic control or property investment exposure on tolerable obligations and exit terms.",
+    "distinctContribution": [
+      "Five-model distinction rather than treating all co-ownership as cooperative housing.",
+      "Legal ownership chain and signer authority checks.",
+      "Quorum denominator, affiliated control, recusal and emergency decision checks.",
+      "Operating cash sequence separated from legal distress priority.",
+      "Invented repair, vacancy, capital-call and exit scenario without numeric prices or promised returns.",
+      "Versioned document packet and go/no-go matrix.",
+      "Wallet recovery reconciled with legal membership and anti-fraud controls."
+    ],
+    "notVerified": [
+      "No live investment suitability, legal compliance, title, insurance, reserves or manager performance.",
+      "No private signed offering, subscription, operating agreement or tax opinion.",
+      "No commercial product transaction, distribution, redemption, trade or wallet recovery.",
+      "No guarantees of rent, cash availability, capital preservation or exit.",
+      "No universal cooperative, LLC, DAO, investment-club or securities-law classification.",
+      "No independent factual authentication of provider marketing statistics.",
+      "No substantive CoOwn or BlockEstateDAO offering document access.",
+      "No final procedural status for the Washington Lofty matter."
+    ]
+  },
+  "repoPatternChecks": {
+    "readOnlyReferences": [
+      "FluidRWA-Publishing/AGENTS.md",
+      "FluidRWA-Publishing/docs/blog-editorial-voice.md",
+      "FluidRWA-Publishing/content/blog/tokenized-fund-redemptions-cutoffs-queues-cash.md",
+      "FluidRWA-Publishing/content/blog/real-estate-tokenization-complete-guide.md",
+      "FluidRWA-Publishing/content/blog/lofty-vs-reental-vs-finexity-property-investor-rights.md",
+      "FluidRWA-Publishing/scripts/build-blog.mjs",
+      "FluidRWA-Publishing/lib/routes.ts"
+    ],
+    "internalPaths": [
+      {"path": "/blog/real-estate-tokenization-complete-guide", "evidence": "Existing content/blog Markdown and generated blog/index.html path observed locally."},
+      {"path": "/blog/can-i-tokenize-real-estate-a-beginner-s-guide", "evidence": "Existing content/blog Markdown confirmed by local search."},
+      {"path": "/blog/lofty-vs-reental-vs-finexity-property-investor-rights", "evidence": "Existing content/blog Markdown read; generated blog/index.html path observed locally."},
+      {"path": "/investors", "evidence": "Existing app/investors/page.tsx observed locally."},
+      {"path": "/submit-requirement", "evidence": "lib/routes.ts maps submit-requirement to submit-project.html."}
+    ],
+    "frontmatterPattern": "Recent redemption article used for quoted true flags, review fields, pipe-delimited sourceReferences, nine FAQ field pairs and primary/secondary CTA field names. CTA wording and destinations adapted to property requirements and investor resources.",
+    "imageStatus": "Requested image and socialImage paths reserved in frontmatter only. No thumbnail generated or production asset written. Existence of requested asset not established."
+  },
+  "validation": {
+    "bodyWordCountWhitespace": 2772,
+    "wholeMarkdownWordCountWc": 3402,
+    "faqPairs": 9,
+    "emDashes": 0,
+    "nonAsciiCharactersInMarkdown": 0,
+    "publicCommercialClickableLinks": 0,
+    "publicExternalLinkPolicy": "Body links restricted to cooperative identity and regulator/government resources. Commercial/provider URLs appear only in sourceReferences and this private audit; commercial names remain plain text.",
+    "numericPricesInArticle": 0,
+    "buildOrDeploymentRun": false,
+    "productionFilesWritten": false,
+    "limitations": "Static content validation only. No build, deploy, live HTTP internal-route test or rendered-page check requested or performed."
+  }
+}

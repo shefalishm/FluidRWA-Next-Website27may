@@ -1,0 +1,27 @@
+{
+  "article": "how-to-tokenize-real-world-assets",
+  "reviewDate": "2026-12-08",
+  "queries": ["how to tokenize a real-world asset", "how to tokenize real-world assets"],
+  "limits": ["Google results page could not be captured. Search discovery order is not a verified Google ranking or AI citation position.", "Competitor coverage is editorial research, not independent confirmation of their commercial, legal or performance claims."],
+  "pagesRead": [
+    {"url":"https://www.blockchain-council.org/digital-assets/how-to-tokenize-a-real-world-asset-step-by-step/","coverage":"Asset, legal structure, valuation, standard, chain, development, audit, custody, onboarding, trading and servicing."},
+    {"url":"https://www.legal500.com/intelligence/jersey/finance-and-banking/how-to-tokenize-real-world-assets-rwas-the-complete-process-video","coverage":"Title, SPV or cell, custody, valuation, regulatory perimeter, issuance, distribution and servicing. No universal bankruptcy-remoteness claim adopted."},
+    {"url":"https://thesignal.directory/n/how-to-tokenize-real-world-assets-issuer-guide-2026","coverage":"Legal rights, securities, platforms, chain, custody, KYC, liquidity, reporting and red flags."},
+    {"url":"https://www.tokenizetheworld.org/how-to-tokenize-a-physical-asset/","coverage":"Physical identification, authenticity, title, custody, condition, insurance, valuation, metadata, oracles, redemption, duplicate claims and failure scenarios."},
+    {"url":"https://chain.link/education-hub/how-to-tokenize-an-asset","coverage":"Asset selection, token interface, chain, offchain data and reserve-linked minting. Reserve observations do not establish all liabilities or legal title."},
+    {"url":"https://rwalabs.ae/how-to-tokenize-real-world-asset-uae/","coverage":"Feasibility, perimeter, structuring, permissions, design, distribution and lifecycle in a regional context. Jurisdictional claims not generalized."},
+    {"url":"https://www.buzko.legal/content-eng/legal-guide-to-real-world-assets-rwa-tokenization","coverage":"Legal rights, jurisdictions, asset classes, process and offchain operational risks. Unsupported third-party allegations not adopted."},
+    {"url":"https://www.bitbond.com/resources/how-to-tokenize-an-asset","coverage":"Legal, infrastructure, configuration, distribution and settlement. Product marketing is not independent evidence."},
+    {"url":"https://stablecoin.nyc/posts/how-to-tokenize-real-world-assets-process-and-requirements","coverage":"Rights, valuation, custody, cash, standards, audit, onboarding, distribution and servicing. Universal timeline and liquidity promises rejected."},
+    {"url":"https://www.finextra.com/blogposting/31324/how-to-tokenize-real-world-assets-in-2026-a-step-by-step-guide-for-asset-owners-and-institutions","coverage":"Asset selection through lifecycle. Automatic cash collection and elimination of reconciliation not adopted."}
+  ],
+  "addedBuyerTools": ["Stage and stop-condition matrix", "Holder-rights schedule", "Asset-class evidence matrix", "Subscription state machine", "Duplicate-instruction and lost-receipt tests", "Three-register reconciliation example with observation boundaries", "Incident, export and restore rehearsals", "Controlled launch pack and workstream responsibility checks"],
+  "primaryEvidence": [
+    {"url":"https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities","scope":"January 28, 2026 staff statement, not Commission approval or a global legal determination."},
+    {"url":"https://www.fsb.org/2024/10/the-financial-stability-implications-of-tokenisation/","scope":"2024 risk analysis; not current market totals."},
+    {"url":"https://eips.ethereum.org/EIPS/eip-20","scope":"Fungible interface, not legal rights."},
+    {"url":"https://eips.ethereum.org/EIPS/eip-3643","scope":"Identity and compliance interface; implementation and privileged movement paths require separate review."},
+    {"url":"https://eips.ethereum.org/EIPS/eip-4626","scope":"Vault shares for one underlying ERC-20 token; not regulatory permission."},
+    {"url":"https://www.oecd.org/content/dam/oecd/en/publications/reports/2025/01/tokenisation-of-assets-and-distributed-ledger-technologies-in-financial-markets_be149012/40e7f217-en.pdf","scope":"2025 policy report; legal recognition remains instrument and jurisdiction specific."}
+  ]
+}

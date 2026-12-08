@@ -149,6 +149,7 @@ function parseFrontmatter(raw) {
 function inlineMarkdown(text) {
   return esc(text)
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
+    .replace(/`([^`]+)`/g, "<code>$1</code>")
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
 }
 
@@ -186,6 +187,19 @@ function markdownToHtml(body) {
   for (let index = 0; index < lines.length; index += 1) {
     const line = lines[index];
     const trimmed = line.trim();
+    if (trimmed.startsWith("```")) {
+      flushP();
+      closeList();
+      const language = trimmed.slice(3).trim().replace(/[^a-zA-Z0-9_-]/g, "");
+      const code = [];
+      index += 1;
+      while (index < lines.length && !lines[index].trim().startsWith("```")) {
+        code.push(lines[index]);
+        index += 1;
+      }
+      out.push(`<pre style="max-width:100%;overflow-x:auto;padding:20px;background:#f0f6fc;border:1px solid #d2e1f0;border-radius:8px;font-size:14px;line-height:1.6;white-space:pre"><code${language ? ` class="language-${language}"` : ""}>${esc(code.join("\n"))}</code></pre>`);
+      continue;
+    }
     if (!trimmed) {
       flushP();
       closeList();

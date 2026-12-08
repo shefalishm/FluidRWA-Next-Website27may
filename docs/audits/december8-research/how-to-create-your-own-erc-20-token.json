@@ -1,0 +1,412 @@
+{
+  "schemaVersion": "1.0",
+  "assignment": "1",
+  "query": "how to create your own erc 20 token",
+  "slug": "how-to-create-your-own-erc-20-token",
+  "checkedDate": "2026-12-08",
+  "timezone": "Asia/Kolkata",
+  "status": "proposed draft only, not published",
+  "articleFile": "/Users/shefalisharma/Documents/FluidRWA/evidence-reviews/bing-december8-drafts/how-to-create-your-own-erc-20-token.md",
+  "scopeControls": {
+    "productionCheckout": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing",
+    "productionAccess": "Read-only file discovery and reads of article patterns, editorial guidance and generator source. No writes, git commands, builds, deployments or running website scripts.",
+    "authoredDeliverables": [
+      "how-to-create-your-own-erc-20-token.md",
+      "how-to-create-your-own-erc-20-token-research.json"
+    ],
+    "temporaryCompilationDirectory": "/private/tmp/fluidrwa-erc20-review-20261208",
+    "temporaryActivity": "Downloaded pinned npm dependencies with lifecycle scripts disabled, then compiled the Solidity code block extracted directly from the draft using node -e. No separate authored script or Solidity source file was created.",
+    "transactions": "None. No wallet connection, no Remix VM deployment, no local EVM execution, no RPC transactions, no Sepolia or mainnet deployment, no purchases."
+  },
+  "searchMethod": {
+    "tool": "web.run search_query followed by open and targeted rereads",
+    "searchesExecuted": [
+      "how to create your own erc 20 token",
+      "create ERC20 token tutorial OpenZeppelin Remix QuickNode Alchemy",
+      "how to create your own erc20 token Toptal CoinGecko Chainstack",
+      "site.sec.gov tokenized securities statement tokenization securities January 2026",
+      "site.ethereum.org Sepolia 11155111 chain id"
+    ],
+    "rankingQualification": "Results are returned by the available web search tool. Its underlying engine and geography were not independently established. Result order is not evidence of Google page-one position, Bing rank, an AI Overview, or AI citation frequency. No such position or citation claims are made.",
+    "openedResultPagesWithReadableContent": 11,
+    "additionalInaccessibleResultPages": 1,
+    "substantiveAssessment": "Ten text-oriented tutorial/reference pages were read plus one shorter BitDemy page containing a detailed written outline of a video lesson. The underlying BitDemy video was not watched. Hertiv was attempted but inaccessible and is excluded from the readable-page count.",
+    "retrievalLimits": "Text extraction, not interactive browser walkthroughs. GitHub dynamic widgets sometimes showed loading errors while release notes and repository content were readable. Publication/crawl labels supplied by search were not treated as deployment or freshness proof. No authenticated pages, paywalls or videos were bypassed."
+  },
+  "repositoryContext": {
+    "filesRead": [
+      "AGENTS.md",
+      "docs/blog-editorial-voice.md",
+      "content/blog/eth-smart-contract-development-guide.md",
+      "content/blog/erc-3643-vs-erc-1400-vs-erc-20-restricted-assets.md",
+      "content/blog/how-to-vet-a-smart-contract-development-company.md",
+      "scripts/build-blog.mjs"
+    ],
+    "formatFindings": "Existing Markdown uses flat YAML with title, description, date, slug, category, answer, CTA fields, faqNq/faqNa pairs, readerFirst/readerImage/imageLocked quoted strings, and a pipe-delimited sourceReferences value. Reader-first articles put prose directly after the frontmatter rather than repeating an H1.",
+    "dateDecision": "No existing dedicated token-creation article was found in content/blog by path search. This is a new proposed article, so original date, modifiedDate and reviewedDate are 2026-12-08; dates on neighboring articles were not changed.",
+    "generatorObservation": "Read only: build-blog.mjs uses reviewedDate and readerFirst, and consumes sourceReferences for citations. Generator was not run. Public rendering and FAQ schema output have not been verified in a build.",
+    "internalLinks": [
+      {"path": "/blog/erc-3643-vs-erc-1400-vs-erc-20-restricted-assets", "purpose": "Explain why unrestricted ERC-20 is not a complete restricted-asset architecture", "evidence": "Corresponding source article read"},
+      {"path": "/blog/eth-smart-contract-development-guide", "purpose": "Scope engineering and operations beyond the prototype", "evidence": "Corresponding source article read"},
+      {"path": "/blog/how-to-vet-a-smart-contract-development-company", "purpose": "Developer selection and security diligence", "evidence": "Corresponding source article read"},
+      {"path": "/vendors/smart-contract-development-companies/", "purpose": "Relevant provider category", "evidence": "Existing CTA and contextual link in source articles"},
+      {"path": "/vendors/security-audit-companies/", "purpose": "Independent security review", "evidence": "Existing contextual link in source articles"},
+      {"path": "/submit-requirement?category=Smart%20Contract%20Development%20Companies&source=blog&article=how-to-create-your-own-erc-20-token", "purpose": "Project-specific brief CTA", "evidence": "Uses the category/source route pattern from the developer-vetting article with an article attribution parameter"}
+    ],
+    "linkLimit": "Internal destination patterns checked against local source content, not live HTTP routing or a production browser."
+  },
+  "competingPages": [
+    {
+      "id": "C01",
+      "url": "https://www.quicknode.com/guides/ethereum-development/smart-contracts/how-to-create-and-deploy-an-erc20-token",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read text, including interface explanations, contract and Sepolia deployment steps",
+      "title": "Create an ERC20 Token in 3 Steps and Deploy It",
+      "headings": ["Overview", "What You Will Do", "What You Will Need", "What is an ERC-20 Token?", "Key Points about ERC-20 Tokens", "How to Create an ERC-20 Token", "Step 1: Get Test ETH", "Step 2: Write the Smart Contract for Your Token", "Step 3: Deploy Your Token", "Frequently Asked Questions", "Conclusion"],
+      "coverage": "Short OpenZeppelin inheritance example with constructor premint; Remix compile/deploy, Sepolia faucet, wallet import and FAQs.",
+      "gaps": "Unpinned dependency. Several interface explanations conflate supply, balance and allowance: totalSupply is described as a minting limit and allowance as a balance check. No concrete negative-test matrix. Faucet eligibility is vendor-specific, not universal.",
+      "responseInDraft": "Define allowance separately from balance; explain totalSupply as supply in existence; pin both versions; add finite allowance, revocation and failure-state checks."
+    },
+    {
+      "id": "C02",
+      "url": "https://www.monmint.io/guides/how-to-create-a-token-with-openzeppelin-and-remix",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read complete short guide",
+      "title": "How to create a token for free with OpenZeppelin & Remix",
+      "headings": ["Steps", "Generate the contract in the OpenZeppelin Wizard", "Send it straight to Remix", "Compile the contract", "Add Monad to MetaMask and connect", "Set the owner and deploy", "Verify the source on the explorer", "Import the token and make it tradable", "Common questions"],
+      "coverage": "Wizard-to-Remix workflow, Ownable initialOwner, Monad deployment, explorer verification and liquidity step.",
+      "gaps": "Main-network oriented; encourages optional powers without an acceptance-test plan. Presents liquidity as a final token-creation step and makes broad wallet/DEX compatibility claims.",
+      "responseInDraft": "Keep the exercise on Sepolia, omit owner and mint powers, separate token creation from liquidity and market activity."
+    },
+    {
+      "id": "C03",
+      "url": "https://mudassirkhan.me/blog/create-erc20-token-remix-tutorial",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read interface, scratch implementation, OpenZeppelin alternative, Remix steps and pitfalls",
+      "title": "Create an ERC20 Token: Remix Step by Step",
+      "headings": ["What is an ERC20 token, exactly?", "The complete ERC20 interface", "The approve and transferFrom pattern", "Write your own ERC20 from scratch", "Deploy on Remix IDE step by step", "Common ERC20 mistakes to avoid", "Frequently asked questions"],
+      "coverage": "Detailed educational scratch implementation, approvals, infinite allowances, zero-address rejection, OpenZeppelin owner mint/burn alternative, units and wallet deployment.",
+      "gaps": "Broad statements about ecosystem-wide compatibility and compiler selection. Default educational scope includes handwritten implementation and extra owner powers. Cross-chain address discussion oversimplifies address derivation.",
+      "responseInDraft": "Use library-only baseline, explicit chain-plus-address identity and no guarantees of universal compatibility; retain concrete delegation tests without copying its implementation."
+    },
+    {
+      "id": "C04",
+      "url": "https://speedrunethereum.com/guides/how-to-create-erc20",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read code, setup options, deployment and best-practice sections",
+      "title": "How to Create an ERC20 Token: Complete Solidity Tutorial",
+      "headings": ["What Is an ERC20 Token?", "Common use cases:", "Key Features & Functions Defined by the ERC20 Standard:", "Good to have before starting", "Crafting Your ERC20 Token: The Solidity Smart Contract", "Setting Up Your Development Environment", "Compiling, Deploying, and Interacting with Your Token", "ERC20 Token Flow: How Transfers and Approvals Work", "Important Tips and Best Practices"],
+      "coverage": "OpenZeppelin ERC20 plus Ownable; whole-token constructor multiplication; optional owner minting; Remix and local framework paths.",
+      "gaps": "Example exposes mint by default, so fixed initial supply is not immutable total supply. Unpinned library; lacks a reproducible negative-test worksheet.",
+      "responseInDraft": "Remove mint and Ownable entirely, label constructor amount as smallest units, explain conversion-boundary differences."
+    },
+    {
+      "id": "C05",
+      "url": "https://www.toptal.com/developers/ethereum/create-erc20-token-tutorial?s_id=142",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read token interface, mapping implementation, SafeMath and deployment sections",
+      "title": "ERC20 Token Tutorial",
+      "searchTitle": "What Is an ERC-20 Token? Guide to Ethereum's Token Standard",
+      "headings": ["Solidity: the Smart Contract Programming Language", "Overview of ERC20 Token Standard", "What is ERC20?", "Writing an ERC20 Token in Solidity", "Packing it all Together", "Ethereum Contract Deployment", "Is that all there is to smart contracts?"],
+      "coverage": "From-scratch balances and allowances, events, arithmetic helper and Remix deployment.",
+      "gaps": "Still instructs Rinkeby use despite a displayed January 2026 update. Legacy arithmetic/deployment patterns should not be copied into a current beginner workflow.",
+      "responseInDraft": "Sepolia practice, pinned modern library/compiler and no handwritten arithmetic library."
+    },
+    {
+      "id": "C06",
+      "url": "https://github.com/felipeclopes/ERC20-TokenTutorial-Remix/blob/main/README.md",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read README preparation and contract/deployment instructions; repository text readable",
+      "title": "Issue an ERC-20 token with Remix, OpenZeppelin and Metamask",
+      "headings": ["Preparation", "Use OpenZeppelin for your Smart Contract Implentation", "Build your Solidity Smart Contract in Remix", "Customize your Smart Contract", "Compiling and Deploying"],
+      "coverage": "Novice wallet setup, OpenZeppelin inheritance, premint and onlyOwner mint function; encourages third-party audit.",
+      "gaps": "Ropsten guidance, unpinned import and Ownable constructor form tied to earlier library versions. Suggests yellow warnings can be ignored without context.",
+      "responseInDraft": "Pin dependency/compiler, explain role surface explicitly and require reading all diagnostics rather than blanket warning dismissal."
+    },
+    {
+      "id": "C07",
+      "url": "https://docs.kcc.io/developers/issue-erc20-token",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read extracted text and Solidity code",
+      "title": "Issue ERC20 Token",
+      "headings": ["Overview", "Pre-requisites", "Compile and Deploy ERC20 Token", "Open Remix IDE", "Create the contract", "Compile the contract", "Add custom token to MetaMask", "Conclusion"],
+      "coverage": "KCC testnet deployment, constructor accepting raw supply, unpinned ERC20 import and wallet import.",
+      "gaps": "Supply input does not explain displayed units sufficiently. Compiler pragma alone does not pin dependency compatibility. No allowance tests or verification reproducibility package.",
+      "responseInDraft": "Supply worksheet with raw integer examples, pinned imports and explicit verification inputs."
+    },
+    {
+      "id": "C08",
+      "url": "https://forum.openzeppelin.com/t/create-an-erc20-using-remix-without-writing-solidity/2908",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read historical tutorial and next-steps section",
+      "title": "Create an ERC20 using Remix, without writing Solidity",
+      "headings": ["Setting up the Environment", "Importing the contract", "Compile the contract", "Deploy the contract", "Interact with our Token", "Token metadata", "Mint", "Burn", "Pause", "Next steps"],
+      "coverage": "Historical 3.x preset minter/pauser, versioned GitHub import advice, metadata and role-controlled mint/burn/pause interaction.",
+      "gaps": "Historical preset and deprecated testnet list, not a current minimal fixed-supply design. A historical code tag and prose tag differ within the text.",
+      "responseInDraft": "Use explicit 5.7.0 dependency and remove privileges unnecessary for the practice objective. Retain the useful principle of release pinning."
+    },
+    {
+      "id": "C09",
+      "url": "https://bitdemy.org/tutorials/create-erc20-crypto-token/",
+      "checkedDate": "2026-12-08",
+      "access": "Read the written overview and detailed outline only; underlying embedded video not watched",
+      "title": "How to Create an ERC20 Crypto Token",
+      "headings": ["About this ERC20 token creation tutorial", "Overview", "Step-by-step tutorial outline", "Prepare MetaMask and testnet ETH", "Enable test networks", "Choose an EVM network", "Generate ERC20 code with OpenZeppelin Wizard", "Select token options carefully", "Compile the contract in Remix IDE", "Deploy with MetaMask", "Import the deployed token", "Verify the contract", "Review token transfers and contract details", "Key takeaways"],
+      "coverage": "Written summary of Wizard, Remix, wallet import, feature selection and explorer verification.",
+      "gaps": "Text page lacks a full reproducible contract and negative tests. Verification outline mentions flattening; video-specific details not established.",
+      "responseInDraft": "Supply full pinned code and acceptance table, recommend retaining original multi-file compiler input."
+    },
+    {
+      "id": "C10",
+      "url": "https://developers.polkadot.com/smart-contracts/cookbook/smart-contracts/deploy-erc20/erc20-remix/",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read contract, prerequisites, compile/deploy and interaction sections",
+      "title": "Deploy an ERC-20 Using Remix IDE",
+      "headings": ["Introduction", "Prerequisites", "Create Your Contract", "Compile the Contract", "Deploy the Contract", "Interact with the Contract", "Where to Go Next"],
+      "coverage": "Polkadot Hub TestNet, OpenZeppelin ERC20/Ownable/Permit, onlyOwner mint, wallet-based deployment and token interaction.",
+      "gaps": "Different chain and intentionally richer privilege surface than a first fixed-supply example. Commented compatibility is not an exact dependency pin.",
+      "responseInDraft": "Constrain chain to Ethereum Sepolia and privilege set to none; avoid extrapolating this chain-specific guide to all EVM deployments."
+    },
+    {
+      "id": "C11",
+      "url": "https://updraft.cyfrin.io/courses/chainlink-fundamentals/smart-contract-and-solidity-fundamentals/writing-an-erc-20-token",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read full written lesson; no video playback",
+      "title": "Writing an ERC20 Token Contract",
+      "headings": ["What is an ERC-20?", "Writing a Simple ERC20 Token", "Adding Access Control", "Adding Access Control Using OpenZeppelin", "Adding a Minter Role to a Token Contract"],
+      "coverage": "Remix workspace creation; deliberately unrestricted mint followed by role-based restriction; pinned library examples.",
+      "gaps": "Intermediate unrestricted mint can be unsafe if copied alone; examples change library major versions while teaching roles. Deployment is covered in another lesson.",
+      "responseInDraft": "Present only a complete fixed-supply example, without a public-mint intermediate state; explain why adding privileges changes the project."
+    },
+    {
+      "id": "C12",
+      "url": "https://www.hertiv.com/blog/how-to-create-erc20-token",
+      "checkedDate": "2026-12-08",
+      "access": "Search result returned; open failed twice with tool accessibility/internal resolution errors",
+      "title": "How to Create an ERC-20 Token, Step by Step",
+      "headings": null,
+      "coverage": "Search excerpt suggests specification, tests, audit and deployment sequence. Page body was not accessible, so no heading/content inventory asserted.",
+      "gaps": "Cannot substantively assess inaccessible page; excluded from readable tutorial count.",
+      "responseInDraft": "No factual reliance or competitive claim based on the snippet alone."
+    }
+  ],
+  "primarySources": [
+    {
+      "id": "P01",
+      "label": "Ethereum ERC-20 specification",
+      "url": "https://eips.ethereum.org/EIPS/eip-20",
+      "checkedDate": "2026-12-08",
+      "access": "Opened; methods, events and approval note read",
+      "evidence": "Six core methods; optional name/symbol/decimals; zero-value transfers require Transfer events; approve overwrites allowance; allowance describes remaining authorized spending; guidance to set allowance to zero before changing it.",
+      "limitations": "Interface specification, not a complete implementation, audit, minting cap or legal-rights system."
+    },
+    {
+      "id": "P02",
+      "label": "OpenZeppelin ERC-20 guide",
+      "url": "https://docs.openzeppelin.com/contracts/5.x/erc20",
+      "checkedDate": "2026-12-08",
+      "access": "Opened; construction and decimals sections read",
+      "evidence": "Inheritance and constructor supply example; integer balances; default 18 decimals; decimals affects display rather than arithmetic.",
+      "limitations": "Rolling 5.x guide, so exact dependency behavior was checked against tagged source and compiled package."
+    },
+    {
+      "id": "P03",
+      "label": "OpenZeppelin 5.7.0 ERC20 source",
+      "url": "https://raw.githubusercontent.com/OpenZeppelin/openzeppelin-contracts/v5.7.0/contracts/token/ERC20/ERC20.sol",
+      "checkedDate": "2026-12-08",
+      "access": "Opened and read mint, transfer, allowance and event logic; installed package used in compile",
+      "evidence": "Pragma ^0.8.20; decimals returns 18; mint rejects zero recipient; transfer rejects zero destination; insufficient balance and allowance revert; max uint256 allowance not decremented; finite allowance reduction omits Approval event.",
+      "limitations": "These implementation details apply to this tagged dependency and unmodified inheritance, not every ERC-20 token."
+    },
+    {
+      "id": "P04",
+      "label": "OpenZeppelin release metadata",
+      "url": "https://github.com/OpenZeppelin/openzeppelin-contracts/releases/tag/v5.7.0",
+      "relatedUrls": ["https://github.com/OpenZeppelin/openzeppelin-contracts/releases", "https://raw.githubusercontent.com/OpenZeppelin/openzeppelin-contracts/v5.7.0/package.json"],
+      "checkedDate": "2026-12-08",
+      "access": "Opened readable release notes and package manifest; dynamic GitHub widgets partly unavailable",
+      "evidence": "5.7.0 stable release shown as Latest; 5.8.0-rc.0 is a prerelease. Package installation independently returned version 5.7.0.",
+      "limitations": "Do not interpret every feature in the full library release as audited or used by this contract. Release notes include changes to modules not imported here."
+    },
+    {
+      "id": "P05",
+      "label": "Solidity 0.8.39 release",
+      "url": "https://github.com/argotorg/solidity/releases/tag/v0.8.39",
+      "relatedUrls": ["https://docs.soliditylang.org/en/v0.8.39/using-the-compiler.html"],
+      "checkedDate": "2026-12-08",
+      "access": "Opened release text and compiler settings documentation; npm compiler installed and run",
+      "evidence": "Release labeled Latest; compiler reports 0.8.39+commit.ce47f2c8.Emscripten.clang. Settings documentation explains optimizer and EVM targeting.",
+      "limitations": "Versioned documentation page displayed a develop label. The actual released compiler identity and successful compile, not that documentation banner, establish the executed version."
+    },
+    {
+      "id": "P06",
+      "label": "Solidity known compiler bugs",
+      "url": "https://docs.soliditylang.org/en/latest/bugs.html",
+      "relatedUrls": ["https://raw.githubusercontent.com/argotorg/solidity/develop/docs/bugs_by_version.json", "https://raw.githubusercontent.com/argotorg/solidity/develop/docs/bugs.json"],
+      "checkedDate": "2026-12-08",
+      "access": "Opened guidance and current JSON entries",
+      "evidence": "0.8.39 entry lists ABIDecodeStaticArrayMemoryAliasing. Its condition is ABI coder v1 with evmasm; default ABI coder v2 does not meet that condition. 0.8.30 has a longer known-bug list, prompting the newer compiler pin.",
+      "limitations": "Review of listed conditions is not formal proof of compiler correctness or absence of unknown bugs. Current develop lists can include later fixes; rely on the checked date, not an evergreen clean-bill claim."
+    },
+    {
+      "id": "P07",
+      "label": "Remix dependency imports",
+      "url": "https://remix-ide.readthedocs.io/en/latest/import.html",
+      "checkedDate": "2026-12-08",
+      "access": "Opened versioned npm import examples",
+      "evidence": "Supports npm package versions inside import paths and loads dependencies into .deps.",
+      "limitations": "Browser dependency resolution was not executed; offline solc callback mapped the versioned import to the exact installed npm package."
+    },
+    {
+      "id": "P08",
+      "label": "Remix compilation",
+      "url": "https://remix-ide.readthedocs.io/en/latest/compile.html",
+      "checkedDate": "2026-12-08",
+      "access": "Opened compiler selection and diagnostics instructions",
+      "evidence": "Compiler dropdown, contract selector, advanced settings and compilation detail output.",
+      "limitations": "No live UI smoke test; version availability in a particular browser session not asserted."
+    },
+    {
+      "id": "P09",
+      "label": "Remix Deploy and Run",
+      "url": "https://remix-ide.readthedocs.io/en/latest/run.html",
+      "checkedDate": "2026-12-08",
+      "access": "Opened environment, Value and constructor instructions",
+      "evidence": "Current documentation names browser-wallet environment Browser Extension; Value should be zero for nonpayable constructors; constructor arguments supplied at deployment.",
+      "limitations": "Documentation-based labels only. No wallet or deployment actions performed."
+    },
+    {
+      "id": "P10",
+      "label": "Remix Contract Verification",
+      "url": "https://remix-ide.readthedocs.io/en/latest/contract_verification.html",
+      "checkedDate": "2026-12-08",
+      "access": "Opened verification prerequisites and constructor section",
+      "evidence": "Needs deployed public-network address, matching source/compiler/optimizer/EVM settings, and constructor arguments. Plugin supports multiple verification backends.",
+      "limitations": "No verification submission, API-key signup, account creation or explorer badge obtained."
+    },
+    {
+      "id": "P11",
+      "label": "Ethereum networks",
+      "url": "https://ethereum.org/developers/docs/networks/",
+      "requestedUrl": "https://ethereum.org/en/developers/docs/networks/",
+      "checkedDate": "2026-12-08",
+      "access": "Opened; redirected to locale-free path; testnet sections read",
+      "evidence": "Sepolia recommended for application development; Hoodi for validators/protocol testing. Legacy Ropsten/Rinkeby/Goerli identified as deprecated.",
+      "limitations": "No guarantee of indefinite support, faucet availability or current RPC uptime."
+    },
+    {
+      "id": "P12",
+      "label": "Sepolia client genesis",
+      "url": "https://raw.githubusercontent.com/eth-clients/sepolia/main/metadata/genesis.json",
+      "relatedUrls": ["https://raw.githubusercontent.com/eth-clients/sepolia/main/metadata/config.yaml", "https://github.com/ethereum-lists/chains/blob/master/_data/chains/eip155-11155111.json"],
+      "checkedDate": "2026-12-08",
+      "access": "Opened raw genesis and config; separate chain-list search result corroborated ID",
+      "evidence": "config.chainId equals 11155111 in official client network repository.",
+      "limitations": "Reading genesis metadata is not an eth_chainId RPC probe or proof a wallet is connected to that network."
+    },
+    {
+      "id": "P13",
+      "label": "Ethereum source verification",
+      "url": "https://ethereum.org/developers/docs/smart-contracts/verifying/",
+      "requestedUrl": "https://ethereum.org/en/developers/docs/smart-contracts/verifying/",
+      "checkedDate": "2026-12-08",
+      "access": "Opened source verification, exact-match and metadata discussion",
+      "evidence": "Source verification compares compilation output with deployed bytecode; distinct from formal verification. Source/metadata/settings influence exact matches.",
+      "limitations": "No implication of safe business logic, token legitimacy, valuation or legal rights."
+    },
+    {
+      "id": "P14",
+      "label": "OpenZeppelin ERC20 utilities API",
+      "url": "https://docs.openzeppelin.com/contracts/5.x/api/token/erc20",
+      "checkedDate": "2026-12-08",
+      "access": "Opened core/extension overview and SafeERC20 sections",
+      "evidence": "SafeERC20 wraps ERC20 interactions; extensions such as permit, pause and capped supply are separate components rather than baseline features.",
+      "limitations": "Wrapper does not solve every nonstandard token's accounting semantics, fees, rebasing or integration design."
+    },
+    {
+      "id": "P15",
+      "label": "SEC staff Statement on Tokenized Securities",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "checkedDate": "2026-12-08",
+      "access": "Opened introduction, issuer-sponsored models and staff-status footnote",
+      "evidence": "January 28, 2026 staff statement distinguishes tokenized-security models and states that format does not change federal securities-law application. It explicitly has no legal force or effect.",
+      "limitations": "U.S. staff position, not Commission approval, global legal advice, classification of PRACT or an analysis of every later exemption. Draft makes no categorical claim that every token is a security."
+    }
+  ],
+  "claimVerification": [
+    {"claim": "ERC-20 covers balances/transfers/allowances rather than a mandatory minting cap", "sources": ["P01", "P03"], "result": "Verified; corrected competing tutorial ambiguity"},
+    {"claim": "The chosen implementation defaults to 18 decimals and uses integer smallest units", "sources": ["P02", "P03"], "result": "Verified; explicit constructor units and original arithmetic worksheet"},
+    {"claim": "OpenZeppelin 5.7.0 and Solidity 0.8.39 compile together for this exact contract", "sources": ["P03", "P04", "P05"], "result": "Verified by actual offline solc compile, no diagnostics"},
+    {"claim": "Initial recipient differs from deployer and no administrative role is exposed", "sources": ["P03", "original contract", "compiled ABI"], "result": "Verified statically by code and ABI; deployment behavior not executed"},
+    {"claim": "Fixed supply cannot be changed through this ABI", "sources": ["P03", "original contract", "compiled ABI"], "result": "No external mint/burn/upgrade path in exact code; not a claim about generator variants"},
+    {"claim": "Approval is not transfer, balance reservation or proof of adequate balance", "sources": ["P01", "P03"], "result": "Verified by source semantics; original boundary test proposed"},
+    {"claim": "Zero-address rejection, zero-transfer event, finite and maximum allowance behavior", "sources": ["P01", "P03"], "result": "Verified from source; no behavioral execution claimed"},
+    {"claim": "Finite allowance can decrease without a new Approval event", "sources": ["P03"], "result": "Verified from _spendAllowance and _approve(...,false)"},
+    {"claim": "Sepolia is the application practice network and chain ID is 11155111", "sources": ["P11", "P12"], "result": "Verified from official network guidance and genesis; no live chain probe"},
+    {"claim": "Current Remix wallet option is Browser Extension, with old tutorial terminology differing", "sources": ["P09", "C01", "C03"], "result": "Verified documentation comparison, not live UI test"},
+    {"claim": "Source verification does not equal security or legal approval", "sources": ["P10", "P13", "P15"], "result": "Verified scope distinction"},
+    {"claim": "Token creation alone does not create an asset claim or liquidity", "sources": ["P01", "P15", "original contract"], "result": "Technical/legal boundary supported; no asset rights or market promises included"},
+    {"claim": "A receiving contract may lack any route to return received ERC-20 balances", "sources": ["P03", "P14"], "result": "Source shows ordinary transfers have no recipient acknowledgement callback; recovery depends on recipient code"}
+  ],
+  "compileAudit": {
+    "date": "2026-12-08",
+    "networkSetup": "Initial restricted-shell npm registry lookup failed with ENOTFOUND; a second long lookup was stopped. Approved network-enabled install in the isolated temporary directory succeeded. No production directory access for dependency installation.",
+    "installCommands": [
+      "npm install --prefix /private/tmp/fluidrwa-erc20-review-20261208 --cache /private/tmp/fluidrwa-erc20-review-20261208/npm-cache --ignore-scripts --no-audit --no-fund --fetch-timeout=15000 --fetch-retries=0 solc@0.8.30 @openzeppelin/contracts@5.7.0",
+      "npm install --prefix /private/tmp/fluidrwa-erc20-review-20261208 --cache /private/tmp/fluidrwa-erc20-review-20261208/npm-cache --ignore-scripts --no-audit --no-fund --fetch-timeout=15000 --fetch-retries=0 solc@0.8.39"
+    ],
+    "preliminaryCompile": "0.8.30+commit.73712a01.Emscripten.clang, original pragma 0.8.30, succeeded with no diagnostics. Superseded by current pinned release after checking the current known-bug list.",
+    "finalCompiler": "0.8.39+commit.ce47f2c8.Emscripten.clang",
+    "finalOpenZeppelinPackage": "5.7.0",
+    "settings": {"optimizer": {"enabled": true, "runs": 200}, "evmVersion": "paris", "viaIR": false},
+    "method": "Node solc standard JSON API. Extracted exact Solidity fenced block from final Markdown into memory. Import callback mapped @openzeppelin/contracts@5.7.0/ to installed node_modules/@openzeppelin/contracts/ while retaining versioned source-unit names. Requested ABI, creation/runtime bytecode and metadata. No compilation output written into production or published.",
+    "exitCode": 0,
+    "diagnostics": [],
+    "sourceSha256": "f080be2050009c9c30e4980ff007e10869650ea23312016b2a8a96591d0e6be6",
+    "creationBytecodeBytes": 2862,
+    "runtimeBytecodeBytes": 1826,
+    "creationBytecodeLowercaseHexTextSha256": "19e1c508dccd4265faf9c24fe1bf765da76387817076352cd6f1db96dbf16fb2",
+    "bytecodeHashQualification": "Hash is SHA-256 of the compiler's lowercase hex text, not keccak256 of EVM bytes and not a deployed contract address or onchain code hash.",
+    "resolvedSourceSha256": {
+      "@openzeppelin/contracts@5.7.0/token/ERC20/ERC20.sol": "50f34ae16a067a41c2c1091445d11d63788e54c717677cb6d6b0e4cdea2ad21d",
+      "@openzeppelin/contracts@5.7.0/token/ERC20/IERC20.sol": "01b6f5c4fa45fd38822b286ecef6daf983d27306dd6362496fa71b3e4600b72c",
+      "@openzeppelin/contracts@5.7.0/token/ERC20/extensions/IERC20Metadata.sol": "0b7132f17d14d1d84b41b0bb429be62dafdff00fd3470f68724d8018eb07f57a",
+      "@openzeppelin/contracts@5.7.0/utils/Context.sol": "847fda5460fee70f56f4200f59b82ae622bb03c79c77e67af010e31b7e2cc5b6",
+      "@openzeppelin/contracts@5.7.0/interfaces/draft-IERC6093.sol": "fa7068f56bc180571a6095be6eaef06d51dbe81e30cb128397d993c9599ecc30"
+    },
+    "publicFunctionNames": ["allowance", "approve", "balanceOf", "decimals", "name", "symbol", "totalSupply", "transfer", "transferFrom"],
+    "constructorInputs": [{"name": "initialRecipient", "type": "address"}, {"name": "initialSupplySmallestUnits", "type": "uint256"}],
+    "constructorMutability": "nonpayable",
+    "executed": ["Pinned dependency installation with lifecycle scripts disabled", "Preliminary and final compiler runs", "ABI inspection", "Source and output fingerprints"],
+    "notExecuted": ["Remix browser compile or dependency download", "Any local EVM deployment or function execution", "Behavioral acceptance tests in the article", "Sepolia deployment", "Explorer contract verification", "Wallet import or allowance interactions", "Fuzzing, formal verification or independent audit", "Website build or publication"],
+    "testOutcomeQualification": "The table contains original proposed acceptance cases with expected outcomes justified by code inspection. They are not reported passing execution tests. A clean compile is not a security audit."
+  },
+  "originalAdditions": [
+    "Recipient/deployer distinction built into the constructor and a dedicated test case",
+    "Explicit smallest-unit constructor name and conversion worksheet including fractional and one-base-unit boundaries",
+    "Fixed-supply implementation with no owner, public mint, public burn, pause, blacklist or proxy",
+    "Thirteen acceptance-table rows plus an allowance-greater-than-balance boundary exercise",
+    "Allowance log-reconstruction warning specific to the pinned implementation",
+    "Verification handover package with optimizer, EVM and viaIR settings",
+    "Chain-plus-address identity checks that separate deployment hash, wallet display and token state",
+    "Clear stop point before regulated-asset issuance, public distribution and market creation"
+  ],
+  "publicCopyPolicy": {
+    "externalLinks": "Body links restricted to Ethereum standards/network documentation, Solidity documentation, Remix official documentation and the SEC. OpenZeppelin, compiler release repository and other vendor/source URLs appear only in sourceReferences frontmatter or this private audit.",
+    "commercialLinks": "No paid vendor backlinks in the article body; commercial tooling referenced by plain text labels only.",
+    "prices": "No numeric prices or mainnet fee quotes. Numbers are token quantities, versions, settings, chain IDs or dates.",
+    "faqCount": 10,
+    "image": "Placeholder thumbnail path only; parent workflow supplies artwork.",
+    "noClaims": ["Google rank", "Bing rank", "AI Overview placement", "AI citation position", "Guaranteed liquidity", "Returns", "Licensing from deployment", "Automatic legal title", "Audit completion", "Executed Sepolia demonstration"]
+  },
+  "remainingGaps": [
+    "Hertiv page inaccessible; no headings or body assessment invented.",
+    "BitDemy video not watched; only its written outline assessed.",
+    "No authenticated or live browser Remix/explorer/wallet flow tested.",
+    "No chain transactions or contract execution, including local VM, performed under this assignment's safety constraints.",
+    "Faucet access, testnet support and tool interface labels can change; documentation is dated rather than guaranteed indefinitely.",
+    "No production audit, economic review or legal classification supplied. Asset-linked deployment needs counsel and accountable operations.",
+    "SourceReferences retains the repo's flat pipe-delimited convention. Generator/build integration, visible FAQ rendering and schema are parent publication checks, not executed here.",
+    "No site build, live link test, image rendering or deployment performed because the production checkout is deploying."
+  ]
+}

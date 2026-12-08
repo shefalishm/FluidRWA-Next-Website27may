@@ -1,0 +1,366 @@
+{
+  "assignment": 2,
+  "query": "top 10 emerging blockchains",
+  "slug": "top-10-emerging-blockchains",
+  "checkedDate": "2026-12-08",
+  "timezone": "Asia/Kolkata",
+  "artifactType": "Proposed editorial article and private research audit, not a production change",
+  "productionBoundary": {
+    "checkout": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing",
+    "operations": "Read-only file discovery and text reads. No git, build, deployment, scripts, wallet connections, transactions or purchases.",
+    "authoredFiles": [
+      "/Users/shefalisharma/Documents/FluidRWA/evidence-reviews/bing-december8-drafts/top-10-emerging-blockchains.md",
+      "/Users/shefalisharma/Documents/FluidRWA/evidence-reviews/bing-december8-drafts/top-10-emerging-blockchains-research.json"
+    ],
+    "method": "All authored changes use apply_patch. No other assignment files owned or edited."
+  },
+  "editorialScope": {
+    "audience": "Builders, infrastructure buyers and asset-project operators",
+    "selection": "Ten significant infrastructure options spanning Move L1s, independent EVM L1s, confidential application networks, sovereign L1 infrastructure and an Ethereum L2 with external data availability.",
+    "notClaimed": ["Objective market ranking", "Investment recommendation", "Google page-one position", "Google rank", "AI Overview inclusion", "AI citation position", "Independent throughput measurements", "Current uptime or incident-free operation", "TVL or developer-count superiority"],
+    "searchPositionEvidence": "None. Search-tool retrieval order was used for discovery only. No Google search interface, Bing rank panel or AI Overview was observed.",
+    "publicationDateDecision": "No existing exact-slug article was found in the local blog file discovery. This is a new proposed article, so original date and review date are both 2026-12-08. Dates from other articles were not inherited.",
+    "candidateDecision": "All ten suggested candidates survived architectural relevance review, but Avalanche L1s is explicitly an infrastructure family rather than one new chain; Sei is explicitly partially upgraded; Plasma retains Mainnet Beta wording; MegaETH is not classified as an independent L1."
+  },
+  "searches": [
+    "top 10 emerging blockchains 2026 Sui Monad Berachain",
+    "top emerging blockchains developers 2026 MegaETH Plasma Canton",
+    "\"top 10 emerging blockchains\"",
+    "best new layer 1 blockchains 2026 Monad Sui Sei",
+    "site.docs.soniclabs.com network mainnet chain id Sonic Gateway validators",
+    "site:docs.digitalasset.com canton global synchronizer mainnet permissionless validators",
+    "site:docs.megaeth.com mainnet network sequencer data availability",
+    "site:plasma.org mainnet beta September 25 2025 validators",
+    "site:canton.network Global Synchronizer mainnet July 2024 validators permissionless",
+    "site:docs.canton.network validator onboarding mainnet synchronizer",
+    "site:plasma.org/docs \"Mainnet\" \"9745\"",
+    "site:aptos.dev \"Mainnet\" \"Block-STM\""
+  ],
+  "competingPageReview": {
+    "method": "Actual web searches followed by opening pages and reading returned substantive text and selected deeper sections. Headings below are observed examples, not a claim to transcribe every heading. Search snippets alone were not treated as full reads.",
+    "substantivePagesRead": 10,
+    "additionalLimitedPage": 1,
+    "blockedCompetingPages": 3,
+    "pages": [
+      {
+        "url": "https://birdeye.so/blog/detail/layer-1-blockchain",
+        "title": "Layer 1 Blockchain: What It Is, How It Works, and the Top L1 Cryptos in 2026",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 213 extracted lines; initial and deeper performance section opened.",
+        "headingsObserved": ["Key Takeaways", "What Is a Layer 1 Blockchain?", "The Blockchain Trilemma: Why L1 Blockchain Design Trade-offs Matter", "Fastest Layer 1 Blockchain: TPS and Finality Compared"],
+        "coverage": "Defines L1 and L2, explains trade-offs, compares established and newer networks, distinguishes advertised TPS from observed throughput and discusses benchmark finality.",
+        "gap": "Benchmark figures do not answer application completion, privileged upgrades, exact asset exits or operational acceptance tests.",
+        "use": "Intent and structure comparison only; performance figures not reused."
+      },
+      {
+        "url": "https://dappatlas.com/best/layer-1-blockchains/",
+        "title": "8 Best Layer 1 Blockchains in 2026",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 576 extracted lines; overview and Aptos/comparison sections read.",
+        "headingsObserved": ["Quick answer", "The 8 best layer 1 blockchains", "Aptos", "Layer 1 Blockchains compared"],
+        "coverage": "Use-case picks, fee mechanics, code availability, validator considerations, buyer guide and skip criteria.",
+        "gap": "Primarily established base layers. No like-for-like emerging L2, confidential network and sovereign deployment comparison.",
+        "use": "No fee amounts or superlatives adopted."
+      },
+      {
+        "url": "https://www.crawlux.com/blog/best-layer-1-blockchain/",
+        "title": "Best Layer 1 Blockchain in 2026: Top 10 Ranked",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 601 extracted lines; methodology, Avalanche and Sui sections read.",
+        "headingsObserved": ["TL;DR picks by use case", "Methodology and scoring", "Sui", "Key strengths"],
+        "coverage": "Weighted ranking, security, usage, execution, ecosystem and roadmap; strengths and weaknesses for individual networks.",
+        "gap": "Weighted scores are not a buyer's proof. Appchain security and dependency scope require deployment-specific examination.",
+        "use": "No scores, metric bands or ranking conclusions adopted."
+      },
+      {
+        "url": "https://chaintx.tools/en/blog/popular-evm-chains-2026",
+        "title": "Which EVM Blockchains Are Still Popular in 2026?",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 267 extracted lines; overview and Ethereum/BNB/Base discussion read.",
+        "headingsObserved": ["Short answer: the most popular EVM chains in 2026", "Ethereum: still the center of the EVM", "BNB Chain: the most users", "Base: the leading L2 and rare growth"],
+        "coverage": "Popularity through TVL, volume, stablecoins and addresses, with dated dashboard sources and reasons for adoption.",
+        "gap": "Popularity does not establish custody fit, settlement semantics or exit rights. Move and confidential workflows fall outside the EVM-only lens.",
+        "use": "No financial amounts or current market-order claims reused."
+      },
+      {
+        "url": "https://deepbluealpha.io/research/top-blockchains-ranked",
+        "title": "Top 25 Blockchains Ranked: TVL, Speed, Fees & What Each Chain Does Best",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 912 extracted lines; targeted Sui and Aptos entries read beyond navigation.",
+        "headingsObserved": ["#9 Sui SUI Layer 1 Narwhal & Bullshark", "#10 Aptos APT Layer 1 AptosBFT", "#11 TON (The Open Network) TON Layer 1 PoS + BFT"],
+        "coverage": "Broad chain cards with TVL, observed TPS, language, execution and use-case descriptions.",
+        "gap": "Architecture labels can age. Primary current Sui consensus material is preferable to carrying forward a consensus label from a broad ranking card.",
+        "use": "No observed TPS, TVL, token figures or consensus labels copied into the shortlist."
+      },
+      {
+        "url": "https://riftn.com/guides/top-50-blockchain-projects-2026",
+        "title": "Top 50 Blockchain Projects 2026, Ranked by GitHub Activity",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 215 extracted lines; method and top-ten entries read.",
+        "headingsObserved": ["How we scored the top 50 blockchain projects", "The top 10 most active blockchains", "The full top 50 at a glance"],
+        "coverage": "Commit and human-author scoring, fork filtering, repository selection and current development narratives.",
+        "gap": "Repository activity cannot establish production readiness, application support or security. It also mixes infrastructure roles.",
+        "use": "No developer counts or activity scores reused."
+      },
+      {
+        "url": "https://daic.capital/blog/blockchain-trends-2026",
+        "title": "Blockchain Trends in 2026: What Still Matters",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 330 extracted lines; opening and L2 ecosystem discussion read.",
+        "headingsObserved": ["Key Takeaways", "What the Rankings Missed", "What TVL Index Says"],
+        "coverage": "Argues for stablecoins, RWA activity, fees and actual use beyond prices and TVL; discusses ecosystem concentration and L2 differentiation.",
+        "gap": "Narrative adoption analysis does not provide contract-address checks, permissions diagrams or lifecycle failure tests.",
+        "use": "Macro adoption and market-share assertions not reused."
+      },
+      {
+        "url": "https://financefeeds.com/new-crypto-tokens-to-watch/",
+        "title": "New Crypto Tokens 2026: Monad's $494M, Berachain's $3.1B",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 341 extracted lines; Monad, Berachain, modular infrastructure and Sui sections read.",
+        "headingsObserved": ["Berachain: Proof of Liquidity and $3.1 Billion in Pre-Deposits", "Celestia and Ondo Finance: Modular Scaling and Tokenised Treasuries", "Sui: Consumer-Grade Speed With $473 Million in TVL"],
+        "coverage": "Token launches, fundraising, market metrics and architectural narratives.",
+        "gap": "Token and protocol selections mix roles. Berachain BGT-centered description differs from the current PoL overview opened in primary docs; do not carry it forward as current architecture.",
+        "use": "No financial or performance figures adopted; new primary verification performed."
+      },
+      {
+        "url": "https://naut.so/articles/layer-1-blockchains-list-128-chains-on-naut",
+        "title": "Layer 1 blockchains list: 127 chains, 120 with a token",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 333 extracted lines; inclusion method and limitations/FAQ/source discussion read.",
+        "headingsObserved": ["How many Layer 1 blockchains have a live token?", "Which Layer 1 blockchains hold the most value locked?", "Sources"],
+        "coverage": "Database-based L1 inventory, token flags, classification method and incomplete value-locked coverage.",
+        "gap": "Presence in a database and live token status are not mainnet or workflow readiness evidence.",
+        "use": "No chain counts, token flags or value rankings reused."
+      },
+      {
+        "url": "https://alearesearch.io/reports/benchmark/monad-q3-2026",
+        "title": "Monad: Q3 2026",
+        "checkedDate": "2026-12-08",
+        "access": "Readable HTML, 751 extracted lines; technical architecture and validator/fee discussion in first 90 lines read.",
+        "headingsObserved": ["Key Takeaways", "Who Pays and Who Earns on Monad", "The network", "What a block costs", "Staking and validators"],
+        "coverage": "Detailed quarterly network economics, architecture, fee behavior, lending activity and validator/delegation concentration analysis.",
+        "gap": "A deep single-chain benchmark still does not replace buyer-specific custody, migration, failover and exit tests.",
+        "use": "No financial valuation, stake concentration figures, performance numbers or unverified integrations carried into article."
+      },
+      {
+        "url": "https://dapps.alchemy.com/dapps/best/layer-1-blockchains-l1s",
+        "title": "Layer 1 blockchains (L1s)",
+        "checkedDate": "2026-12-08",
+        "access": "Limited extraction: collection heading, count, methodology and marketing shell readable; actual chain cards were not returned in full. Not counted among ten substantive reads.",
+        "headingsObserved": ["List of Layer 1 blockchains (L1s)", "Related collections"],
+        "coverage": "Directory collection and listing methodology.",
+        "gap": "No reliable full-card comparison from this extraction."
+      },
+      {
+        "url": "https://quantmatter.com/best-layer-1-protocol-platforms/",
+        "title": "18 Best Layer 1 Protocol Platforms to Know in 2026 - Quant Matter",
+        "checkedDate": "2026-12-08",
+        "access": "Open returned Internal Error. Search snippet only; not a substantive read.",
+        "headingsObserved": [],
+        "coverage": "Snippet suggests a broad established/emerging L1 list with an AI-oriented candidate.",
+        "gap": "Body and method unavailable; no factual claims adopted."
+      },
+      {
+        "url": "https://cryptocoinshow.com/learn/what-is-a-layer-1-blockchain/",
+        "title": "What Is a Layer 1 Blockchain? The Major L1s Compared (2026)",
+        "checkedDate": "2026-12-08",
+        "access": "Open returned Internal Error. Search snippet only; not a substantive read.",
+        "headingsObserved": [],
+        "coverage": "Snippet suggests L1 definitions, trade-offs and a numbers comparison.",
+        "gap": "Body unavailable; no factual claims adopted."
+      },
+      {
+        "url": "https://cryptocompassnews.com/ratings/top-appchains-by-tvl/",
+        "title": "Top App-chains — July 2026",
+        "checkedDate": "2026-12-08",
+        "access": "Open returned Internal Error. Search snippet only; not a substantive read.",
+        "headingsObserved": [],
+        "coverage": "Snippet proposes an appchain ranking with several different network categories.",
+        "gap": "Classification and underlying data could not be inspected; not used."
+      }
+    ]
+  },
+  "primaryVerification": [
+    {
+      "network": "Sui",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.sui.io/develop/sui-architecture", "title": "Sui Architecture", "evidence": "Delegated-proof-of-stake L1, object model, Move and upgrade documentation."},
+        {"url": "https://docs.sui.io/develop/sui-architecture/networks", "title": "Networks", "evidence": "Production Mainnet distinguished from staging Testnet and unstable Devnet; persistence differs."},
+        {"url": "https://docs.sui.io/develop/sui-architecture/consensus", "title": "Consensus", "evidence": "Stake-based voting and quorum acknowledgments/checkpoints; current transaction path described."}
+      ],
+      "status": "Production mainnet documented; not an uptime claim.",
+      "articleLocations": ["Comparison table", "Sui section", "Workflow fit table"],
+      "boundary": "Shared-object contention is a test recommendation, not a measured bottleneck claim for a named application. No TPS or current validator count asserted.",
+      "gaps": ["No current stake distribution measurement", "No independent workload test", "Package authority must be checked per application"]
+    },
+    {
+      "network": "Aptos",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://aptos.dev/network/nodes/networks", "title": "Aptos Networks", "evidence": "Mainnet explicitly production with real assets; Testnet and Devnet separate; page updated October 27, 2026."},
+        {"url": "https://aptos.dev/network/blockchain/execution", "title": "Execution", "evidence": "Move, Block-STM speculative parallel execution and conflict re-execution; supermajority commit."}
+      ],
+      "status": "Production mainnet documented.",
+      "articleLocations": ["Comparison table", "Aptos section"],
+      "boundary": "SDK/REST/indexer tools visible in primary docs. Recovery and reconciliation are proposed acceptance tests, not tests performed.",
+      "gaps": ["No application-specific module-upgrade review", "No provider support contract verification"]
+    },
+    {
+      "network": "Sei",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.sei.io/", "title": "Home", "evidence": "Parallel EVM and staged Giga upgrade introduction."},
+        {"url": "https://docs.sei.io/giga", "title": "What Is Sei Giga?", "evidence": "December 2026 status: executor and storage stages on mainnet; Autobahn not active on mainnet, runs on separate early Giga testnet."},
+        {"url": "https://docs.sei.io/learn/sip-03-migration", "title": "SIP-03 Migration Guide", "evidence": "Both IBC directions disabled; Proposal 121 July 31, 2026; affected vouchers remain internally transferable without the original redemption route; new CosmWasm uploads and instantiations blocked."}
+      ],
+      "status": "Mainnet live; full Giga consensus rollout must not be described as mainnet-active.",
+      "articleLocations": ["Comparison table", "Sei section", "FAQ 3", "FAQ 8"],
+      "boundary": "Migration guide contains mixed future and completed language for different stages. Article avoids declaring all SIP-03 interfaces shut down on one inferred date.",
+      "gaps": ["No transaction-level verification of every affected voucher", "No guarantee that a remaining DEX market can absorb an exit", "Feature state should be refreshed before production integration"]
+    },
+    {
+      "network": "Monad",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.monad.xyz/", "title": "Introduction", "evidence": "Public mainnet launched November 24, 2025; EVM bytecode and RPC compatibility; MonadBFT, asynchronous and parallel execution, MonadDb."},
+        {"url": "https://docs.monad.xyz/developer-essentials/network-information", "title": "Network Information - Mainnet", "evidence": "Mainnet connection page and separate testnet navigation."}
+      ],
+      "status": "Public mainnet; stale upcoming/testnet-only framing rejected.",
+      "articleLocations": ["Comparison table", "Monad section", "FAQ 2"],
+      "accessLimit": "Several dynamic network table values blank in extraction. No chain ID or endpoint copied from those empty cells.",
+      "gaps": ["No current validator ownership audit", "No claim that all Ethereum gas/RPC behavior is identical"]
+    },
+    {
+      "network": "Berachain",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.berachain.com/general/introduction/connect-to-berachain", "title": "Connect to Berachain", "evidence": "Mainnet and Bepolia testnet configuration; EVM wallets supported."},
+        {"url": "https://docs.berachain.com/general/proof-of-liquidity/overview", "title": "Proof-of-Liquidity Overview", "evidence": "BERA stake secures validators; current overview routes WBERA emissions through reward vaults and allocation mechanisms."}
+      ],
+      "status": "Mainnet and separate Bepolia testnet documented.",
+      "articleLocations": ["Comparison table", "Berachain section"],
+      "boundary": "Avoids repeating older BGT-focused competitor descriptions as current protocol design. No emission rates or yield promises.",
+      "gaps": ["Exact live vault permissions and implementation contracts require project-level review", "No independent incentive durability forecast"]
+    },
+    {
+      "network": "Sonic",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.soniclabs.com/sonic/build-on-sonic/getting-started", "title": "Getting Started", "evidence": "Distinct production mainnet and testnet, mainnet chain identity and rate-limited public RPC."},
+        {"url": "https://docs.soniclabs.com/technology/consensus", "title": "Consensus", "evidence": "Proof-of-stake, DAG-based asynchronous BFT."},
+        {"url": "https://docs.soniclabs.com/sonic/node-deployment/validator-node", "title": "Validator Node", "evidence": "Validator registration and signing operations; validators differ from archive nodes."}
+      ],
+      "status": "Production mainnet documented.",
+      "articleLocations": ["Comparison table", "Sonic section"],
+      "boundary": "Search-indexed validator parameter figures differed from opened current text; no numeric stake, rewards or validator-size figures used.",
+      "gaps": ["Gateway overview guessed URL failed", "Gateway control and withdrawal details not asserted", "No archive service SLA checked"]
+    },
+    {
+      "network": "Plasma",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.plasma.org/docs/guides/network-configuration/mainnet-details", "title": "Mainnet Details", "evidence": "Public Mainnet Beta, chain ID 9745, PlasmaBFT, EVM, XPL live fee token; other fee tokens described as forthcoming."},
+        {"url": "https://www.plasma.org/llms-full.txt", "title": "Plasma Docs - Build stablecoin applications on Plasma", "evidence": "Full primary docs include Reth execution and staged validator admission; permissionless participation described as future progression."}
+      ],
+      "status": "Public Mainnet Beta, retaining source terminology.",
+      "articleLocations": ["Comparison table", "Plasma section", "FAQ 7"],
+      "boundary": "Docs mix current and planned payment features. Uses narrow network-configuration evidence and asks buyers to establish the exact subsidy method. Does not claim universal free transfers, Bitcoin settlement or open validator admission.",
+      "gaps": ["Current admitted validator roster not independently enumerated", "No proof that promised fee-token features are deployed", "Payment products and chain permissions not conflated"]
+    },
+    {
+      "network": "Canton",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.canton.network/overview/understand/what-is-canton", "title": "What is Canton Network?", "evidence": "Public L1, Daml, selective disclosure, synchronizers rather than universal state replication."},
+        {"url": "https://docs.canton.network/overview/learn/trust-model", "title": "Trust Model Overview", "evidence": "Separate trust domains: own validator, counterparties, synchronizer, application and governance."},
+        {"url": "https://docs.canton.network/overview/learn/validator-architecture", "title": "Validator Architecture", "evidence": "Participant hosting, Ledger API, database persistence and Global Synchronizer onboarding process."},
+        {"url": "https://www.canton.network/canton-network-press-releases/the-canton-networks-global-synchronizer-and-canton-coin-go-live?hs_amp=true", "title": "The Canton Network's Global Synchronizer and Canton Coin Go Live", "evidence": "July 1, 2024 go-live announcement for public synchronization infrastructure."}
+      ],
+      "status": "Live Global Synchronizer; not merely an upcoming pilot.",
+      "articleLocations": ["Comparison table", "Canton section", "FAQ 6"],
+      "boundary": "Historical release uses public-permissioned phrasing; current docs call it public L1. Article explains permissions at application/party/validator/synchronizer level instead of making a blanket admission claim. June operational timing in older papers and July public announcement are not collapsed into an exact genesis date.",
+      "gaps": ["Current validator onboarding eligibility not established from shell-only old Splice pages", "No claim all applications interoperate automatically", "No institutional partnership implies buyer admission"]
+    },
+    {
+      "network": "Avalanche L1s",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://build.avax.network/docs/avalanche-l1s", "title": "Avalanche L1s", "evidence": "Sovereign membership, execution and security; validators synchronize P-Chain but since Etna need not validate Primary Network; configurable VM and messaging."}
+      ],
+      "status": "Production infrastructure model, not one uniform chain or one network-wide launch status.",
+      "articleLocations": ["Scope", "Comparison table", "Avalanche section", "FAQ 5"],
+      "boundary": "No claim that all L1s inherit full Avalanche security. Deployment-specific status must be evidenced for the actual L1 under review.",
+      "gaps": ["No named custom L1 independently certified as live", "No exact validator control map or upgrade keys examined", "Official network/l1s discovery URL failed"]
+    },
+    {
+      "network": "MegaETH",
+      "checkedDate": "2026-12-08",
+      "sources": [
+        {"url": "https://docs.megaeth.com/user-guide/get-started.md", "title": "Get Started", "evidence": "Separate mainnet and testnet use paths, mainnet bridge instructions and live-app discovery."},
+        {"url": "https://docs.megaeth.com/user-guide/connect", "title": "Connect to MegaETH", "evidence": "Mainnet/testnet configuration sections; dynamic parameter variables not resolved in extracted text."},
+        {"url": "https://docs.megaeth.com/architecture.md", "title": "Architecture", "evidence": "Ethereum L2, OP Stack, sequencer, EigenDA and Ethereum dispute-resolution settlement path; distinct replica/full node roles."}
+      ],
+      "status": "Mainnet and testnet documented; launch date not asserted.",
+      "articleLocations": ["Comparison table", "MegaETH section", "FAQ 4"],
+      "boundary": "Source describes Kailua proof architecture, but deployed proof contracts, upgrade controls and exit implementation were not inspected. Article requests those proofs rather than certifying them or assigning a decentralization stage.",
+      "gaps": ["No direct mainnet endpoint probe", "No resolved chain ID copied", "No settlement latency guarantee", "No claim Ethereum stores all transaction data"]
+    }
+  ],
+  "accessLimitLog": [
+    {"url": "https://docs.soniclabs.com/sonic/build-on-sonic/network-info", "result": "Internal Error; recovered through actual Getting Started page."},
+    {"url": "https://docs.soniclabs.com/sonic-gateway/overview", "result": "Internal Error; no gateway-specific safety claims made."},
+    {"url": "https://docs.digitalasset.com/integrate/devnet/integrating-with-canton-network/index.html", "result": "Search result readable but open failed; current docs.canton.network pages used instead."},
+    {"url": "https://docs.sync.global/validator_operator/validator_onboarding.html", "result": "Returned generic API index, not requested onboarding body."},
+    {"url": "https://docs.dev.sync.global/validator_operator/validator_onboarding.html", "result": "Returned generic API index; not current onboarding evidence."},
+    {"url": "https://www.canton.network/hubfs/Canton%20Network%20Files/whitepapers/The%20Case%20for%20Canton.pdf", "result": "Search snippet available; PDF open failed. Current HTML docs used for architecture."},
+    {"url": "https://www.plasma.org/docs/llms.txt", "result": "Internal Error; website llms index led to readable full documentation export."},
+    {"url": "https://www.plasma.org/docs/get-started/chain-basics/network-information", "result": "Internal Error; actual Mainnet Details page located through documentation export."},
+    {"url": "https://docs.plasma.org/docs/plasma-chain/introduction/consensus", "result": "Internal Error; primary export identifies different architecture path. Export read, no claims of reading this failed page."},
+    {"url": "https://docs.megaeth.com/user-guide/connect.md", "result": "Internal Error for .md URL; extensionless page readable but dynamic configuration variables remain unresolved."},
+    {"url": "https://build.avax.network/network/l1s", "result": "Internal Error; Builder Hub L1 architecture remains readable."}
+  ],
+  "localPatternAndLinkReview": {
+    "readFiles": [
+      "content/blog/what-blockchain-should-i-use-for-tokenization.md",
+      "content/blog/top-tokenization-companies-2026.md",
+      "content/blog/canton-vs-polymesh-vs-provenance-institutional-rwa-blockchains.md",
+      "scripts/build-blog.mjs",
+      "lib/chainEcosystem.ts",
+      "app/blockchain-projects/[chain]/page.tsx",
+      "app/ecosystem/[chain]/page.tsx"
+    ],
+    "frontmatter": "Flat quoted-string fields and faq1q/faq1a pattern preserved. sourceReferences uses the current parser's pipe-delimited string convention. Source references would not parse correctly as a multiline YAML sequence in this generator.",
+    "verifiedChainSlugs": ["sui", "aptos", "sei", "monad", "berachain", "canton-network", "avalanche"],
+    "routeEvidence": "lib/chainEcosystem.ts declares these slugs. app/blockchain-projects/[chain]/page.tsx re-exports the ecosystem route; that route imports getChainEcosystem. No fabricated Sonic, Plasma or MegaETH local chain pages added.",
+    "verifiedArticlePaths": [
+      "/blog/what-blockchain-should-i-use-for-tokenization",
+      "/blog/canton-vs-polymesh-vs-provenance-institutional-rwa-blockchains",
+      "/blog/smart-contract-audit-security-requirements"
+    ],
+    "ctaEvidence": "submit-requirement pattern observed in existing blog CTA fields; used with contextual article topic.",
+    "limitations": "Local route/source verification only. No build, browser preview, deployment inspection or live FluidRWA HTTP checks performed."
+  },
+  "originalAdditions": [
+    "Ten-way comparison separates execution, settlement, permission boundaries and tooling questions rather than scoring token metrics.",
+    "Dated status scope distinguishes a production environment from uptime and per-feature readiness.",
+    "Sei migration and Giga component boundaries prevent stale Cosmos/IBC or full-upgrade assumptions.",
+    "Plasma fee-token and validator-stage caveats prevent free-transaction and open-validator overclaims.",
+    "Canton separates party-hosting, data visibility, authorization and synchronization trust.",
+    "Avalanche distinguishes a sovereign L1's security from P-Chain dependencies and C-Chain deployments.",
+    "MegaETH acceptance tests distinguish execution receipts from external-DA and Ethereum-settlement dependencies.",
+    "Workflow elimination table, seven-step acceptance checklist and failure-evidence matrix connect network choice to business completion.",
+    "Recovery distinguishes software rollback, compensating application action and exceptional chain governance.",
+    "Nine specific frontmatter FAQs cover current launch status, partial upgrades, permission scope, exits and legal boundaries."
+  ],
+  "finalEditorialChecks": {
+    "bodyTarget": "Approximately 3,000 substantive words, excluding frontmatter; within requested range.",
+    "faqPairs": 9,
+    "readerFlags": "readerFirst, readerImage and imageLocked are quoted true strings.",
+    "image": "Requested thumbnail placeholder only. No artwork generated or production media edited.",
+    "externalLinks": "No external Markdown links in public article body. Exact primary-source URLs are confined to sourceReferences frontmatter and this private audit. No exchange or paid-vendor backlinks included.",
+    "commercialClaims": "No numeric prices, TPS, TVL, developer counts, token speculation, liquidity promise, return promise, licensing promise, ownership promise or legal enforceability promise.",
+    "prose": "Original synthesis. No copied competitor prose, no em dashes, no public search/rank/research-process narration.",
+    "notPerformed": ["Independent benchmarks", "Explorer transaction sampling", "Validator stake census", "Deployed contract/upgrade-key audit", "Legal opinion", "Website build or deployment"]
+  }
+}

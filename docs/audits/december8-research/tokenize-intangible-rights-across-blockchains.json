@@ -1,0 +1,339 @@
+{
+  "assignment": 3,
+  "query": "how to tokenize intangible rights across blockchains",
+  "slug": "tokenize-intangible-rights-across-blockchains",
+  "articleTitle": "How to Tokenize Intangible Rights Across Blockchains",
+  "checkedDate": "2026-12-08",
+  "timezone": "Asia/Kolkata",
+  "articleDateDecision": "New proposed article, not replacement of an existing slug. Original date and reviewedDate are both 2026-12-08. Existing IP, music and cross-chain article dates were not changed.",
+  "scope": {
+    "intent": "Operational design for synchronizing legally defined intangible entitlements across chains without multiplying permission, exclusivity or payment claims.",
+    "publicFile": "tokenize-intangible-rights-across-blockchains.md",
+    "privateFile": "tokenize-intangible-rights-across-blockchains-research.json",
+    "writeBoundary": "/Users/shefalisharma/Documents/FluidRWA/evidence-reviews/bing-december8-drafts/",
+    "productionCheckout": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing",
+    "productionAccess": "Read-only file inspection. No git, build, deployment or authored writes in the deploying checkout.",
+    "actionsNotTaken": ["No website changes", "No wallet or chain transactions", "No purchases", "No authenticated protocol or application tests", "No measured finality or performance tests", "No vendor endorsement"],
+    "assistance": "Research and drafting performed in this task; no claim that parallel assistants or independent reviewers were used."
+  },
+  "searchMethod": {
+    "tool": "web search_query followed by open and targeted section reads",
+    "engineQualification": "The tool did not identify its underlying engine. Folder naming does not establish use of Bing. These are tool-returned results, not observed Google rankings.",
+    "googlePageOneObserved": false,
+    "googleAiOverviewObserved": false,
+    "aiCitationPositionObserved": false,
+    "positionClaims": "None. No result is described as a Google page-one result or AI Overview citation.",
+    "queriesRun": [
+      "how to tokenize intangible rights across blockchains",
+      "intellectual property tokenization cross chain licensing rights synchronization",
+      "site.wipo.int patents FAQ licensing territorial rights assignment",
+      "site.uncitral.un.org MLETR substantive law electronic transferable records control",
+      "site.eips.ethereum.org EIP-5164 message execution replay",
+      "site.docs.layerzero.network OFT debit credit burn lock mint unlock"
+    ],
+    "substantiveAccessibleResultPagesRead": 10,
+    "countDefinition": "Ten distinct accessible substantive result pages or result-linked official PDFs were opened and relevant content read. Includes commercial educational competitors, an academic article, official reports and a standards proposal. It does not mean ten close commercial competitors or ten pages read in full.",
+    "blockedResultPageAttempts": 4,
+    "readLimit": "Relevant sections, not every line of long reports, were read. Search snippets were not treated as successful page reads. No prose was copied into the draft."
+  },
+  "existingContentReview": [
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/can-i-tokenize-intellectual-property-or-patents.md",
+      "title": "Can I Tokenize Intellectual Property or Patents?",
+      "date": "2026-05-26",
+      "coverage": ["Issuance does not itself transfer a patent", "Owner, territory and prior licenses", "Disputed royalty and expired patent examples"],
+      "newArticleBoundary": "Link for introductory IP rights. New guide owns interchain authority, synchronization, remote controls and recovery rather than replacing the basic eligibility question."
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/music-tokenization-guide-royalties-rights.md",
+      "title": "Music Tokenization: A Complete Guide to Royalties, Rights and Digital Ownership (2026)",
+      "date": "2026-09-04",
+      "coverage": ["Music rights map", "Royalty participation versus copyright ownership", "Legal wrapper and waterfall", "Collection and servicing", "Vendor roles"],
+      "newArticleBoundary": "Link for music-specific structures. Royalty discussion here focuses narrowly on non-additive multichain entitlements, record-date transit and global payout identity."
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/chainlink-ccip-vs-layerzero-vs-axelar-cross-chain-messaging.md",
+      "title": "Chainlink CCIP vs LayerZero vs Axelar: Cross-Chain Messaging Compared",
+      "coverage": ["Protocol categories", "Issuer controls", "Route configuration", "Recovery and procurement"],
+      "newArticleBoundary": "Link for infrastructure comparison. Do not reproduce a protocol ranking or imply a protocol establishes legal rights."
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/coinbase-x402-vs-stripe-machine-payments.md",
+      "purpose": "Frontmatter pattern only",
+      "patternsUsed": ["Flat quoted YAML strings", "seoTitle", "reviewedDate and reviewedLabel", "readerFirst and readerImage", "imageLocked", "Pipe-separated sourceReferences", "faq1q/faq1a through numbered FAQ pairs", "Contextual project CTA"]
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/AGENTS.md",
+      "purpose": "Read checkout instructions. No application implementation performed."
+    }
+  ],
+  "resultPageReviews": [
+    {
+      "id": "R01",
+      "url": "https://ercs.ethereum.org/ERCS/erc-8432",
+      "title": "Onchain IP Asset and License Registry",
+      "access": "Opened; 949 extracted lines; overview and scope read",
+      "observedHeadings": ["Abstract", "Motivation", "Relationship to existing approaches", "Overview", "Three records", "Mechanism, not policy", "Agreement verification and discovery", "Cross-registry / cross-chain references", "What this ERC does not do"],
+      "coverage": "Separates asset identity, terms and agreement records. Uses globally scoped references and policy hooks; excludes legal enforcement, royalty distribution and cross-chain verification.",
+      "gapOrLimit": "A registry reference does not authenticate remote state. Proposal text is not evidence of adoption or deployment safety.",
+      "originalAddition": "Receiver state machine, stale activation rejection and separation of informational mirrors from exercising rights."
+    },
+    {
+      "id": "R02",
+      "url": "https://www.blockchain-council.org/digital-assets/how-to-tokenize-a-real-world-asset-step-by-step/",
+      "title": "How to Tokenize a Real-World Asset: Step-by-Step Guide",
+      "access": "Opened; 506 extracted lines; legal, token-standard and infrastructure sections read",
+      "observedHeadings": ["Step 3: Value the Asset and Define Token Economics", "Step 4: Select the Token Standard", "Step 5: Choose the Blockchain and Infrastructure"],
+      "coverage": "Broad issuance lifecycle, issuer structure, asset verification, investor checks, standards, technical review and ongoing management.",
+      "gapOrLimit": "Generic RWA treatment, not a detailed cross-chain licensing control specification. Broad legal and infrastructure claims were not reused as primary evidence.",
+      "originalAddition": "Rights-scope conflict reservations, receiver checks and legal-effective-point versus destination-mint distinction."
+    },
+    {
+      "id": "R03",
+      "url": "https://www.brickken.com/use-cases/intellectual-property-tokenization-guide",
+      "title": "Intellectual property tokenization guide",
+      "access": "Opened; 455 extracted lines; rights, records and workflow sections read",
+      "observedHeadings": ["Separate the right, the deal and the instrument", "What is intellectual property tokenization?", "Which IP rights and financial interests are involved?", "Verify ownership and permissions", "Establish authoritative records", "Test the workflows", "Patent and technology licensing models"],
+      "coverage": "Rights versus instruments, source records, chain of title, royalties, participation constraints and program operations.",
+      "gapOrLimit": "Strong general IP-program coverage in reviewed sections; not an application-level replay, remote sender or in-flight revocation design.",
+      "originalAddition": "Versioned cross-chain transition identity, non-additive mirrors and buyer drills. No vendor figures or marketing claims used."
+    },
+    {
+      "id": "R04",
+      "url": "https://chain.link/education-hub/how-to-tokenize-an-asset",
+      "title": "How to Tokenize an Asset: A Step-by-Step Guide to Asset Tokenization",
+      "access": "Opened; 212 extracted lines; procedural and success-factor sections read",
+      "observedHeadings": ["What Is Asset Tokenization?", "How To Tokenize An Asset", "Select the Asset to Tokenize", "Define Token Type", "Choose the Blockchain You Want to Issue Your Tokens On", "Select a Third-Party Auditor To Verify Off-Chain Assets", "Use Chainlink Proof of Reserve To Help Secure the Minting of the Tokens", "Key Success Factors of Asset Tokenization"],
+      "coverage": "Token selection, chain choice, off-chain verification, mint controls and interoperability, oriented around the publisher's infrastructure.",
+      "gapOrLimit": "Reserve verification does not establish licensing authority or cure title defects. Liquidity and market-size statements not adopted.",
+      "originalAddition": "Separate legal grant authority, operational status and cash evidence rather than treating a single ledger as authoritative for every fact."
+    },
+    {
+      "id": "R05",
+      "url": "https://chain.link/article/ip-tokenization",
+      "title": "IP Tokenization: A Guide to Onchain IP Assets",
+      "access": "Opened; 209 extracted lines; rights categories, risks and interoperability sections read",
+      "observedHeadings": ["What Is IP Tokenization?", "How IP Tokenization Works", "Types of Tokenizable Intellectual Property", "Patents", "Copyrights", "Trademarks", "Use Cases and Examples", "Benefits of Tokenizing IP", "Challenges and Risks", "Cross-Chain Interoperability"],
+      "coverage": "IP-NFT concept, legal documents, patents and copyrights, royalty data, cross-chain infrastructure and compliance tooling.",
+      "gapOrLimit": "Broad liquidity, automatic payment and rapid transfer language requires qualification. Not evidence that any token automatically conveys title or collects off-chain cash.",
+      "originalAddition": "Explicit permission versus economic-claim distinction and a complete failure-aware operating workflow."
+    },
+    {
+      "id": "R06",
+      "url": "https://www.cambridge.org/core/journals/european-journal-of-risk-regulation/article/legal-structures-of-tokenised-assets/5D3537D89F9AD858339424E1D60D7C43",
+      "title": "Legal Structures of Tokenised Assets",
+      "access": "Opened; 1031 extracted lines; introduction, taxonomy, direct-tokenisation conditions and wrapping discussion read",
+      "observedHeadings": ["II. Direct Tokenisation", "1. Nature of the token", "2. Conditions for direct tokenisation", "a. Issuance in a tokenised form", "b. Asset transferability", "3. Technical composability"],
+      "coverage": "Distinguishes direct, indirect and incomplete tokenization, discusses legal linkage and jurisdictional limits, and explains wrapped representations.",
+      "gapOrLimit": "Analytical taxonomy, not a jurisdiction-specific legal opinion or audited implementation recipe.",
+      "originalAddition": "Translate linkage uncertainty into acceptance gates, document precedence and named recovery responsibility."
+    },
+    {
+      "id": "R07",
+      "url": "https://docs.oasislabs.com/parcel/latest/quickstart/tokenization.html",
+      "title": "Minting and Trading Data-Backed Tokens",
+      "access": "Opened; 148 extracted lines; overview, grant configuration, escrow and transfer sections read",
+      "observedHeadings": ["Overview", "Example", "Tokenize a Data Asset", "Transfer Access by Transferring a Token"],
+      "coverage": "Data-backed token grants, remote NFT mapping, escrow identity and access changes through a bridge adapter. Separates data-token possession from underlying data ownership.",
+      "gapOrLimit": "Product-specific tutorial, including test-network configuration, not proof of current production support or legal transfer. Availability was not tested.",
+      "originalAddition": "Separate portal permission from transferable legal license; impose controlled document disclosure and continuity requirements."
+    },
+    {
+      "id": "R08",
+      "url": "https://www.wipo.int/documents/d/cws/docs-en-blockchain-for-ip-ecosystem-whitepaper.pdf#page=187",
+      "title": "Blockchain technologies and IP ecosystems: A WIPO white paper",
+      "access": "Opened official PDF; 5187 extracted lines; executive overview and licensing-identity scenario read",
+      "observedHeadings": ["Executive summary", "I. Background", "II. Key features and applications of blockchain", "III. Potential applications of blockchain in IP ecosystems"],
+      "coverage": "Potential IP ecosystem applications, governance and regulatory considerations. Annex material illustrates identity and credential-based licensing with trust relationships and participant checks.",
+      "gapOrLimit": "Exploratory white paper and mock-up scenarios, not an operating global WIPO rights blockchain or universal legal-validity determination.",
+      "originalAddition": "Named register responsibilities, verified grantor capacity and operational exception handling."
+    },
+    {
+      "id": "R09",
+      "url": "https://blockchain-observatory.ec.europa.eu/document/download/11182f15-b764-45ec-a921-22ba1f928221_en?filename=EUBOF3-0_Intellectual-Property-Management_Final.pdf#page=9",
+      "title": "Intellectual Property Management",
+      "access": "Opened official-hosted report; 1029 extracted lines; contents and entitlement-model sections read",
+      "observedHeadings": ["Chapter 1: Use Cases for Intellectual Property (IP)", "Industrial Property Rights", "Tokenised Vs Non-tokenised Intellectual Property Representations", "IPR Enforcement", "Chapter 2: Impact of NFTs on IPR", "Chapter 3: Standards"],
+      "coverage": "Distinguishes entitlement registration, monetisation and remuneration and surveys enforcement, NFT copyright issues and standards.",
+      "gapOrLimit": "Author report explicitly disclaims representing European Commission opinion. Its categorization of remuneration tokens was not generalized into a universal securities-law claim.",
+      "originalAddition": "Separate legal-right synchronization from royalty cash settlement and distinguish a record from an independently usable entitlement."
+    },
+    {
+      "id": "R10",
+      "url": "https://www.imf.org/-/media/files/publications/wp/2023/english/wpiea2023151-print-pdf.pdf",
+      "title": "Digital Tokens: A Legal Perspective",
+      "access": "Official PDF opened after HTML access failed; 67 pages and 2634 extracted lines; contents and transfer-law discussion around PDF page 32 read",
+      "observedHeadings": ["The Token Revolution", "Commercial Instruments and Tokens", "Token Taxonomies", "An Inventory of Legal Issues", "Tokens and Securities Law", "Applicable regime for the transfer of tokens", "The connection of tokens to off-line assets or services"],
+      "coverage": "Commercial-instrument analogy, token control, linkage and transfer formalities. Explains why control of keys and ownership should not simply be equated.",
+      "gapOrLimit": "Working paper expresses author views, not necessarily IMF policy. Historical examples are not current legal advice.",
+      "originalAddition": "Transfer-pending versus legally effective states, counsel review of formalities and a concrete consent-gated affiliate transfer."
+    }
+  ],
+  "primaryClaimVerification": [
+    {
+      "claimId": "P01",
+      "claim": "Assignment and licensing are different; licensing may preserve grantor ownership and formal requirements vary.",
+      "source": "WIPO IP Assignment and Licensing",
+      "url": "https://www.wipo.int/en/web/business/assignment-licensing",
+      "access": "Opened; 60 extracted lines",
+      "evidenceLocator": "Lines 5-23, assignment and licensing sections",
+      "evidenceParaphrase": "Distinguishes ownership transfer from permission to use and notes country-specific formalities.",
+      "articleUse": "First rights-model section and FAQ 1",
+      "limit": "No conclusion about a particular contract, jurisdiction or electronic signature."
+    },
+    {
+      "claimId": "P02",
+      "claim": "Patent protection is territorial; a license specifies use, territory and time.",
+      "source": "WIPO Frequently Asked Questions: Patents",
+      "url": "https://www.wipo.int/en/web/patents/faq_patents",
+      "access": "Opened; 243 extracted lines",
+      "evidenceLocator": "Lines 29-40, territorial validity and licensing questions",
+      "evidenceParaphrase": "Protection applies within the relevant granting country or region; use permission is contractually scoped.",
+      "articleUse": "Chain-of-title and territory discussion",
+      "limit": "Not extended into a statement that all IP categories have identical territorial or registration rules."
+    },
+    {
+      "claimId": "P03",
+      "claim": "ERC-721 is a token ownership and transfer interface, not a universal IP assignment mechanism.",
+      "source": "ERC-721 and ERC-5218",
+      "urls": ["https://eips.ethereum.org/EIPS/eip-721", "https://ercs.ethereum.org/ERCS/erc-5218"],
+      "access": "Both opened",
+      "evidenceLocator": "ERC-721 abstract and interface; ERC-5218 motivation lines 9-10",
+      "evidenceParaphrase": "Token transfer functionality is distinct from the legal linkage to a creative work.",
+      "articleUse": "Direct answer, mirror distinction and FAQ 1",
+      "limit": "Does not exclude a properly established legal linkage under applicable law."
+    },
+    {
+      "claimId": "P04",
+      "claim": "ERC-5218 provides license creation, transfer, revocation and activity functions but leaves legal details outside its API.",
+      "source": "NFT Rights Management",
+      "url": "https://ercs.ethereum.org/ERCS/erc-5218",
+      "access": "Opened; 209 extracted lines; abstract and license interface read",
+      "evidenceLocator": "Lines 7-10 and 24-46, 104-130",
+      "evidenceParaphrase": "License activity and parent relationships may affect revocation; legal conditions remain separately defined.",
+      "articleUse": "Revocation and dependent permissions",
+      "limit": "No claim of Final status, adoption rate or automatic legal effectiveness."
+    },
+    {
+      "claimId": "P05",
+      "claim": "ERC-8432's scoped identifiers do not provide remote-state verification or legal enforcement.",
+      "source": "Onchain IP Asset and License Registry proposal",
+      "url": "https://ercs.ethereum.org/ERCS/erc-8432",
+      "access": "Opened; overview and explicit exclusions read",
+      "evidenceLocator": "Cross-registry / cross-chain references; What this ERC does not do; lines 29-38 distinguish administration from title",
+      "evidenceParaphrase": "Global naming supports resolution, but the core omits cross-chain verification and legal enforcement.",
+      "articleUse": "Authoritative-register discussion",
+      "limit": "Identified as a proposal, not described as mature, Final or widely adopted."
+    },
+    {
+      "claimId": "P06",
+      "claim": "ERC-5164 requires unique message identity and no successful duplicate execution but does not guarantee ordering.",
+      "source": "ERC-5164 Cross-Chain Execution",
+      "url": "https://eips.ethereum.org/EIPS/eip-5164",
+      "access": "Opened; 216 extracted lines",
+      "evidenceLocator": "MessageDispatcher, MessageExecutor, Execution and Security Considerations",
+      "evidenceParaphrase": "Transport implementation matters; the receiver can inspect origin information; ordering needs a separate application decision.",
+      "articleUse": "Receiving-application checks",
+      "limit": "Page displays Last Call, not Final. Proposed business-transition deduplication and governance epochs are editorial design recommendations, not assertions that every ERC-5164 implementation supplies them."
+    },
+    {
+      "claimId": "P07",
+      "claim": "OFT implements source debit and destination credit through burn/lock and mint/unlock patterns.",
+      "source": "LayerZero OFT Technical Reference",
+      "url": "https://docs.layerzero.network/v2/concepts/technical-reference/oft-reference",
+      "access": "Opened; 221 extracted lines; channel configuration and operation read",
+      "evidenceLocator": "Lines 94-114",
+      "evidenceParaphrase": "Directional channels connect paired deployments; source debit precedes message-based destination credit.",
+      "articleUse": "Cross-chain pattern selection",
+      "limit": "Mechanism documented by its publisher, not independently audited here. No extension to all NFTs, legal grants or every chain pair. Vendor is plain text in public copy; URL is in sourceReferences only."
+    },
+    {
+      "claimId": "P08",
+      "claim": "CCTP is not a universal transport for arbitrary rights tokens; current docs include USDC and extensions for EURC and registered third-party assets.",
+      "source": "Circle Cross-Chain Transfer Protocol documentation",
+      "url": "https://developers.circle.com/cctp",
+      "access": "Opened; 125 extracted lines",
+      "evidenceLocator": "Lines 21-33",
+      "evidenceParaphrase": "Native USDC burn-and-mint with non-USDC extensions for specifically supported or registered assets.",
+      "articleUse": "Pattern selection and FAQ 6",
+      "limit": "Registration process and arbitrary rights-token suitability not verified. No claim that an example token qualifies. Do not simplify the December 8 reading to USDC-only."
+    },
+    {
+      "claimId": "P09",
+      "claim": "ERC-2981 supplies NFT resale royalty information rather than collecting underlying license income.",
+      "source": "ERC-2981 NFT Royalty Standard",
+      "url": "https://eips.ethereum.org/EIPS/eip-2981",
+      "access": "Opened; 176 extracted lines; abstract and motivation read",
+      "evidenceLocator": "Lines 29-38 and Optional royalty payments",
+      "evidenceParaphrase": "royaltyInfo returns recipient and amount information; payment execution is separate and voluntary within this interface.",
+      "articleUse": "Royalty reconciliation and FAQ 5",
+      "limit": "Does not claim all marketplace or legal royalty obligations are voluntary; distinguishes the standard's mechanics."
+    },
+    {
+      "claimId": "P10",
+      "claim": "MLETR concerns electronic equivalents of transferable documents and instruments and does not replace substantive law.",
+      "source": "UNCITRAL Model Law on Electronic Transferable Records (2017)",
+      "url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_transferable_records",
+      "access": "Official source text returned substantively in search result, including Purpose, Key provisions and substantive-law qualification. Direct page opens and official PDF opens failed repeatedly.",
+      "evidenceLocator": "Official search-result body: Purpose and Key provisions; official PDF search extract Article 1",
+      "evidenceParaphrase": "Applies to a defined document/instrument class; reliable identification, control and integrity are relevant; substantive law remains unaffected.",
+      "articleUse": "Brief scope limitation and FAQ 9",
+      "limit": "Not counted among ten successfully opened pages. National enactment and applicability to any proposed IP license remain unverified. Direct-page read was not claimed."
+    }
+  ],
+  "accessLimits": [
+    {"url": "https://helpdesk.otonomos.com/docs/how-to-tokenize-an-asset", "titleFromSearch": "How to Tokenize an Asset: A Step-by-Step Guide", "result": "Open returned Internal Error / not accessible", "handling": "Not counted as read; snippet-level legal assertions not reused."},
+    {"url": "https://digitalsilkroute.com/blog/how-to-tokenize-an-asset", "titleFromSearch": "How to Tokenize an Asset: A Technical Walkthrough", "result": "Open returned Internal Error / not accessible", "handling": "Not counted as read or primary evidence."},
+    {"url": "https://www.tandfonline.com/doi/full/10.1080/17530350.2025.2589818", "titleFromSearch": "Interrogating the ORA framework: implications of tokenized licensing in the cultural economy", "result": "Open returned Internal Error / not accessible", "handling": "No claim that full text or its headings were read."},
+    {"url": "https://www.elibrary.imf.org/view/journals/001/2023/151/article-A001-en.xml", "titleFromSearch": "Digital Tokens: A Legal Perspective", "result": "HTML open failed", "handling": "Read official IMF PDF instead, counted once."},
+    {"url": "https://uncitral.un.org/en/texts/ecommerce/modellaw/electronic_transferable_records", "result": "Repeated direct opens failed, including trailing slash", "handling": "Official search-returned substantive text used only for narrow scope qualification."},
+    {"url": "https://uncitral.un.org/sites/default/files/media-documents/uncitral/en/mletr_ebook_e.pdf", "result": "Open failed", "handling": "Search extract available; no full PDF read claimed."},
+    {"url": "https://uncitral.un.org/sites/uncitral.un.org/files/media-documents/uncitral/en/mletr_ebook_e.pdf", "result": "Alternative official-path open failed", "handling": "No reliance beyond official search-returned scope information."},
+    {"url": "https://docs.cdp.coinbase.com/cctp/docs/welcome", "result": "Open failed", "handling": "Replaced with Circle's official CCTP page."},
+    {"url": "https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/finality/", "result": "Open failed", "handling": "No universal confirmation count or chain-specific finality claim in draft; finality treatment is a proposed buyer control."},
+    {"url": "https://docs.chain.link/ccip/concepts/best-practices/evm", "result": "Opened with zero readable lines", "handling": "Not evidence for protocol-specific security guarantees; generic origin checks are recommendations supported by ERC-5164's origin context."}
+  ],
+  "originalEditorialContributions": [
+    {"addition": "Cross-chain rights matrix", "purpose": "Bind scope, grant authority, expiry, identity, economics, administration and representations in one procurement artifact.", "status": "Original operating recommendation, not a mandatory standard."},
+    {"addition": "Separate mirror and exercise roles", "purpose": "Avoid interpreting informational tokens as additional usage or royalty claims.", "status": "Design distinction, subject to the governing documents."},
+    {"addition": "Pending-state workflow and business-transition identity", "purpose": "Cover delivery delays and replacement messages without assuming atomic legal transfer.", "status": "Proposed conservative design, not a measured implementation."},
+    {"addition": "Fictional Harbor Design / Northstar Packaging workflow", "purpose": "Show a consent-gated license using an administrative token and restricted portal permission, with dispute and closure stages.", "status": "Entirely hypothetical; no project, transaction or legal-validity result represented as real."},
+    {"addition": "Global royalty claim and distribution identity", "purpose": "Prevent mirrored balances or transfers around a record date from producing duplicate payments.", "status": "Accounting recommendation; no royalty amount or return forecast."},
+    {"addition": "Failure-drill and buyer acceptance tables", "purpose": "Translate replay, stale activation, pending burn, lock finality, conflicting exclusivity, remote admin change and cash uncertainty into evidence requests.", "status": "Exercises to perform, not tests already completed."}
+  ],
+  "unresolvedGaps": [
+    "No jurisdiction or actual rights portfolio supplied. Chain of title, assignment formalities, licensing validity, tax and offering classification require project-specific professional review.",
+    "No actual chain pair, message route, contract addresses, verifier configuration or admin key inventory supplied. Compatibility and safety are unverified.",
+    "No universal registry prevents all legal double grants, including undisclosed off-chain or external-platform grants. Controls reduce a defined system's duplication risk, not all external fraud.",
+    "Register authority is a contract/governance choice subject to mandatory law, not established merely by calling a register canonical.",
+    "UNCITRAL official page and PDF could not be directly opened. Only official search-returned text supports the narrow MLETR scope statement.",
+    "ERC-8432 and ERC-5218 are discussed as proposal/interface material, not production adoption or conformance certification.",
+    "CCTP documentation now mentions registered third-party assets; no registration or support check was performed for a rights token.",
+    "No independent audits, authenticated APIs, live transfer recovery or royalty statement reconciliation were performed.",
+    "Privacy recommendations are data-minimization controls, not a claim of compliance with any particular data-protection law.",
+    "Artwork remains a requested placeholder to be produced by the parent workflow."
+  ],
+  "publicationChecks": {
+    "completedValidation": {
+      "json": "jq empty succeeded",
+      "yaml": "Ruby YAML.safe_load succeeded",
+      "bodyWordCount": 3027,
+      "faqPairsPresent": 9,
+      "quotedFlagsVerified": "All three flags parsed as String values equal to true",
+      "emDashCheck": "No em dash characters found",
+      "externalBodyLinkScan": "Six Markdown external links, all WIPO or Ethereum standards pages",
+      "productionBuild": "Not run, as explicitly prohibited"
+    },
+    "frontmatterFormat": "Existing flat YAML with quoted scalar values, numbered faqNq/faqNa pairs and pipe-separated sourceReferences.",
+    "faqPairs": 9,
+    "faqRendering": "No duplicate FAQ section in body; publishing generator is expected to render visible/schema FAQs from YAML.",
+    "imagePlaceholder": "/assets/blog-thumbnails/tokenize-intangible-rights-across-blockchains.webp",
+    "imageAltPrefix": "FluidRWA: How to Tokenize Intangible Rights Across Blockchains.",
+    "readerFlags": "readerFirst, readerImage and imageLocked are quoted true strings.",
+    "commercialLinks": "Commercial publisher and provider URLs appear only in this private audit and sourceReferences. Body provider references are plain text.",
+    "publicExternalLinks": "Limited to WIPO and EIP/ERC standards pages.",
+    "internalLinks": ["/blog/can-i-tokenize-intellectual-property-or-patents", "/blog/music-tokenization-guide-royalties-rights", "/blog/chainlink-ccip-vs-layerzero-vs-axelar-cross-chain-messaging", "/tokenization-readiness-assessment-tool", "/submit-requirement?source=blog-shortlist&topic=cross-chain-rights&article=tokenize-intangible-rights-across-blockchains"],
+    "excludedPublicContent": ["No competitor ranking notes", "No internal research narration", "No em dashes", "No numeric vendor prices", "No fabricated statistics", "No promised liquidity, investment returns or automatic legal rights", "No assertion that token issuance grants regulatory licenses"],
+    "verificationBoundary": "Source reading and editorial checks only. No production build or generator execution because checkout is deploying."
+  }
+}

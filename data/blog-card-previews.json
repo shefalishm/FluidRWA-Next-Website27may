@@ -1,14 +1,44 @@
 {
-"common-room-vs-usergems-vs-unify-buying-signals": {"src":"/assets/blog-thumbnails/common-room-usergems-unify-buying-signals.webp","alt":"FluidRWA: Common Room vs UserGems vs Unify: Which Buying Signals Should Your Sales Team Act On? Cobalt, teal and yellow glass receivers combine calendar, company and contact signals through a lens toward a selected account card."},
-"retell-vs-vapi-vs-bland-ai-lead-qualification": {"src":"/assets/blog-thumbnails/retell-vapi-bland-voice-agents.webp","alt":"FluidRWA: Retell AI vs Vapi vs Bland AI: Voice Agents for Lead Qualification and Appointment Booking. A cobalt glass telephone and microphone route a teal audio ribbon through a yellow switch toward a human operator or calendar beside a metallic pause lever."},
-"erc-3643-vs-erc-1400-vs-erc-20-restricted-assets": {"src":"/assets/blog-thumbnails/erc3643-erc1400-erc20-restricted-assets.webp","alt":"FluidRWA: ERC-3643 vs ERC-1400 vs ERC-20: Choosing a Token Standard for Restricted Assets. Glass token tiles approach an open cobalt gate, partitioned lanes and a yellow identity-card checkpoint, with an unmatched tile on a side tray."},
-"stablecoin-wrong-network-recovery-business-guide": {"src":"/assets/blog-thumbnails/stablecoin-wrong-network-recovery.webp","alt":"FluidRWA: Stablecoin Sent to the Wrong Network: What Businesses Can Recover and What They Cannot. A glass payment token and teal wallet sit on disconnected tracks while a magnifying lens, yellow safety stop and evidence folder frame the gap."},
-"tokenized-fund-nav-vs-market-price": {"src":"/assets/blog-thumbnails/tokenized-fund-nav-market-price.webp","alt":"FluidRWA: Tokenized Fund NAV vs Market Price: What Investors Actually Pay and Receive. A glass balance compares fund-share tiles with a market quote beside a valuation clock and cash tray."},
-"clay-vs-fullenrich-vs-prospeo-lead-enrichment": {"src":"/assets/blog-thumbnails/clay-fullenrich-prospeo-lead-enrichment.webp","alt":"FluidRWA: Clay vs FullEnrich vs Prospeo: B2B Lead Enrichment and Data Quality. Transparent contact cards pass through optical filters toward a cobalt tray while a magnifying lens checks an identity card."},
-"lindy-vs-relevance-ai-vs-gumloop-sales-workflows": {"src":"/assets/blog-thumbnails/lindy-relevance-gumloop-sales-workflows.webp","alt":"FluidRWA: Lindy vs Relevance AI vs Gumloop: AI Sales Workflows, Approvals and CRM Handoffs. Contact cards travel along branching glass rails through a yellow approval lever toward a teal filing tray or cobalt message slot."},
-"aiprise-vs-complycube-vs-ondato-kyb": {"src":"/assets/blog-thumbnails/aiprise-complycube-ondato-kyb.webp","alt":"FluidRWA: AiPrise vs ComplyCube vs Ondato: KYB and Beneficial-Ownership Verification. A glass corporate ownership tree connects company buildings to identity cards while a lens examines a missing link and yellow folder."},
-"usdc-vs-usdt-vs-pyusd-business-payments": {"src":"/assets/blog-thumbnails/usdc-usdt-pyusd-business-payments.webp","alt":"FluidRWA: USDC vs USDT vs PYUSD for Business Payments: Networks, Redemption and Treasury Controls. Three unbranded glass token medallions connect through network adapters to a bank-payment gate beside a detached adapter and lens."},
-"tokenized-fund-redemptions-cutoffs-queues-cash": {"src":"/assets/blog-thumbnails/tokenized-fund-redemptions.webp","alt":"FluidRWA: Tokenized Fund Redemptions: Cut-Offs, Queues and When Investors Receive Cash. Teal fund-share tiles pass a yellow gate toward a wallet or a longer calendar route to a bank counter beside a glass clock."},
+  "common-room-vs-usergems-vs-unify-buying-signals": {
+    "src": "/assets/blog-thumbnails/common-room-usergems-unify-buying-signals.webp",
+    "alt": "FluidRWA: Common Room vs UserGems vs Unify: Which Buying Signals Should Your Sales Team Act On? Cobalt, teal and yellow glass receivers combine calendar, company and contact signals through a lens toward a selected account card."
+  },
+  "retell-vs-vapi-vs-bland-ai-lead-qualification": {
+    "src": "/assets/blog-thumbnails/retell-vapi-bland-voice-agents.webp",
+    "alt": "FluidRWA: Retell AI vs Vapi vs Bland AI: Voice Agents for Lead Qualification and Appointment Booking. A cobalt glass telephone and microphone route a teal audio ribbon through a yellow switch toward a human operator or calendar beside a metallic pause lever."
+  },
+  "erc-3643-vs-erc-1400-vs-erc-20-restricted-assets": {
+    "src": "/assets/blog-thumbnails/erc3643-erc1400-erc20-restricted-assets.webp",
+    "alt": "FluidRWA: ERC-3643 vs ERC-1400 vs ERC-20: Choosing a Token Standard for Restricted Assets. Glass token tiles approach an open cobalt gate, partitioned lanes and a yellow identity-card checkpoint, with an unmatched tile on a side tray."
+  },
+  "stablecoin-wrong-network-recovery-business-guide": {
+    "src": "/assets/blog-thumbnails/stablecoin-wrong-network-recovery.webp",
+    "alt": "FluidRWA: Stablecoin Sent to the Wrong Network: What Businesses Can Recover and What They Cannot. A glass payment token and teal wallet sit on disconnected tracks while a magnifying lens, yellow safety stop and evidence folder frame the gap."
+  },
+  "tokenized-fund-nav-vs-market-price": {
+    "src": "/assets/blog-thumbnails/tokenized-fund-nav-market-price.webp",
+    "alt": "FluidRWA: Tokenized Fund NAV vs Market Price: What Investors Actually Pay and Receive. A glass balance compares fund-share tiles with a market quote beside a valuation clock and cash tray."
+  },
+  "clay-vs-fullenrich-vs-prospeo-lead-enrichment": {
+    "src": "/assets/blog-thumbnails/clay-fullenrich-prospeo-lead-enrichment.webp",
+    "alt": "FluidRWA: Clay vs FullEnrich vs Prospeo: B2B Lead Enrichment and Data Quality. Transparent contact cards pass through optical filters toward a cobalt tray while a magnifying lens checks an identity card."
+  },
+  "lindy-vs-relevance-ai-vs-gumloop-sales-workflows": {
+    "src": "/assets/blog-thumbnails/lindy-relevance-gumloop-sales-workflows.webp",
+    "alt": "FluidRWA: Lindy vs Relevance AI vs Gumloop: AI Sales Workflows, Approvals and CRM Handoffs. Contact cards travel along branching glass rails through a yellow approval lever toward a teal filing tray or cobalt message slot."
+  },
+  "aiprise-vs-complycube-vs-ondato-kyb": {
+    "src": "/assets/blog-thumbnails/aiprise-complycube-ondato-kyb.webp",
+    "alt": "FluidRWA: AiPrise vs ComplyCube vs Ondato: KYB and Beneficial-Ownership Verification. A glass corporate ownership tree connects company buildings to identity cards while a lens examines a missing link and yellow folder."
+  },
+  "usdc-vs-usdt-vs-pyusd-business-payments": {
+    "src": "/assets/blog-thumbnails/usdc-usdt-pyusd-business-payments.webp",
+    "alt": "FluidRWA: USDC vs USDT vs PYUSD for Business Payments: Networks, Redemption and Treasury Controls. Three unbranded glass token medallions connect through network adapters to a bank-payment gate beside a detached adapter and lens."
+  },
+  "tokenized-fund-redemptions-cutoffs-queues-cash": {
+    "src": "/assets/blog-thumbnails/tokenized-fund-redemptions.webp",
+    "alt": "FluidRWA: Tokenized Fund Redemptions: Cut-Offs, Queues and When Investors Receive Cash. Teal fund-share tiles pass a yellow gate toward a wallet or a longer calendar route to a bank counter beside a glass clock."
+  },
   "smartlead-vs-lemlist-vs-saleshandy-outbound-sales": {
     "src": "/assets/blog-thumbnails/smartlead-lemlist-saleshandy-outbound-sales.webp",
     "alt": "FluidRWA: Smartlead vs lemlist vs Saleshandy: Outbound Sales Tools for B2B Teams. Glass message channels feed a cobalt and teal reply tray with an approval lever."
@@ -1020,5 +1050,25 @@
   "sumsub-alternatives-2026": {
     "src": "/assets/blog-thumbnails/sumsub-alternatives-2026-creative-20261120.webp",
     "alt": "FluidRWA: Sumsub Alternatives for Identity, KYB and Case Continuity. Illustrative analyst reviewing separate identity, business-ownership and wallet-risk records."
+  },
+  "how-to-create-your-own-erc-20-token": {
+    "src": "/assets/blog-thumbnails/how-to-create-your-own-erc-20-token.webp",
+    "alt": "FluidRWA: How to Create Your Own ERC-20 Token. A fixed-supply token contract beside a smallest-unit worksheet, a Sepolia practice network and a contract-address verification checklist."
+  },
+  "top-10-emerging-blockchains": {
+    "src": "/assets/blog-thumbnails/top-10-emerging-blockchains.webp",
+    "alt": "FluidRWA: Top 10 Emerging Blockchains: A Builder's Shortlist for 2026. Comparison of independent layer-one networks, an Ethereum layer-two network and sovereign application-chain infrastructure."
+  },
+  "how-to-tokenize-real-world-assets": {
+    "src": "/assets/blog-thumbnails/how-to-tokenize-real-world-assets.webp",
+    "alt": "FluidRWA: How to Tokenize Real-World Assets: An Issuer's Launch and Operations Guide. A glass building, document register and asset token pass through a coordinated custody and issuance workbench."
+  },
+  "tokenize-intangible-rights-across-blockchains": {
+    "src": "/assets/blog-thumbnails/tokenize-intangible-rights-across-blockchains.webp",
+    "alt": "FluidRWA: How to Tokenize Intangible Rights Across Blockchains. One authoritative rights register connects two blockchain records, with distinct license permissions, transfer checkpoints and reconciled royalty receipts."
+  },
+  "crypto-real-estate-coops-investing": {
+    "src": "/assets/blog-thumbnails/crypto-real-estate-coops-investing.webp",
+    "alt": "FluidRWA: Crypto-Based Co-ops for Real Estate Investing: Rights, Risks and Buyer Checks. Shared property ownership, member voting, signed agreements and a property cash waterfall."
   }
 }

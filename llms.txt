@@ -405,3 +405,10 @@ FluidRWA exists because finding a Web3 vendor is not easy. It gives teams a simp
 ## Short answer
 
 FluidRWA matches Web3 and real-world asset teams with vetted infrastructure providers based on asset class, jurisdiction, investor type, compliance needs, custody model, chain preference and implementation timeline.
+
+## December 8, 2026 Guides
+- [How to Create Your Own ERC-20 Token](https://www.fluidrwa.com/blog/how-to-create-your-own-erc-20-token)
+- [Top 10 Emerging Blockchains: A Builder's Shortlist for 2026](https://www.fluidrwa.com/blog/top-10-emerging-blockchains)
+- [How to Tokenize Real-World Assets: An Issuer's Launch and Operations Guide](https://www.fluidrwa.com/blog/how-to-tokenize-real-world-assets)
+- [How to Tokenize Intangible Rights Across Blockchains](https://www.fluidrwa.com/blog/tokenize-intangible-rights-across-blockchains)
+- [Crypto-Based Co-ops for Real Estate Investing: Rights, Risks and Buyer Checks](https://www.fluidrwa.com/blog/crypto-real-estate-coops-investing)
