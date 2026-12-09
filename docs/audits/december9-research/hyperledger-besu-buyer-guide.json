@@ -1,0 +1,78 @@
+{
+  "private": true,
+  "slug": "hyperledger-besu-buyer-guide",
+  "article_title": "Hyperledger Besu: Public Ethereum, Private Networks and Production Buyer Checks",
+  "research_date": "2026-12-09",
+  "access_date": "2026-12-09",
+  "date_basis": "User-provided environment date; no exact wall-clock access time asserted.",
+  "intent": "Version-aware Besu production buyer diligence for public Ethereum and private consortium operation, not a three-ledger architecture comparison.",
+  "method": "Web searches, official project documentation opens and section reads, current repository changelog section reads, and read-only inspection of the existing architecture article.",
+  "searches": [
+    {"query": "Besu current project LF Decentralized Trust Hyperledger Besu renamed permissioning privacy removed", "date": "2026-12-09"},
+    {"query": "site.besu-eth.org Besu LF Decentralized Trust name", "date": "2026-12-09"},
+    {"query": "site.docs.besu-eth.org privacy removed 25.7 permissioning deprecated", "date": "2026-12-09"}
+  ],
+  "search_limit": "Third-party search results were discovery leads only. Removal versions and naming were independently verified in official opened material, not accepted from snippets.",
+  "sources": [
+    {"id": "B1", "url": "https://www.linuxfoundation.org/press/linux-foundation-decentralized-trust-launches-with-17-projects-100-founding-members", "access": "Opened successfully; foundation launch announcement and explicit project-renaming statement read.", "evidence": ["turn2076view3"], "access_date": "2026-12-09", "publication_or_update_date": "2024-09-16", "date_type": "Publication date on announcement.", "coverage": ["Besu current name", "historical Hyperledger Besu name", "LF Decentralized Trust identity"]},
+    {"id": "B2", "url": "https://docs.besu-eth.org/public-networks/concepts/node-clients", "access": "Opened successfully; execution, consensus and validator-client responsibilities read at lines 39-67.", "evidence": ["turn2076view4", "turn2082view4"], "access_date": "2026-12-09", "publication_or_update_date": "2026-12-02", "date_type": "Last updated date shown on page.", "coverage": ["public Ethereum execution client", "consensus client and Engine API", "validator duties distinct from node operation"]},
+    {"id": "B3", "url": "https://docs.besu-eth.org/private-networks/how-to/configure/consensus/qbft", "access": "Opened successfully; recommendation, validator signatures, outage warning, validator identity and configuration sections read, especially lines 45-68.", "evidence": ["turn2072view1", "turn2082view3"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["QBFT recommendation", "quorum", "loss of progress", "validator management", "HSM-backed keys"], "limit": "Four-validator example is an explanatory BFT fault-model illustration and proposed test, not an observed deployment or benchmark."},
+    {"id": "B4", "url": "https://docs.besu-eth.org/private-networks/how-to/use-local-permissioning", "access": "Opened via official documentation link; node and account allowlisting and per-node scope read, including lines 34-57.", "evidence": ["turn2087view0", "turn2090view0"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["local permissioning", "node and account controls", "per-node configuration"], "limit": "No claim that local allowlists create global confidentiality or application authorization."},
+    {"id": "B5", "url": "https://raw.githubusercontent.com/besu-eth/besu/main/CHANGELOG.md", "access": "Opened raw repository changelog successfully; read unreleased heading and sections 25.6.0, 25.7.0 and 26.7.0 using section opens and find.", "evidence": ["turn2082view1", "turn2087view5", "turn2090view6", "turn2090view7"], "access_date": "2026-12-09", "publication_or_update_date": null, "date_limit": "Moving main-branch file; release section labels observed but publication dates not independently established. No latest-release assertion made.", "coverage": ["Tessera privacy removed in 25.6.0", "onchain permissioning removed in 25.6.0", "EEA and PRIV removed in 25.7.0", "26.7.0 sunsetting completion and proof-of-work removal", "unreleased versus released distinction"]},
+    {"id": "B6", "url": "https://docs.besu-eth.org/public-networks/concepts/node-keys", "access": "Opened successfully through official link; network identity, private-network validator address, unencrypted local file and HSM scope read at lines 39-65.", "evidence": ["turn2087view4", "turn2090view4"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["node-key role", "unencrypted local key file", "QBFT/IBFT validator identity", "node keys are not account or PoS validator custody"]},
+    {"id": "B7", "url": "https://docs.besu-eth.org/private-networks/how-to/upgrade", "access": "Opened successfully; node and protocol upgrades, coordinated milestone and fork warning read at lines 34-60.", "evidence": ["turn2087view3", "turn2090view3"], "access_date": "2026-12-09", "publication_or_update_date": "2026-12-04", "date_type": "Last updated date displayed by page.", "coverage": ["client versus protocol upgrades", "private-member coordination", "configuration inconsistency risk"]},
+    {"id": "B8", "url": "https://docs.besu-eth.org/private-networks/how-to/backup", "access": "Opened successfully; genesis, data backups/restores, corruption and downgrade protection read at lines 34-71.", "evidence": ["turn2087view2", "turn2090view2"], "access_date": "2026-12-09", "publication_or_update_date": "2026-12-04", "date_type": "Last updated date displayed by page.", "coverage": ["configuration recovery", "data restoration", "accidental downgrade risk"]},
+    {"id": "B9", "url": "https://docs.besu-eth.org/private-networks/how-to/deploy/cloud", "access": "Opened successfully; complete substantive cloud guidance read at lines 36-43.", "evidence": ["turn2087view1", "turn2090view1"], "access_date": "2026-12-09", "publication_or_update_date": "2026-11-30", "date_type": "Last updated date displayed by page.", "coverage": ["validator and bootnode distribution", "availability zones and regions", "network connectivity dependencies"], "limit": "Short but substantive official operations page; no availability percentage or capacity claim derived."},
+    {"id": "B10", "url": "https://docs.besu-eth.org/private-networks/how-to/configure/consensus/migrate-from-ibft-to-qbft", "access": "Opened successfully; migration block, prerequisites and retaining IBFT while adding QBFT configuration read at lines 45-69.", "evidence": ["turn2090view5"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["IBFT-to-QBFT migration", "future migration block", "coordinated configuration and restart"], "limit": "Procedure was read but not executed. No migration success claimed."}
+  ],
+  "substantive_pages_read": 10,
+  "follow_up_source_checks": [{"url": "https://www.linuxfoundation.org/press/linux-foundation-decentralized-trust-launches-with-17-projects-100-founding-members", "actual_access": "Find returned explicit naming statement at line 31.", "evidence": "turn2108view0"}, {"url": "https://docs.besu-eth.org/private-networks/how-to/use-local-permissioning", "actual_access": "Find returned account allowlisting section, including imported-block exception at lines 104-118 and last-updated date 2026-12-04.", "evidence": "turn2108view1"}],
+  "artifact_validation": {"performed_date": "2026-12-09", "body_word_count_before_final_permissioning_clarification": 2699, "word_count_method": "Whitespace-delimited body tokens excluding YAML frontmatter.", "checks": ["YAML parsed successfully", "Exact slug, dates, reviewer, image paths and imageAlt checked", "Eight FAQ question/answer pairs present", "Exact CTA checked", "Official sourceReferences match research source URLs", "JSON parsed successfully", "No em dash in article", "All linked internal article files exist"], "scope": "Read-only artifact validation, not a build or executable demonstration."},
+  "additional_discovery_access": [
+    {"url": "https://docs.besu-eth.org/", "actual_result": "Opened official home page successfully; confirms Java open-source client, public/private networks and plugin capability. Not counted among ten focused substantive pages."},
+    {"url": "https://docs.besu-eth.org/llms.txt", "actual_result": "Opened documentation index to locate official operational and migration URLs. Not counted as substantive research."},
+    {"url": "https://github.com/besu-eth/besu/blob/main/CHANGELOG.md", "actual_result": "Opened HTML page, but returned content was primarily GitHub interface. Used raw official file instead; HTML page not counted."},
+    {"url": "https://docs.besu-eth.org/private-networks/how-to/use-permissioning", "actual_result": "Internal Error; no substantive content read. Replaced with use-local-permissioning from official navigation."}
+  ],
+  "coverage_matrix": [
+    {"requirement": "Current official project identity", "sections": ["Start With the Current Name and the Actual Deployment"], "sources": ["B1", "B2"]},
+    {"requirement": "Public Ethereum execution/consensus split", "sections": ["Public Ethereum: Execution Is Not Consensus"], "sources": ["B2"], "original_contribution": "Failure ownership and stale-data buyer questions."},
+    {"requirement": "QBFT consortium and BFT quorum", "sections": ["Private Networks: Define the Consortium Before the Servers", "QBFT: Buy a Failure Model, Not a Validator Count"], "sources": ["B3", "B9"], "original_contribution": "Control map, correlated-failure analysis and proposed four-validator outage rehearsal."},
+    {"requirement": "Permissioning versus privacy", "sections": ["Permissioning Is Not Transaction Privacy"], "sources": ["B4", "B5"], "original_contribution": "Reader map across nodes, logs, backups and exports; no privacy implementation is promised."},
+    {"requirement": "Release, upgrades and removed features", "sections": ["Old Privacy Tutorials Are a Migration Warning", "Release and Upgrade Ownership Must Be Contractual"], "sources": ["B5", "B7", "B8"]},
+    {"requirement": "Keys and custody", "sections": ["Keys, Custody and Administrative Authority"], "sources": ["B3", "B6"], "original_contribution": "Authority-based key register and distinct node-loss versus signer-compromise scenarios."},
+    {"requirement": "Migration and deprecated dependencies", "sections": ["Migration Is More Than Changing a Consensus Label"], "sources": ["B5", "B10"]},
+    {"requirement": "Operational tests and buyer questions", "sections": ["Require Recovery Evidence, Not Backup Checkmarks", "The Acceptance Matrix to Attach to a Proposal", "Questions That Make Proposals Comparable"], "sources": ["B3", "B4", "B7", "B8", "B9"], "original_contribution": "Proposed acceptance matrix, provider-exit case and evidence requirements, not executed tests."}
+  ],
+  "primary_claim_source_map": [
+    {"claim": "Hyperledger Besu was renamed Besu under LF Decentralized Trust.", "sources": ["B1"]},
+    {"claim": "Public Ethereum full nodes pair execution and consensus clients; validator duties add a validator client.", "sources": ["B2"]},
+    {"claim": "QBFT is recommended for private Besu networks and requires a validator quorum for progress.", "sources": ["B3"], "qualification": "Article uses conventional 3f+1 explanatory planning model, avoids universal uptime guarantees and requires exact-version verification."},
+    {"claim": "Current documented local permissioning has node and account allowlists with local configuration scope.", "sources": ["B4"]},
+    {"claim": "Tessera privacy and onchain permissioning were removed in 25.6.0; EEA/PRIV groups in 25.7.0.", "sources": ["B5"]},
+    {"claim": "26.7.0 changelog declares sunsetting complete and documents further PoW removals.", "sources": ["B5"], "qualification": "Historical changelog entry, not a current latest-version claim."},
+    {"claim": "Local node key file is not encrypted; hardware node-key protection is not general account custody.", "sources": ["B6"]},
+    {"claim": "Private protocol upgrades require member coordination and consistent milestone configuration.", "sources": ["B7"]},
+    {"claim": "Configuration and data recovery matter; accidental older-version restart can risk database compatibility.", "sources": ["B8"]},
+    {"claim": "Official deployment guidance recommends spreading validators and bootnodes across zones and regions.", "sources": ["B9"]},
+    {"claim": "Documented IBFT-to-QBFT migration uses a future migration block and preserves original IBFT configuration.", "sources": ["B10"]}
+  ],
+  "production_read_only_review": [
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/besu-vs-corda-vs-canton-private-ledger-architecture.md", "actual_access": "Read first 220 lines and reread lines 50-190; substantive comparison, Besu paragraph and procurement scope inspected.", "distinct_intent": "Existing article compares ledger architectures. New draft assumes a Besu candidate and adds current identity, removed features, key boundaries, quorum governance, release coordination, migration and acceptance requirements.", "link": "/blog/besu-vs-corda-vs-canton-private-ledger-architecture"},
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/how-to-tokenize-real-world-assets.md", "actual_access": "Read first 150 lines for exact frontmatter style and existing issuance scope.", "use": "YAML convention; no issuance-lifecycle duplication."},
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/tokenized-asset-custody-wallet-settlement-roles.md", "actual_access": "Existence and slug observed in rg file inventory, not full body review.", "use": "Narrow related link for surrounding roles, not a claim that all content was audited."},
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/rwa-vendor-due-diligence-checklist.md", "actual_access": "Existence and slug observed in rg file inventory, not full body review.", "use": "Related supplier-review link."}
+  ],
+  "limits": [
+    "No Google ranking, traffic or AI citation status observed or claimed.",
+    "No Besu network, container, node, smart contract, migration, performance benchmark or failure test was executed.",
+    "No current latest-release recommendation. Moving main-branch changelog includes unreleased material, which is not treated as released behavior.",
+    "No private-network confidentiality, legal recognition, regulatory approval or institutional adoption claim is inferred from the Besu name.",
+    "No numeric pricing or invented provider totals, performance figures or feature guarantees.",
+    "No code demo included; operational matrices are proposed buyer tests.",
+    "No migration success or drop-in replacement for removed privacy features is claimed.",
+    "Node-key, account-signing and public-validator boundaries depend on the exact deployment and integrations.",
+    "Production repository was read only; no git, build or deployment operations performed.",
+    "Required thumbnail metadata is supplied, but no image asset was created or existence asserted."
+  ]
+}

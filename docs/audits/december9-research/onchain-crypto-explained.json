@@ -1,0 +1,70 @@
+{
+  "private": true,
+  "slug": "onchain-crypto-explained",
+  "article_title": "Onchain Crypto Explained: Transactions, Balances and What a Block Explorer Can Prove",
+  "research_date": "2026-12-09",
+  "access_date": "2026-12-09",
+  "date_basis": "User-provided environment date; no exact wall-clock access time asserted.",
+  "intent": "Explain onchain crypto to nontechnical readers through transaction and balance interpretation, not a broad blockchain FAQ or explorer procurement comparison.",
+  "sheet_access": "No sheet was supplied or accessed. Exact intent onchain crypto comes from the user's request, not an independently inspected sheet.",
+  "method": "Web search followed by opening official documentation and reading substantive returned content. Navigation-only failures were replaced with working canonical pages. No live transaction inspection or wallet interaction.",
+  "searches": [
+    {"query": "site.ethereum.org transactions block explorers gas finality scams", "date": "2026-12-09", "purpose": "Discover official transaction, explorer, fee and security material; snippets were discovery only."}
+  ],
+  "sources": [
+    {"id": "O1", "url": "https://ethereum.org/developers/docs/transactions/", "requested_url": "https://ethereum.org/en/developers/docs/transactions/", "access": "Opened successfully; redirected to canonical URL; substantive transaction fields and lifecycle read, including lines 336-373.", "evidence": ["turn2065view0", "turn2070view0"], "access_date": "2026-12-09", "publication_or_update_date": null, "date_limit": "No specific page publication date established.", "coverage": ["transaction instruction", "sender and destination", "inclusion versus submission"]},
+    {"id": "O2", "url": "https://ethereum.org/developers/docs/accounts/", "requested_url": "https://ethereum.org/en/developers/docs/accounts/", "access": "Opened successfully; canonical redirect; account types, key control and contract behavior read at lines 326-360.", "evidence": ["turn2065view3", "turn2070view2"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["native account balances", "key-controlled and contract accounts", "addresses are not personal identities"]},
+    {"id": "O3", "url": "https://ethereum.org/developers/docs/gas/", "requested_url": "https://ethereum.org/en/developers/docs/gas/", "access": "Opened successfully; canonical redirect; gas purpose, failed execution fees and native-currency payment read at lines 331-383.", "evidence": ["turn2065view2", "turn2070view1"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["computation fees", "included failure can incur a fee", "native coin versus token fee balance"], "limit": "No numeric fee examples or current fee estimates reproduced."},
+    {"id": "O4", "url": "https://eips.ethereum.org/EIPS/eip-20", "access": "Opened successfully; ERC-20 methods, optional metadata, allowance and transfer interfaces read.", "evidence": ["turn2070view4"], "access_date": "2026-12-09", "publication_or_update_date": "2015-11-19", "date_type": "Created date shown by specification, not latest revision date.", "coverage": ["balances", "transfers", "approvals and allowances", "nonunique optional name and symbol", "decimals"]},
+    {"id": "O5", "url": "https://ethereum.org/developers/docs/consensus-mechanisms/pos/", "requested_url": "https://ethereum.org/en/developers/docs/consensus-mechanisms/pos/#finality", "access": "Opened successfully; canonical redirect; transaction lifecycle and finality section read at lines 345-359.", "evidence": ["turn2070view5", "turn2078view0"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["checkpoint finalization", "inclusion is not finality", "security assumptions"], "limit": "No guaranteed completion time or universal confirmation count asserted."},
+    {"id": "O6", "url": "https://ethereum.org/security/", "requested_url": "https://ethereum.org/en/security/", "access": "Opened successfully; canonical redirect; secret protection, signing caution and support impersonation guidance read.", "evidence": ["turn2070view6", "turn2078view1"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["seed and private-key secrecy", "support scams", "read-only inspection", "unexpected requests"]},
+    {"id": "O7", "url": "https://ethereum.org/developers/docs/apis/json-rpc/", "requested_url": "https://ethereum.org/en/developers/docs/apis/json-rpc/", "access": "Opened successfully; receipt status, logs, block and gas fields read at lines 1620-1658.", "evidence": ["turn2078view2"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["receipt status", "logs", "transaction hash and block association", "fee fields"], "limit": "API examples were read, not executed, and no code demo is included."},
+    {"id": "O8", "url": "https://ethereum.org/developers/docs/bridges/", "requested_url": "https://ethereum.org/en/developers/docs/bridges/", "access": "Opened successfully; canonical redirect; separate-chain communication and lock/mint and burn/mint mechanisms read at lines 326-357.", "evidence": ["turn2078view3"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["separate chain records", "source and destination actions", "bridge dependencies"], "limit": "No specific bridge product is recommended or linked in the body."},
+    {"id": "O9", "url": "https://ethereum.org/developers/docs/data-and-analytics/block-explorers/", "requested_url": "https://ethereum.org/en/developers/docs/data-and-analytics/block-explorers/", "access": "Opened successfully; canonical redirect; explorer purpose, execution/consensus data and block fields read at lines 318-368.", "evidence": ["turn2078view4"], "access_date": "2026-12-09", "publication_or_update_date": null, "coverage": ["explorer interface", "chain data versus presentation", "block and execution evidence"], "limit": "Tool list on source page is not a vendor endorsement and was not reproduced."},
+    {"id": "O10", "url": "https://geth.ethereum.org/docs/developers/evm-tracing", "access": "Opened successfully; substantive introduction to contract execution and execution tracing read from line 337.", "evidence": ["turn2082view2"], "access_date": "2026-12-09", "publication_or_update_date": "2023-02-07", "date_type": "Last edited date displayed by page.", "coverage": ["execution traces", "multiple internal calls under parent transaction", "trace rows versus signed instructions"]}
+  ],
+  "failed_or_limited_access": [
+    {"url": "https://ethereum.org/en/developers/docs/block-explorers/", "actual_result": "Web open returned Internal Error, no substantive content read.", "replacement": "https://ethereum.org/developers/docs/data-and-analytics/block-explorers/"},
+    {"url": "https://ethereum.org/developers/docs/block-explorers/", "actual_result": "Web open returned Internal Error, no substantive content read.", "replacement": "https://ethereum.org/developers/docs/data-and-analytics/block-explorers/"}
+  ],
+  "substantive_pages_read": 10,
+  "artifact_validation": {"performed_date": "2026-12-09", "body_word_count": 2672, "word_count_method": "Whitespace-delimited body tokens excluding YAML frontmatter.", "checks": ["YAML parsed successfully", "Exact slug, dates, reviewer, image paths and imageAlt checked", "Eight FAQ question/answer pairs present", "Exact CTA checked", "Official sourceReferences match research source URLs", "JSON parsed successfully", "No em dash in article", "All linked internal article files exist"], "scope": "Read-only artifact validation, not a build or executable demonstration."},
+  "coverage_matrix": [
+    {"requirement": "Exact nontechnical onchain crypto intent; chain versus offchain", "sections": ["Onchain and Offchain Describe Different Records"], "sources": ["O1", "O2", "O9"], "original_contribution": "Record/evidence matrix and distinction between service entitlement and chain movement."},
+    {"requirement": "Native coin versus token", "sections": ["A Native Coin Is Not the Same as a Token"], "sources": ["O2", "O3", "O4"]},
+    {"requirement": "Transfers, approvals, swaps and internal traces", "sections": ["Four Actions That Look Similar in a Wallet"], "sources": ["O1", "O4", "O10"], "original_contribution": "Action-reading matrix; no swap protocol performance or trading outcome claimed."},
+    {"requirement": "Hash, chain, address and finality", "sections": ["The Identity Card for a Transaction", "Finality Is Not a Universal Countdown"], "sources": ["O1", "O5", "O7", "O8"]},
+    {"requirement": "Original fictional reading workflow without live investment or trades", "sections": ["A Fictional Walkthrough: The Green Badge That Was Not a Payment"], "sources": ["O4", "O7"], "original_contribution": "Mira, Training Chain, Workshop Units and Records A/B are invented pedagogical labels, not actual transactions or test results."},
+    {"requirement": "Explorer limits, scams, fees and failures", "sections": ["What Success, Pending and Failure Actually Mean", "What an Explorer Can Prove, and What It Cannot", "Read Without Giving Away Control"], "sources": ["O3", "O6", "O7", "O9", "O10"]},
+    {"requirement": "Helpful workflows and failure tests", "sections": ["A Read-Only Failure Test for Your Team"], "sources": ["O1", "O4", "O7", "O8"], "original_contribution": "Proposed paper training cases and escalation logic, explicitly not executed."}
+  ],
+  "primary_claim_source_map": [
+    {"claim": "Transaction submission, inclusion and business completion are distinct.", "sources": ["O1", "O7"], "qualification": "Business completion is an operational inference requiring offchain evidence."},
+    {"claim": "ERC-20 approves spender allowance and distinguishes it from transfer.", "sources": ["O4"]},
+    {"claim": "Token names and symbols are optional metadata, not unique contract identities.", "sources": ["O4"]},
+    {"claim": "An included failed Ethereum execution can still incur gas fees.", "sources": ["O3", "O7"]},
+    {"claim": "A receipt includes status and logs, not an invoice-payment certification.", "sources": ["O7"], "qualification": "Invoice qualification is original evidence-boundary analysis."},
+    {"claim": "Ethereum proof-of-stake finality uses checkpoint votes.", "sources": ["O5"]},
+    {"claim": "Tracing exposes execution inside a transaction rather than additional independent signatures.", "sources": ["O10"]},
+    {"claim": "Source-chain completion alone does not establish a destination-chain result.", "sources": ["O8"], "qualification": "No universal bridge or rollup withdrawal timing asserted."},
+    {"claim": "Public records do not independently establish identity, backing or legal rights.", "sources": ["O2", "O9"], "qualification": "Logical limits of record scope; not jurisdiction-specific legal advice."},
+    {"claim": "Private keys and seed phrases must not be provided to purported support.", "sources": ["O6"]}
+  ],
+  "production_read_only_review": [
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/how-to-tokenize-real-world-assets.md", "actual_access": "Read first 150 lines, including YAML format and body opening.", "use": "Quoted single-line YAML format only; article does not repeat issuance lifecycle."},
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/blockscout-vs-etherscan-vs-routescan.md", "actual_access": "Read title, slug and section headings using rg.", "use": "Existing explorer procurement intent reserved; linked as separate tool-selection guide."},
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/stablecoin-wrong-network-recovery-business-guide.md", "actual_access": "Read title, slug and section headings using rg.", "use": "Recovery intent reserved; linked for incidents rather than duplicating recovery instructions."},
+    {"path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/what-are-smart-contracts.md", "actual_access": "Read title, slug and section headings using rg.", "use": "Broad smart-contract FAQ intent avoided."}
+  ],
+  "limits": [
+    "No search-engine rank, Google result position, traffic, AI citation or answer-engine inclusion was observed or claimed.",
+    "No separate spreadsheet was available; no assertion of sheet inspection.",
+    "No live wallet, exchange account, blockchain transaction, allowance or address ownership was inspected.",
+    "No code demo, trade, transfer, security test or failure test was executed.",
+    "Ethereum examples do not establish identical behavior on all blockchains.",
+    "No numeric pricing, current fee estimate, product benchmark, legal classification or token backing is asserted.",
+    "Production files were read only. No git, build or deployment commands were run.",
+    "Thumbnail paths are required metadata references; no image file was created or claimed to exist.",
+    "Proposed workflows and evidence matrices are original editorial analysis, not features attributed to every explorer or provider."
+  ]
+}

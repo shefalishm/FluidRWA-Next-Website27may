@@ -1,0 +1,214 @@
+{
+  "private": true,
+  "slug": "alphapoint-vs-hollaex-vs-shift-markets-exchange-software",
+  "article_file": "alphapoint-vs-hollaex-vs-shift-markets-exchange-software.md",
+  "research_date": "2026-12-09",
+  "review_date": "2026-12-09",
+  "access": {
+    "method": "Web search followed by open/click and reading extracted substantive page text; follow-up line-position opens for important passages.",
+    "actual_access": true,
+    "substantive_pages_opened_and_read": 10,
+    "counting_rule": "Unique exact official URLs below, excluding search-only hits and repeat opens.",
+    "access_date_for_all_sources": "2026-12-09",
+    "time_check_after_research_utc": "2026-12-09 07:34:35 UTC",
+    "per_request_timestamps": "Not supplied by web tool; no precise page-access times inferred.",
+    "not_performed": ["Authenticated operator access", "Contract inspection", "Live order submission", "Custody or liquidity tests", "Security audit inspection", "Corporate registry or beneficial-owner investigation"]
+  },
+  "searches": [
+    "site.alphapoint.com exchange software liquidity custody",
+    "site.hollaex.com exchange software HollaEx ownership bitHolla",
+    "site.shiftmarkets.com exchange software AlphaPoint acquisition",
+    "site:alphapoint.com Shift Markets acquisition 2026",
+    "site:shiftmarkets.com exchange software ownership AlphaPoint",
+    "site:shiftmarkets.com acquisition AlphaPoint",
+    "site:alphapoint.com Shift acquires",
+    "Shift Markets acquires exchange software ownership 2026 Shift iFOREX",
+    "AlphaPoint company about exchange software official",
+    "site:shiftmarkets.com exchange Cboe"
+  ],
+  "sources": [
+    {
+      "id": "E1",
+      "url": "https://alphapoint.com/trading/exchange-platform",
+      "title": "Crypto Exchange Software & Infrastructure",
+      "official": true,
+      "actual_access": "Opened successfully, HTML extraction read, then reopened around product architecture and controls.",
+      "tool_references": ["turn2077view0", "turn2085view0"],
+      "relevant_lines": "68-70, 99-167, 206-218",
+      "publication_or_update_date": "Not displayed in reviewed text",
+      "observation": "Current exchange offering describes risk controls, matching, APIs, FIX, custody integration and AlphaPoint Global liquidity connectivity.",
+      "limit": "Descriptions, not measured performance, complete integration specifications or entitlements."
+    },
+    {
+      "id": "E2",
+      "url": "https://alphapoint.com/about",
+      "title": "About Alphapoint",
+      "official": true,
+      "actual_access": "Opened successfully; history, company framing and corporate disclaimer read.",
+      "tool_references": ["turn2077view1", "turn2085view1"],
+      "relevant_lines": "66-143, 531-553, 652",
+      "publication_or_update_date": "Not displayed; history includes 2026",
+      "observation": "History names Galaxy institutional backing. Footer attributes content to corporate and AlphaPoint Global entities.",
+      "limit": "Backing is not proof of full ownership. Site wording does not establish an ultimate-owner register or the buyer's contracting party."
+    },
+    {
+      "id": "E3",
+      "url": "https://alphapoint.com/trading",
+      "title": "Digital Asset Trading Infrastructure",
+      "official": true,
+      "actual_access": "Clicked Exchange-page Liquidity Service link; it resolved to this Trading URL. Read solution categories and operating-stack framing.",
+      "tool_references": ["turn2081view0"],
+      "relevant_lines": "117-211, 437",
+      "publication_or_update_date": "Not displayed",
+      "observation": "Describes exchange, brokerage, OTC, tokenized-asset and derivatives workflows and modular stack integration.",
+      "limit": "Link label does not establish a standalone liquidity-service specification. Article does not infer counterparty commitments."
+    },
+    {
+      "id": "E4",
+      "url": "https://docs.hollaex.com/introduction",
+      "title": "How HollaEx works",
+      "official": true,
+      "actual_access": "Opened successfully and read full substantive introduction and four-part model.",
+      "tool_references": ["turn2077view4"],
+      "relevant_lines": "47-74",
+      "publication_or_update_date": "Not displayed",
+      "observation": "Current documentation is Cloud-centered and separates dashboard, hosted backend, branded frontend and Operator Controls.",
+      "limit": "Does not determine current self-hosting rights or every legacy Kit deployment's support terms."
+    },
+    {
+      "id": "E5",
+      "url": "https://docs.hollaex.com/hollaex-dashboard/custody",
+      "title": "Custody of Exchange Funds",
+      "official": true,
+      "actual_access": "Clicked from introduction, opened successfully, then read custody defaults and own-custody setup instructions.",
+      "tool_references": ["turn2081view3", "turn2085view3"],
+      "relevant_lines": "54-79",
+      "publication_or_update_date": "Not displayed",
+      "observation": "Default Network custody is HollaEx. Own custody requires confirmation; documented Guveno setup uses an isolated exchange outside the public Network.",
+      "limit": "No assumption that own custody preserves identical liquidity, availability, fees or services; no key-control test performed."
+    },
+    {
+      "id": "E6",
+      "url": "https://www.hollaex.com/terms-and-conditions",
+      "title": "Terms and Conditions",
+      "official": true,
+      "actual_access": "Opened successfully; ownership attribution, agreement precedence and operator law-compliance responsibilities read.",
+      "tool_references": ["turn2077view5"],
+      "relevant_lines": "3-17",
+      "publication_or_update_date": "Displayed raw as 05/04/2025; locale ambiguous, not normalized",
+      "observation": "Names HLX Global Ltd and subsidiaries as owning/licensing the platform; separate agreements may govern.",
+      "limit": "Not an ultimate beneficial-ownership verification or substitute for negotiated operator and custody agreements."
+    },
+    {
+      "id": "E7",
+      "url": "https://www.shiftmarkets.com/",
+      "title": "Shift Markets | White Label Crypto Exchange & Prediction Markets",
+      "official": true,
+      "actual_access": "Opened successfully; product architecture and broader business framing read, with later open for operating-model FAQ.",
+      "tool_references": ["turn2077view2", "turn2107view3"],
+      "relevant_lines": "141-181, 288-306",
+      "publication_or_update_date": "No page date; links include 2026 announcements",
+      "observation": "Markets a wider trading-infrastructure suite and licensing support, not just a single spot exchange interface.",
+      "limit": "Launch-speed, volume and security claims not treated as independently verified results or an operator's legal authorization."
+    },
+    {
+      "id": "E8",
+      "url": "https://www.shiftmarkets.com/crypto-exchange-software",
+      "title": "Crypto Exchange Software",
+      "official": true,
+      "actual_access": "Clicked product link, opened successfully and read exchange, liquidity, matching and API sections.",
+      "tool_references": ["turn2081view1"],
+      "relevant_lines": "78-108, 139-194",
+      "publication_or_update_date": "Not displayed",
+      "observation": "Describes Shift Platform spot/derivatives exchange infrastructure, matching, APIs, source/spread controls and operator configuration.",
+      "limit": "No per-market liquidity commitment or documented test performance inferred from product copy or venue logos."
+    },
+    {
+      "id": "E9",
+      "url": "https://www.shiftmarkets.com/digital-asset-ledger",
+      "title": "Digital Asset Ledger",
+      "official": true,
+      "actual_access": "Clicked product link, opened successfully and read ledger capabilities and custody integration text.",
+      "tool_references": ["turn2081view2", "turn2085view4"],
+      "relevant_lines": "57-94",
+      "publication_or_update_date": "Not displayed",
+      "observation": "Describes transaction records, balances, subaccounts, custody integration, address association and omnibus sweeping.",
+      "limit": "Immutable is vendor terminology, not audited proof of append-only guarantees, accounting completeness or automatic reconciliation."
+    },
+    {
+      "id": "E10",
+      "url": "https://www.shiftmarkets.com/terms",
+      "title": "Terms & Conditions",
+      "official": true,
+      "actual_access": "Opened successfully; entity definitions and intellectual-property/third-party restrictions read in follow-up opens.",
+      "tool_references": ["turn2077view3", "turn2085view2", "turn2107view2"],
+      "relevant_lines": "61-86, 108-131",
+      "publication_or_update_date": "Not displayed",
+      "observation": "Names Shift Markets Group Inc., formerly Shift Forex, LLC; reserves IP to Shift/licensors and distinguishes customer services.",
+      "limit": "Public terms are not the final negotiated implementation agreement or proof of ultimate shareholders."
+    }
+  ],
+  "primary_claim_source_map": [
+    {"claim_id": "EC1", "article_location": "Operating boundary table; AlphaPoint section", "claim_scope": "Current AlphaPoint exchange integration and risk-control descriptions", "source_ids": ["E1"], "status": "Official product description, not tested"},
+    {"claim_id": "EC2", "article_location": "Product and party section", "claim_scope": "AlphaPoint backing versus ultimate ownership distinction", "source_ids": ["E2", "E3"], "status": "Public attribution verified; ultimate owners unresolved"},
+    {"claim_id": "EC3", "article_location": "AlphaPoint section", "claim_scope": "Broader trading family is not identical to purchased exchange scope", "source_ids": ["E3"], "status": "Product categories verified; proposal-dependent"},
+    {"claim_id": "EC4", "article_location": "HollaEx section; FAQ 3-4", "claim_scope": "Cloud architecture, legal platform attribution and custody bifurcation", "source_ids": ["E4", "E5", "E6"], "status": "Official text verified; configuration requires confirmation"},
+    {"claim_id": "EC5", "article_location": "Shift section; product and party section", "claim_scope": "Shift Platform current offering and supplier/licensor rights", "source_ids": ["E7", "E8", "E10"], "status": "Official descriptions and public terms"},
+    {"claim_id": "EC6", "article_location": "Shift section", "claim_scope": "Digital Asset Ledger descriptions and explicit immutability limitation", "source_ids": ["E9"], "status": "Vendor description attributed, no independent audit"},
+    {"claim_id": "EC7", "article_location": "Operator responsibility section", "claim_scope": "Software use does not transfer operator duties", "source_ids": ["E6", "E10"], "status": "Responsibility distinction; not jurisdiction-specific legal advice"},
+    {"claim_id": "EC8", "article_location": "Acceptance, liquidity, close, security and migration workflows", "claim_scope": "Original buyer requirements and hypothetical failure exercises", "source_ids": [], "status": "Original analysis, not vendor capability or result claims"}
+  ],
+  "coverage_matrix": [
+    {"requirement": "Operator versus vendor", "covered_in": "The Vendor Is Not the Exchange Operator", "evidence": ["E6", "E10"], "limit": "No legal launch authorization claimed"},
+    {"requirement": "Current products and ownership", "covered_in": "Verify the Product and the Party Behind It and vendor sections", "evidence": ["E1", "E2", "E4", "E6", "E7", "E8", "E10"], "limit": "Public supplier/IP attribution only; ultimate owners require disclosure"},
+    {"requirement": "Liquidity", "covered_in": "Operating boundary table and executable-relationship workflow", "evidence": ["E1", "E4", "E5", "E8"], "limit": "No guaranteed depth, fill, availability or committed capital"},
+    {"requirement": "Custody", "covered_in": "HollaEx custody fork and common matrix", "evidence": ["E1", "E5", "E9"], "limit": "No legal asset-segregation or key-control conclusion"},
+    {"requirement": "Orders and ledger", "covered_in": "Common acceptance matrix and daily close", "evidence": ["E1", "E8", "E9"], "limit": "Proposed replay/partial-fill tests, not observed results"},
+    {"requirement": "Control and administration", "covered_in": "Security and real administrative powers", "evidence": ["E1", "E4", "E8"], "limit": "Granular controls must be demonstrated"},
+    {"requirement": "Reconciliation", "covered_in": "Close the Day Without Rewriting History", "evidence": ["E9"], "limit": "Original close-pack design, not a claim all platforms supply it natively"},
+    {"requirement": "Security", "covered_in": "Security Must Constrain Real Administrative Powers", "evidence": ["E1", "E7"], "limit": "Badges not taken as proof; no private audit reviewed"},
+    {"requirement": "Migration", "covered_in": "Migrate States, Not Just Balances", "evidence": [], "limit": "Original proposed cutover and rollback requirements"}
+  ],
+  "distinct_intent_and_internal_links": {
+    "production_repository_access": "Read only; no git, build or deploy commands run.",
+    "format_reference_read": "content/blog/how-to-tokenize-real-world-assets.md",
+    "articles_read": [
+      "content/blog/talos-vs-wyden-vs-finery-markets-institutional-trading.md",
+      "content/blog/rfq-vs-order-book-vs-otc-crypto-execution.md",
+      "content/blog/modern-treasury-vs-formance-vs-tigerbeetle-stablecoin-ledgers.md"
+    ],
+    "intent": "Selecting software to operate a branded exchange, not institutional multi-venue routing, execution-model education or standalone ledger selection.",
+    "links_used": [
+      "/blog/rfq-vs-order-book-vs-otc-crypto-execution",
+      "/blog/talos-vs-wyden-vs-finery-markets-institutional-trading",
+      "/blog/modern-treasury-vs-formance-vs-tigerbeetle-stablecoin-ledgers"
+    ]
+  },
+  "conflicts_and_exclusions": [
+    "HollaEx current custody documentation is more specific than broad key-control claims surfaced in search results; article prioritizes the opened custody guide.",
+    "HollaEx introduction covers Cloud; article does not infer present self-hosting entitlements from historical open-source/Kit descriptions.",
+    "No acquisition linking AlphaPoint and Shift was established. Search query hypotheses were not converted into facts.",
+    "Older AlphaPoint materials and Microsoft listing surfaced in search but were not opened or counted as substantive sources.",
+    "Search-only Shift audit announcement was not used to assert a verified audit result.",
+    "Company customer counts, trading volumes, benchmark performance, numeric prices and guaranteed launch periods excluded."
+  ],
+  "explicit_limits": [
+    "No live product tests or measured comparative outcomes.",
+    "No invented performance, feature completeness, legal status, licensing portability or liquidity guarantees.",
+    "No ultimate beneficial ownership certification; public attribution is expressly narrower.",
+    "All matrices are original acceptance proposals and require actual buyer validation.",
+    "No Google rank or AI citation observation was made or claimed.",
+    "Thumbnail paths are requested metadata; image files were not generated or checked for existence.",
+    "No commercial vendor hyperlinks in article body; official source URLs remain in frontmatter and this private file."
+  ],
+  "draft_checks": {
+    "body_words_whitespace_count": 2619,
+    "body_word_target": "2500-3500",
+    "faq_pairs": 8,
+    "quoted_single_line_yaml_values": true,
+    "numeric_pricing_in_deliverable": false,
+    "em_dashes_in_deliverable": false,
+    "public_research_or_search_performance_notes": false,
+    "hands_on_results_claimed": false
+  }
+}

@@ -1,0 +1,296 @@
+{
+  "article": {
+    "title": "White-Label Crypto Trading Platform Cost: Scope, Responsibilities and a Buyer RFP",
+    "slug": "white-label-crypto-trading-platform-cost",
+    "draft_file": "white-label-crypto-trading-platform-cost.md",
+    "research_date": "2026-12-09",
+    "visibility": "Private editorial research, not article content",
+    "status": "Draft only; not built, committed, deployed or published",
+    "thumbnail": "Requested path referenced in frontmatter; image creation or existence was not part of this task"
+  },
+  "method": {
+    "discovery": "Web search followed by opening article pages and reading substantive body sections, including cost, licensing, deployment, security and exit coverage where present.",
+    "readable_unique_competing_articles": 8,
+    "search_position_claims": "None. No Google first-page positions or AI citation positions were observed or claimed. Search-tool results do not establish a named search engine ranking.",
+    "deduplication": "AlphaPoint's longer cost URL redirects to its shorter cost URL. These are counted as one article, not two.",
+    "access_definition": "Readable means substantive article text was available through web open, beyond search snippets. It does not imply access to gated reports, customer contracts, demos, all linked documentation or interactive elements.",
+    "source_policy": "Competitors inform coverage and differentiation only. Material regulatory distinctions use primary regulator text. Operational matrices and test plans are original procurement recommendations, not claims that any vendor implements them.",
+    "price_policy": "No numerical prices, pricing percentages, capital amounts or numerical commercial examples are reproduced in either output file.",
+    "parallel_assistants": "User permission acknowledged. No assistant delegation tool was available in the tool inventory; work completed in this chat."
+  },
+  "existing_content_review": [
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/how-to-tokenize-real-world-assets.md",
+      "read_scope": "Full frontmatter and opening workflow sections",
+      "use": "Matched frontmatter keys and quoted single-line values, date fields, reviewedBy, image flags, CTA structure and eight FAQ pairs. No production file changed."
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/white-label-crypto-payment-gateway-buyer-guide.md",
+      "read_scope": "Body and procurement sections",
+      "coverage": "Branded checkout, API-led merchant integration, ramps, settlement, refunds and payment callbacks.",
+      "differentiation": "New draft is about trading instructions, cancel/fill races, exposure, executable liquidity, custody authority and customer liabilities. It does not repeat gateway vendor profiles or invoice/refund workflows."
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/enterprise-tokenization-platform-cost.md",
+      "read_scope": "Body cost model, build-versus-buy, hidden costs and recommendation",
+      "coverage": "Issuer and investor lifecycle, legal structuring, platform fees and general total-cost scenarios.",
+      "differentiation": "New draft uses exchange-specific metering, order reservations, failed hedges, trading-account reconciliation, market halts and cutover controls."
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/how-much-does-it-cost-to-tokenize-an-asset.md",
+      "read_scope": "Title, answer and section headings",
+      "coverage": "Launch and annual operating scope for asset issuance.",
+      "differentiation": "No generic token minting, issuance budget or asset structuring walkthrough in the new article."
+    },
+    {
+      "path": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing/content/blog/what-are-hidden-costs-in-tokenization-services.md",
+      "read_scope": "Title, answer and section headings",
+      "coverage": "Lifecycle operation, exceptions and provider switching.",
+      "differentiation": "Migration discussion is specifically about order cutoffs, outstanding fills, reservations, late deposits and authoritative ledger control."
+    }
+  ],
+  "competitor_articles": [
+    {
+      "publisher": "HollaEx",
+      "title": "The Ultimate Guide To White-Label Crypto Exchange Cost",
+      "url": "https://www.hollaex.com/blog/the-ultimate-guide-to-white-label-crypto-exchange-cost",
+      "access": "Substantive body accessible; page reports publication August 7, 2023.",
+      "coverage": ["Software definition and deployment", "Cost drivers and integrations", "Wallet security and custom assets", "OTC pricing and hedging", "Development process and DeFi expansion"],
+      "editorial_assessment": "Broad vendor-led feature and benefits guide. Adds little buyer acceptance evidence for competing order states or liability reconciliation.",
+      "limits": "Marketing claims, maturity and security assertions were not independently tested. Linked videos and demos were not reviewed. Historical commercial terms were not reused."
+    },
+    {
+      "publisher": "PipValley",
+      "title": "White Label Crypto Exchange: Cost and Licensing",
+      "url": "https://pipvalley.com/guides/white-label-crypto-exchange",
+      "access": "Substantive article accessible; page reports publication October 12, 2026.",
+      "coverage": ["Core modules and vendor categories", "Published vendor cost comparisons", "Licence scope", "Hosted versus self-hosted", "Custody, audits, data and contract checklist"],
+      "editorial_assessment": "Useful separation of software and operating permission. Procurement checklist remains higher level than a failure-case test plan.",
+      "limits": "Publisher identifies itself as a web design studio and discloses no exchange website client case study. Cost and licensing summaries were not treated as primary legal evidence."
+    },
+    {
+      "publisher": "BitPolaris",
+      "title": "White-label crypto exchange software: meaning and cost",
+      "url": "https://bitpolaris.com/insights/white-label-crypto-exchange-explained/",
+      "access": "Substantive body, deployment comparison, migration discussion and FAQ accessible.",
+      "coverage": ["Hosted operational perimeter", "Keys and record ownership", "Revenue share and source licensing", "Self-hosting trade-offs", "Hosted-to-self-hosted transition"],
+      "editorial_assessment": "Strong control and exit angle. Uses a narrow hosted-only definition of white-label, which is not adopted as a universal industry definition.",
+      "limits": "Vendor-authored comparisons, key-control descriptions and migration timing are company claims. No deployment, keys or contract were inspected."
+    },
+    {
+      "publisher": "Investing in the Web",
+      "title": "Best White Label Crypto Exchanges & Providers (2026)",
+      "url": "https://investingintheweb.com/brokers/best-white-label-crypto-exchange/",
+      "access": "Substantive provider profiles, licensing discussion, risks and FAQ accessible.",
+      "coverage": ["Provider shortlist", "Published commercial models", "Technology versus operator permissions", "Alternative crypto-as-a-service model", "Operational risk and reference checks"],
+      "editorial_assessment": "Useful model contrast, but provider rankings and licensing assertions require separate validation. New article avoids rankings and focuses on role allocation.",
+      "limits": "No hands-on supplier testing performed in this task. Company footprint, certifications, performance and licence status in the comparison were not independently established."
+    },
+    {
+      "publisher": "CryptoLicenses.net",
+      "title": "White Label Crypto Exchange: Licensing & Launch Guide 2026",
+      "url": "https://cryptolicenses.net/crypto-licenses/white-label-exchange/",
+      "access": "Substantive body, regional tables, launch process, cost sections and FAQ text accessible; page reports update October 6, 2026.",
+      "coverage": ["Build versus buy", "Regional licensing claims", "Launch dependencies", "Budget categories", "IP, data and exit terms"],
+      "editorial_assessment": "Contains blanket claims that every operator needs independent permission and inconsistent regional and capital summaries. These are not adopted. Actual activities, entities and product perimeter are assessed using primary materials instead.",
+      "limits": "Commercial legal-service guide, not authoritative law. Claimed enforcement totals, market metrics and jurisdiction shortcuts were not verified or reproduced."
+    },
+    {
+      "publisher": "Pharos Production",
+      "title": "How to Build a Crypto Exchange in 2026",
+      "url": "https://pharosproduction.com/insights/engineering/how-to-build-a-crypto-exchange/",
+      "access": "Substantive architecture, feature, build-versus-buy, security, roadmap and FAQ sections accessible.",
+      "coverage": ["CEX, DEX and hybrid architecture", "Order types and core systems", "White-label versus custom scope", "Security and liquidity", "Launch roadmap and operating mistakes"],
+      "editorial_assessment": "Technical breadth helps identify scope, but blanket custody claims for DEXs and proof-of-reserves language should not replace fact-specific control and liability assessment.",
+      "limits": "Provider's build statistics, benchmarks and budget ranges were not independently tested. Suggested stacks and timelines are not universal requirements."
+    },
+    {
+      "publisher": "AlphaPoint",
+      "title": "White Label Crypto Exchange Cost: What You Pay For and Why",
+      "url": "https://alphapoint.com/blog/white-label-crypto-exchange-cost",
+      "discovered_url": "https://alphapoint.com/blog/white-label-crypto-exchange-cost-what-you-pay-for-and-why",
+      "access": "Substantive full article text accessible. Discovered URL redirects to recorded URL; counted once.",
+      "coverage": ["Setup, recurring and revenue-share models", "Custom build comparison", "Engine complexity", "Integration, liquidity and support drivers", "Licensing outside software scope"],
+      "editorial_assessment": "Strong scope-driver breakdown. New draft adds enforceable acceptance evidence and distinguishes technology-only from partner-led arrangements.",
+      "limits": "Search metadata gave a different date from the opened canonical page, which displayed February 16, 2024. No assertion of freshness is based on that date. Vendor security and cost-benefit claims are not independently validated."
+    },
+    {
+      "publisher": "Crypto Infrastructure",
+      "title": "White Label Crypto Exchange: Cost, Providers and What You Actually Get",
+      "url": "https://cryptoinfrastructure.io/white-label-crypto-exchange/",
+      "access": "Substantive article, deployment models, cost exclusions, licensing, provider comparison and exit checklist accessible; page reports publication October 17, 2026 and update November 13, 2026.",
+      "coverage": ["Software versus embedded service", "Included versus separately contracted components", "Revenue-share basis", "Regional requirements", "Keys, data, network dependency and termination"],
+      "editorial_assessment": "Closest coverage overlap. New draft differentiates through order-state failure hook, detailed balance/exposure boundaries, responsibility allocation, test stop conditions and trading cutover procedure.",
+      "limits": "Article states no hands-on provider tests. Licence, pricing and client claims remain secondary material. No numerical examples or vendor rankings carried into the draft."
+    }
+  ],
+  "additional_access_attempts": [
+    {
+      "title_from_search": "White Label Crypto Exchange Platform: What It Is and How to Choose | Hertiv blog",
+      "url": "https://www.hertiv.com/blog/white-label-crypto-exchange-platform",
+      "result": "Web open returned inaccessible/internal error. Search snippet only; not counted or relied on for body coverage."
+    },
+    {
+      "title_from_search": "How to Start a Crypto Exchange: Licensing, Tech and Costs",
+      "url": "https://coinexplainer.com/learn/how-to-start-crypto-exchange/",
+      "result": "Web open returned inaccessible/internal error. Not counted as read."
+    },
+    {
+      "title_from_search": "How to start a crypto exchange: paths and costs",
+      "url": "https://app.hypr.markets/blog/how-to-start-a-crypto-exchange",
+      "result": "Web open returned inaccessible/internal error. Not counted as read."
+    },
+    {
+      "title_from_search": "How much does a white-label crypto exchange cost? | BT365 Articles",
+      "url": "https://bt365.ai/articles/what-a-white-label-crypto-exchange-costs/",
+      "result": "Web open returned inaccessible/internal error. Not counted as read."
+    }
+  ],
+  "primary_sources": [
+    {
+      "id": "FINCEN_SOFTWARE",
+      "title": "Application of FinCEN's Regulations to Virtual Currency Software Development and Certain Investment Activity",
+      "url": "https://www.fincen.gov/resources/statutes-regulations/administrative-rulings/application-fincens-regulations-virtual/",
+      "access": "Opened substantive ruling text.",
+      "scope": "US BSA ruling; producing and distributing software in itself distinguished from acceptance and transmission of value.",
+      "limit": "Fact-specific ruling, not a comprehensive licence assessment for every exchange or jurisdiction."
+    },
+    {
+      "id": "FINCEN_CVC",
+      "title": "Application of FinCEN's Regulations to Certain Business Models Involving Convertible Virtual Currencies",
+      "url": "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
+      "access": "Official PDF opened and text accessible.",
+      "scope": "Business-model and facts-based application of US BSA rules.",
+      "limit": "Not a complete account of state transmission, securities, derivatives or foreign obligations."
+    },
+    {
+      "id": "MICA_AUTHORISATION",
+      "title": "Article 59 Authorisation",
+      "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-59-authorisation",
+      "access": "Full article text opened on ESMA.",
+      "scope": "CASP authorisation and specified financial-entity route under Article 60; permissions specify services.",
+      "limit": "Applies within MiCA's perimeter; does not grant general permission to trade every instrument."
+    },
+    {
+      "id": "MICA_OUTSOURCING",
+      "title": "Article 73 Outsourcing",
+      "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-73-outsourcing",
+      "access": "Full article text opened on ESMA.",
+      "scope": "Outsourcing responsibility, oversight, information access, written agreements, contingency and exit planning.",
+      "limit": "This is the CASP's outsourcing obligation, not a universal claim that every technology supplier is itself a CASP."
+    },
+    {
+      "id": "MICA_SCOPE",
+      "title": "Article 2 Scope",
+      "url": "https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-2-scope",
+      "access": "Full article text opened on ESMA.",
+      "scope": "Financial instruments excluded from MiCA's crypto-asset scope.",
+      "limit": "Does not classify a particular token or settle the securities-law permissions for that token."
+    },
+    {
+      "id": "FCA_REGISTER",
+      "title": "Cryptoassets: Who needs to register",
+      "url": "https://www.fca.org.uk/firms/cryptoassets/who-needs-register",
+      "access": "Substantive registration and financial-promotion sections opened.",
+      "scope": "Carrying on UK business test and separate promotions considerations.",
+      "limit": "Article does not claim that customer residence alone establishes the AML registration perimeter; future-regime timing is not asserted."
+    },
+    {
+      "id": "FCA_AML",
+      "title": "Cryptoassets: AML / CTF regime",
+      "url": "https://www.fca.org.uk/firms/financial-crime/money-laundering-terrorist-financing/cryptoassets-aml-ctf-regime",
+      "access": "Official page opened; registration statement also visible in search text.",
+      "scope": "Registration under the AML regime is not recommendation or endorsement.",
+      "limit": "Not used to imply investment protection, universal authorisation or coverage for an affiliate."
+    },
+    {
+      "id": "NIST_CSF",
+      "title": "The NIST Cybersecurity Framework (CSF) 2.0",
+      "url": "https://www.nist.gov/publications/nist-cybersecurity-framework-csf-20",
+      "access": "Publication page and abstract opened.",
+      "scope": "High-level cybersecurity outcomes and risk-management taxonomy; does not prescribe implementation.",
+      "limit": "Used as an organising framework, not as certification of a supplier or deployment."
+    }
+  ],
+  "primary_access_limits": [
+    {
+      "urls": ["https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng", "https://eur-lex.europa.eu/eli/reg/2023/1114/2024-01-09/eng", "https://eur-lex.europa.eu/eli/reg/2023/1114/2024-01-09/eng/pdf"],
+      "result": "Direct opens presented JavaScript/anti-robot verification. Search exposed extracts, but draft citations use readable ESMA primary article texts instead."
+    },
+    {
+      "url": "https://csrc.nist.gov/pubs/sp/1305/final",
+      "result": "Direct open inaccessible. Not included in sourceReferences or used as the cited standard; readable NIST CSF publication page used instead."
+    }
+  ],
+  "claim_source_matrix": [
+    {
+      "claim": "Software rights do not themselves grant financial-service permission; a software producer is not automatically a money transmitter.",
+      "sources": ["FINCEN_SOFTWARE", "FINCEN_CVC"],
+      "draft_location": "Separate Software Rights From Regulatory Permission",
+      "treatment": "Jurisdiction and source limits stated in the same paragraph."
+    },
+    {
+      "claim": "MiCA authorisation includes a specified financial-entity route rather than requiring every entity to use an identical new CASP application path.",
+      "sources": ["MICA_AUTHORISATION"],
+      "draft_location": "Separate Software Rights From Regulatory Permission",
+      "treatment": "No universal licence transfer or exemption claimed."
+    },
+    {
+      "claim": "Outsourcing does not transfer the CASP's regulatory responsibility and requires contingency and exit planning.",
+      "sources": ["MICA_OUTSOURCING"],
+      "draft_location": "Separate Software Rights From Regulatory Permission",
+      "treatment": "Limited expressly to outsourcing crypto-asset service providers."
+    },
+    {
+      "claim": "Financial-instrument crypto-assets are outside MiCA's asset scope, so a CASP permission is not universal securities trading permission.",
+      "sources": ["MICA_SCOPE"],
+      "draft_location": "Separate Software Rights From Regulatory Permission",
+      "treatment": "Instrument classification and venue route left for qualified assessment."
+    },
+    {
+      "claim": "UK AML registration and financial promotion perimeters should not be collapsed into customer residence alone; registration is not endorsement.",
+      "sources": ["FCA_REGISTER", "FCA_AML"],
+      "draft_location": "Separate Software Rights From Regulatory Permission",
+      "treatment": "Advises checking regime and commencement provisions; no unsupported launch-date claim."
+    },
+    {
+      "claim": "NIST CSF is suitable for organising risk outcomes, not proof of a certified deployment.",
+      "sources": ["NIST_CSF"],
+      "draft_location": "Operations Continue When Trading Stops",
+      "treatment": "Separates framework from scoped evidence about implementation."
+    },
+    {
+      "claim": "Responsibility matrix, cost taxonomy, ledger controls, risk tests and migration gates are recommended buyer requirements.",
+      "sources": [],
+      "draft_location": "Responsibility matrix, budget, boundaries, tests, migration and RFP sections",
+      "treatment": "Original procurement synthesis. Intro identifies tests and RFP as recommendations, not vendor capabilities, legal mandates or measured market statistics."
+    },
+    {
+      "claim": "A partner may provide specified services under its own permissions without automatically covering unrelated brand-owner activities.",
+      "sources": ["FINCEN_SOFTWARE", "FINCEN_CVC", "MICA_AUTHORISATION", "MICA_OUTSOURCING", "FCA_REGISTER"],
+      "draft_location": "Partner-led model paragraph and FAQ",
+      "treatment": "Conditional procurement conclusion, not approval of any arrangement. Requires entity, activity, territory, agreements and qualified legal assessment."
+    }
+  ],
+  "validation": {
+    "body_word_count_whitespace_delimited": 2876,
+    "frontmatter_values_quoted_single_line": true,
+    "all_reference_article_frontmatter_keys_present": true,
+    "faq_pairs": 8,
+    "requested_date_flags_image_paths_and_cta_checked": true,
+    "numerical_price_patterns_in_markdown": false,
+    "commercial_external_links_in_body": false,
+    "em_dashes_in_markdown": false,
+    "primary_url_list_matches_sourceReferences": true,
+    "research_json_parsed_successfully": true,
+    "git_build_deploy_performed": false
+  },
+  "limitations": [
+    "No supplier quotes, signed terms, regulated-entity register searches, hands-on engine tests, security reports or custody agreements were obtained.",
+    "No universal numerical cost, launch timetable, licence coverage, insurance protection, liquidity commitment or benchmark is asserted.",
+    "Legal materials are scoped examples, not a global legal opinion or exhaustive jurisdiction survey.",
+    "The article recommends tests but does not report them as executed against a platform.",
+    "The requested thumbnail path is metadata only; this work does not create or modify the image.",
+    "Production content was inspected read-only. All task outputs are confined to the requested drafts folder."
+  ]
+}

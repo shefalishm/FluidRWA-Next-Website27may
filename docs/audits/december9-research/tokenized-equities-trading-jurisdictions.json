@@ -1,0 +1,49 @@
+{
+  "article":"tokenized-equities-trading-jurisdictions",
+  "reviewDate":"2026-12-09",
+  "queries":["jurisdictions allowing tokenized equities trading","tokenized stocks availability by country"],
+  "googleObservation":{
+    "method":"Signed-in native Chrome Google Search, exact first query. Personalised India results. Expanded AI Overview and its nine-site source panel.",
+    "organicResultsShown":8,
+    "limits":"Eight organic result entries plus a video block were visible, not ten organic articles. This is one personalised observation, not a universal rank or Bing/Copilot citation result.",
+    "organicUrls":["https://investax.io/blog/leading-jurisdictions-for-tokenized-real-world-assets","https://bacsociety.com/en/how-to-choose-the-right-jurisdiction-for-tokenization-the-most-important-decision-before-issuing-a-token/","https://www.ir-impact.com/2026/11/tokenized-equities-a-checklist-for-ir-teams/","https://www.libertum.io/en/tokenization-regulation/","https://tokeny.com/wp-content/uploads/2019/01/TOKENIZED-SECURITIES.pdf","https://www.legal500.com/intelligence/united-states/corporate-commercial-law/tokenized-stock-trading-is-here-public-companies-have-30-days-to-say-no","https://www.chainalysis.com/glossary/asset-tokenization/","https://www.tdsecurities.com/ca/en/tokenized-equities-deep-dive"],
+    "aiSourcesObserved":["https://www.iosco.org/library/pubdocs/pdf/IOSCOPD832.pdf","https://www.chainalysis.com/glossary/asset-tokenization/","https://www.libertum.io/en/tokenization-regulation/","https://www.ir-impact.com/2026/11/tokenized-equities-a-checklist-for-ir-teams/","Yahoo Finance YouTube video: title The SEC didn't need Congress. US stocks are heading onto ...; full video URL not captured","https://www.legal500.com/intelligence/united-states/corporate-commercial-law/tokenized-stock-trading-is-here-public-companies-have-30-days-to-say-no","https://bacsociety.com/en/how-to-choose-the-right-jurisdiction-for-tokenization-the-most-important-decision-before-issuing-a-token/","https://trilegal.com/news-insights/thought-leadership/tokenisation-in-india-explained-what-it-means-for-securities-regulation-and-investors/","https://legal.economictimes.indiatimes.com/news/regulators/sebi-rules-out-immediate-24x7-trading-says-equity-tokenisation-unfeasible-at-current-scale-chairman-tuhin-kanta-pandey/135960552"]
+  },
+  "coverageRead":[
+    {"publisher":"InvestaX","coverage":"Six jurisdictions, policy frameworks, market examples, business considerations and licensing. Its pre-September US discussion is not adopted as current."},
+    {"publisher":"BACS","coverage":"Jurisdiction choice, issuer/asset/investor/venue/custodian locations, tax substance, banking, custody and enforcement. These useful categories inform the buyer workflow, not a legal conclusion."},
+    {"publisher":"IR Impact","coverage":"Issuer notices, objection escalation, management and IR coordination, rights and transfer-agent responsibilities."},
+    {"publisher":"Libertum","coverage":"Six-market classification table, technology neutrality, separate UAE zones, local-only licence scope and software/legal-service boundaries."},
+    {"publisher":"Tokeny","coverage":"2019 handbook accessed as PDF; historical issuance and venue taxonomy only. Not relied on for current law."},
+    {"publisher":"Legal 500 / Foley Hoag","coverage":"September order scope, conditional status, issuer notice/objection, synthetic exclusions, primary/secondary distinction and venue notice limitations."},
+    {"publisher":"Chainalysis","coverage":"Tokenization process, securities classification, MiFID/MiCA boundary, AML and ongoing blockchain controls. Broad claims about automatic efficiency and market access not adopted."},
+    {"publisher":"TD Securities","coverage":"Wrapper, ADR-like, SPV, synthetic and native models, price discovery, reporting, netting, prefunding and execution risks. Historical observations are not presented as current product status."},
+    {"publisher":"Trilegal","coverage":"India securities classification, corporate-bond pilots, depository records, key management and legal questions. Pilot scope independently checked against SEBI FAQ."},
+    {"publisher":"Castle Labs","url":"https://castlelabs.io/research/tokenized-stocks","coverage":"Issuer-by-country eligibility table, primary versus secondary access, legal structures and dated sources; onchain supply methodology not reused."},
+    {"publisher":"Blockchainreporter","url":"https://blockchainreporter.net/where-to-buy-tokenized-stocks/","coverage":"Platform availability, live versus planned routes, rights and operational risks. Totals and product availability claims not copied without primary evidence."},
+    {"publisher":"Tokenized Wire","url":"https://tokenizedwire.com/explainers/who-can-buy-tokenized-stocks/","coverage":"US-person definitions, distinct legal products within one brand, redemption gating and backing-source distinctions."},
+    {"publisher":"OnchainBeat","url":"https://onchainbeat.com/tokenized-stocks/","coverage":"Issuer versus venue availability and source-linked status table. Its aggregate counts not adopted."},
+    {"publisher":"CoinGecko","url":"https://www.coingecko.com/learn/what-are-tokenized-stocks","coverage":"Models, benefits, risks, platforms and FAQs. Some forward-looking US statements conflict with later order; primary dated materials take precedence."},
+    {"publisher":"Bloom","url":"https://bloom.markets/blogs/best-tokenized-stock-platforms","coverage":"Availability, custody, issuer, trading hours, distributions and India/UK access. Vendor-authored comparison, not independent assurance."},
+    {"publisher":"BlockColumn","url":"https://blockcolumn.com/tokenization/tokenized-stocks-us-availability/","coverage":"US exclusion table and broker distinction. The one-route headline is not treated as exhaustive current evidence."},
+    {"publisher":"King & Spalding","url":"https://www.kslaw.com/insights/articles/sec-issues-innovation-exemption%E2%80%9D-for-trading-tokenized-securities","coverage":"Exemption operating conditions, participant boundaries, change authority and disclosure."},
+    {"publisher":"O'Melveny","url":"https://omm.com/insights/alerts-publications/tokenized-trading-of-listed-shares-what-public-companies-should-know-about-the-sec-s-innovation-exemption/","coverage":"Issuer objection process, equivalent rights and synthetic exclusions."}
+  ],
+  "accessLimits":["IOSCO PDF was visible as an AI citation but direct document access failed. Its totals are not adopted.","YouTube and ETLegalWorld appeared in AI sources, but full content was not read; not counted as independently reviewed supporting evidence.","No venue onboarding, securities transaction or wallet action was executed. Product availability summaries are issuer statements, not account-specific eligibility decisions."],
+  "primaryChecks":[
+    {"url":"https://www.govinfo.gov/content/pkg/FR-2026-09-22/html/2026-19388.htm","scope":"September 17, 2026 conditional order, exclusion of synthetic linked exposure, equivalent rights, stated end date September 17, 2031 subject to modification."},
+    {"url":"https://www.sec.gov/about/divisions-offices/division-trading-markets/innovation-exemption","scope":"Notice-list inclusion is not proof of qualification or conditions being met."},
+    {"url":"https://www.esma.europa.eu/esmas-activities/digital-finance-and-innovation/dlt-pilot-regime","scope":"MiFID financial instruments, DLT MTF/SS/TSS categories; not a general crypto or retail-access passport."},
+    {"url":"https://www.finma.ch/en/authorisation/fintech/dlt-handelssystem","scope":"Facility licensing and activity scope; not holder eligibility for every issuer."},
+    {"url":"https://www.fca.org.uk/firms/innovation/digital-securities-sandbox","scope":"Equities can be in scope; activity after Gate 2 is live, entrant permissions still need checking."},
+    {"url":"https://www.mas.gov.sg/-/media/mas/sectors/guidance/guide-on-the-tokenisation-of-capital-markets-products.pdf","scope":"November 14, 2025 guide; separate offering, market and custody roles."},
+    {"url":"https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/doc?lang=EN&refNo=23EC52","scope":"November 2, 2023 securities-related activity circular."},
+    {"url":"https://apps.sfc.hk/edistributionWeb/api/circular/list-content/circular/doc?lang=EN&refNo=26EC22","scope":"Authorised-product circular revised April 20, 2026; not all stock tokens."},
+    {"url":"https://www.adgm.com/financial-services-regulatory-authority/listing-authority/deemed-securities","scope":"Classification list expressly not offer/prospectus approval."},
+    {"url":"https://www.sebi.gov.in/sebi_data/faqfiles/sep-2026/1789049630065.pdf","scope":"Permissioned corporate-bond pilot, existing depository infrastructure; not evidence of general offshore equity access."},
+    {"url":"https://docs.ondo.finance/ondo-stocks/eligibility","scope":"US and named-jurisdiction prohibitions plus jurisdiction-specific investor classes; issuer policy, not legal advice."},
+    {"url":"https://docs.xstocks.fi/docs/product-legal-overview","scope":"Issuer describes tracker-certificate model, no shareholder votes, EEA licensed distribution and US exclusion; collateral claims not independently audited here."},
+    {"url":"https://docs.robinhood.com/rhj/restricted-jurisdictions/","scope":"Specific Jersey product restrictions, not every Robinhood product."}
+  ],
+  "originalBuyerTools":["Four separate access questions","Framework versus actual product matrix","Investor/product/venue/exit sentence","Versioned eligibility file","Seven failure and exit rehearsals","Change-trigger workflow"]
+}

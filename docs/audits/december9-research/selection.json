@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-09",
+  "source": "/Users/shefalisharma/Downloads/fluidrwa.com_AITopicsTopOpportunityQueries_12_8_2026.csv",
+  "selection": "Next five distinct intents after the December 8 batch, preserving source order. Country availability is combined with jurisdiction access rather than creating a duplicate article.",
+  "articles": [
+    {"slug":"white-label-crypto-trading-platform-cost","query":"white label crypto trading platform cost","citationRange":"101-500"},
+    {"slug":"onchain-crypto-explained","query":"onchain crypto","citationRange":"101-500"},
+    {"slug":"hyperledger-besu-buyer-guide","query":"hyperledger besu","citationRange":"101-500"},
+    {"slug":"security-token-issuance-cost","query":"cost of issuing a security token","citationRange":"101-500"},
+    {"slug":"tokenized-equities-trading-jurisdictions","query":"jurisdictions allowing tokenized equities trading","combinedQuery":"tokenized stocks availability by country","citationRange":"101-500"},
+    {"slug":"alphapoint-vs-hollaex-vs-shift-markets-exchange-software","kind":"Vendor comparison, exchange software"},
+    {"slug":"tokensoft-vs-vertalo-vs-tokeny-issuance-operations","kind":"Vendor comparison, issuer operations"},
+    {"slug":"warmly-vs-rb2b-vs-leadfeeder-sales-signals","kind":"Vendor comparison, B2B sales signals"}
+  ],
+  "limitations": "The Bing citation range describes the exported query opportunity, not current FluidRWA citations, search volume or a traffic forecast. No arbitrary word-count percentage is promised."
+}

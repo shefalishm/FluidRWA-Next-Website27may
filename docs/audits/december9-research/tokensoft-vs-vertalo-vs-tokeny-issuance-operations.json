@@ -1,0 +1,320 @@
+{
+  "private": true,
+  "articleSlug": "tokensoft-vs-vertalo-vs-tokeny-issuance-operations",
+  "articleTitle": "Tokensoft vs Vertalo vs Tokeny: Security-Token Issuance and Operations",
+  "researchDate": "2026-12-09",
+  "accessDate": "2026-12-09",
+  "dateBasis": "User-provided working environment date; no independent server-time assertion.",
+  "scope": "Security-token issuance, official holder record, transfer authority and post-close responsibilities. Not a universal platform ranking, investment comparison or legal-status certification.",
+  "method": {
+    "coreSubstantivePagesRead": 10,
+    "additionalVerification": "Supplementary official pages were also opened to resolve corporate identity, source conflicts, legal status and product-layer boundaries. They are listed separately rather than omitted or represented as snippets.",
+    "actualAccessMeaning": "Opened through web tool and read relevant extracted substantive text. Long PDFs were inspected in relevant extracted sections, not read cover to cover. No private procurement terms or production system accessed.",
+    "queries": [
+      "Tokensoft 2026 Chain company acquisition transfer agent security tokens",
+      "Vertalo transfer agent digital securities platform official",
+      "Tokeny acquired Apex Group 2026 T-REX official",
+      "site.tokensoft.com Chain rebrand acquisition 2026 Tokensoft",
+      "site.apexgroup.com Tokeny majority stake May 2025 T-REX Ledger 2026",
+      "Tokensoft acquired Chain rebranded Chain 2025 2026",
+      "site.tokeny.com T-REX Ledger 2026",
+      "site.apexgroup.com T-REX 2026",
+      "site.tokensoft.com legal Tokensoft Transfer Agent LLC transfer agent",
+      "site.inx.co Tokensoft Transfer Agent acquisition rename transfer agent 2021 2022",
+      "site.sec.gov Tokensoft INX acquisition",
+      "site.vertalo.com acquisition rebrand 2026 Vertalo",
+      "site.tokeny.com Tokeny Solutions S.A. legal",
+      "site.sec.gov VERTALO, INC. 2026 transfer agent",
+      "site.inx.co INX Transfer Agent 2026"
+    ],
+    "originalContribution": "Record-precedence decision, engagement matrix, subscription story, transfer bypass tests, responsibility schedule, recovery acceptance gate and exit-pack exercise. These are proposed buyer workflows, not completed tests or vendor-certified behavior."
+  },
+  "coreSources": [
+    {
+      "id": "V1",
+      "url": "https://tokensoft.com/",
+      "title": "Tokensoft: Regulated Tokenization, On the Record",
+      "publisher": "Tokensoft",
+      "publishedDate": null,
+      "observedDateMarker": "Copyright 2026; no precise publication date established",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully and read substantive lifecycle, ERC-1404 and historical milestones, extracted lines 1-75.",
+      "webReference": "turn2067view0",
+      "supports": ["Current branding emphasizes securities-tokenization history", "Published issuance and restricted-transfer positioning"],
+      "limits": "Vendor self-description. Historical clients, throughput and fundraise figures were not adopted as independently verified current results. Historical custody product is not represented as currently available."
+    },
+    {
+      "id": "V2",
+      "url": "https://tokensoft.com/blog/transfer-agent-administration.html",
+      "title": "Tokensoft Transfer Agent Administration: On-Chain Cap Tables and Post-Issuance Compliance for Tokenized Securities",
+      "publisher": "Tokensoft",
+      "publishedDate": "2026-04-10",
+      "author": "Mason Borda",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully and read administration model, restriction claims, distribution and key-ceremony sections, extracted lines 1-46.",
+      "webReference": "turn2067view1",
+      "supports": ["Tokensoft publishes onchain record and administration descriptions", "Article makes broad reconciliation-elimination claims"],
+      "limits": "Not proof of the current regulated service entity or contract. No-reconciliation assertions were narrowed and challenged. Traditional settlement comparisons, SEC approval rhetoric and claims that reverted attempts necessarily create event logs were not adopted."
+    },
+    {
+      "id": "V3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1725882/000121390022000618/ea153368ex99-1_inxlimited.htm",
+      "title": "INX Limited Acquires Tokensoft's Transfer Agent",
+      "publisher": "INX press release filed on SEC EDGAR",
+      "publishedDate": "2022-01-05",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully and read acquisition statement, management transfer and Tokensoft description, extracted lines 10-36.",
+      "webReference": "turn2083view1",
+      "supports": ["INX announced acquisition of Tokensoft Transfer Agent LLC", "The transaction concerned a subsidiary, not acquisition of all Tokensoft technology or Tokensoft Inc."],
+      "limits": "EDGAR hosting does not make the release an SEC endorsement. Historical announcement is not proof of a current appointment or every subsequent group change."
+    },
+    {
+      "id": "V4",
+      "url": "https://www.vertalo.com/onboarding",
+      "title": "Onboarding",
+      "publisher": "Vertalo",
+      "publishedDate": null,
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully; read selectable engagement roles, authorization documents, data intake and compliance boundaries, extracted lines 10-163.",
+      "webReference": "turn2067view3",
+      "supports": ["Transfer agent of record, sub-agent and technology-provider engagement alternatives", "Technology-only arrangement does not automatically appoint Vertalo as official recordkeeper"],
+      "limits": "Public onboarding kit, not an executed customer resolution. Website claim that role changes merely cost a checkbox was not adopted as contractual advice."
+    },
+    {
+      "id": "V5",
+      "url": "https://www.vertalo.com/platform-apis",
+      "title": "Platform & APIs",
+      "publisher": "Vertalo",
+      "publishedDate": null,
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read GraphQL, role model, shared ledger, VSP and tokenization-model descriptions, extracted lines 6-110.",
+      "webReference": "turn2067view2",
+      "supports": ["GraphQL integration surface and VSP positioning", "Public descriptions encompass several recordkeeping models"],
+      "limits": "No integration was executed. Page's onchain home-base language is not treated as definitive for current deployed record architecture because of V6."
+    },
+    {
+      "id": "V6",
+      "url": "https://www.sec.gov/comments/S7-2026-30/s7202630-1029899-3402487.pdf",
+      "title": "Vertalo, Inc. comment on proposed Transfer Agent Rules",
+      "publisher": "Vertalo submission hosted by SEC",
+      "publishedDate": "2026-09-06",
+      "accessDate": "2026-12-09",
+      "actualAccess": "PDF opened successfully; read opening correction, identity and scope discussion and initial architecture discussion, extracted PDF pages 0-6. No claim to have read all 105 pages.",
+      "webReference": "turn2097view1",
+      "supports": ["Explicit correction describes master securityholder file as offchain shared ledger with onchain component", "Vertalo identifies itself as a registered transfer agent and distinguishes infrastructure licensing"],
+      "limits": "Company comment, not SEC finding, adopted rule or independent system audit. Proposed rule references remain proposals; none presented as enacted requirements."
+    },
+    {
+      "id": "V7",
+      "url": "https://tokeny.com/general-terms-of-service/",
+      "title": "General Terms of Service",
+      "publisher": "Tokeny",
+      "publishedDate": null,
+      "observedLastUpdate": "2025-03-12",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read introduction, contractual document precedence and service scope, extracted lines 4-86.",
+      "webReference": "turn2097view0",
+      "supports": ["Legal name Tokeny S.à r.l., commercial name Tokeny Solutions", "Technology services generally offered as SaaS to professional clients", "Purchase order scopes actual services"],
+      "limits": "Public terms may be superseded by current negotiated terms. No claim of absence of all permissions or licenses; article only rejects inference from software to permission."
+    },
+    {
+      "id": "V8",
+      "url": "https://docs.tokeny.com/docs/servicing-app",
+      "title": "Servicing App",
+      "publisher": "Tokeny documentation",
+      "publishedDate": null,
+      "observedUpdateLabel": "Updated 6 months ago; not converted into an invented precise date",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully; read issuer-and-agent scope, deployment, rules, agent permissions, recovery, token actions, cap table and distribution sections through open and find, extracted lines 29-151.",
+      "webReference": "turn2091view3 / turn2091view4",
+      "supports": ["Software enables issuer and appointed-agent lifecycle tasks", "Freeze, recovery, forced transfer and supply actions are documented capabilities"],
+      "limits": "No live system test. Interface capability does not establish a service appointment, default permission, successful integration, universal venue support or actual liquidity."
+    },
+    {
+      "id": "V9",
+      "url": "https://www.apexgroup.com/insights/apex-group-acquires-majority-stake-in-tokeny-to-catalyse-widespread-industry-tokenisation-adoption/",
+      "title": "Apex Group acquires majority stake in Tokeny to catalyse widespread industry tokenisation adoption",
+      "publisher": "Apex Group",
+      "publishedDate": "2025-05-21",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully and revisited acquisition body around extracted lines 270-280, not just the site navigation.",
+      "webReference": "turn2080view4",
+      "supports": ["Announced majority-stake acquisition", "Announcement describes planned later path to full control"],
+      "limits": "Does not establish completion of every future ownership step, identical contracting entities, guaranteed backing or inclusion of all Apex services."
+    },
+    {
+      "id": "V10",
+      "url": "https://t-rex.network/docs/t-rex-network/t-rex-ledger",
+      "title": "T-REX Ledger",
+      "publisher": "T-REX Network documentation",
+      "publishedDate": null,
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully and read purpose, OP Stack terminology, canonical issuance, external-chain representation and testnet-flow language, extracted lines 38-107.",
+      "webReference": "turn2083view2",
+      "supports": ["Ledger is a distinct network infrastructure layer", "Documentation uses OP Stack terminology", "Documentation explicitly refers to testnet flows"],
+      "limits": "Not evidence of an observed production mainnet or legally authoritative record for a particular security. Claims of no desynchronization and institutional guarantees were not adopted."
+    }
+  ],
+  "supplementalOfficialAccess": [
+    {
+      "id": "S1",
+      "url": "https://www.inx.co/wp-content/uploads/2025/04/annual-mda-english-2024.pdf",
+      "publishedDate": "2025-03-27",
+      "accessDate": "2026-12-09",
+      "actualAccess": "PDF opened; read subsidiary description near PDF page 4 using find.",
+      "webReference": "turn2094view0",
+      "claim": "Later INX disclosure identifies INX Transfer Agent LLC.",
+      "limit": "Source says previously named TokenSoft LLC rather than precisely repeating the acquired entity name in V3. Article avoids inferring a new certificate-level name-change chronology. No current group-wide ownership guarantee."
+    },
+    {
+      "id": "S2",
+      "url": "https://www.polygon.technology/customers/t-rex-network",
+      "publishedDate": "2026-07-14",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened; read customer-story body, architecture description and testnet/mainnet language around extracted lines 125-157.",
+      "webReference": "turn2083view3",
+      "claim": "Partner source describes Polygon CDK initiative, testnet and planned mainnet launch.",
+      "limit": "Partner case study. Its architecture description differs from V10 and its future launch timing is not proof that launch occurred. Financial-scale and commitment figures excluded."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1793379/000179337926000001/0001793379-26-000001-index.htm",
+      "publishedDate": "2026-07-16",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read filing index, form type, filer and period.",
+      "webReference": "turn2097view2",
+      "claim": "Vertalo, Inc. has an EDGAR transfer-agent annual filing record.",
+      "limit": "Filing index is not an SEC endorsement, comprehensive current-status certification or examination result. Underlying form was not separately read."
+    },
+    {
+      "id": "S4",
+      "url": "https://eips.ethereum.org/EIPS/eip-3643",
+      "createdDate": "2021-07-09",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read abstract and interface requirements, extracted lines 33-66.",
+      "webReference": "turn2071view2",
+      "claim": "Identity, compliance and administrative interfaces in the standard.",
+      "limit": "Final interface standard is not a provider license, implementation audit or legal approval."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "publishedDate": "2026-01-28",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read issuer-sponsored recordkeeping models, extracted lines 20-45.",
+      "webReference": "turn2071view3",
+      "claim": "Different onchain/offchain relationships with the master securityholder file.",
+      "limit": "Staff statement, not vendor approval. Shared with the cost article's research."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.vertalo.com/company",
+      "publishedDate": null,
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and used find to inspect legal footer and company scope.",
+      "webReference": "turn2091view8",
+      "claim": "Current public Vertalo, Inc. branding.",
+      "limit": "No separate Vertalo acquisition or corporate rebranding was established. Absence of evidence is not proof none exists. Coalition participation was not treated as a merger."
+    },
+    {
+      "id": "S7",
+      "url": "https://tokeny.com/",
+      "publishedDate": null,
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened; read issuance, lifecycle, interoperability and Apex references.",
+      "webReference": "turn2071view0",
+      "claim": "Current public Tokeny product positioning.",
+      "limit": "Customer figures, market-standard superiority and guaranteed compliance language not adopted. Homepage showed older news items, so it was not used alone to determine latest network status."
+    },
+    {
+      "id": "S8",
+      "url": "https://docs.tokeny.com/",
+      "publishedDate": null,
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened documentation index; read distinct Platform, Engine APIs, Protocol and ecosystem categories.",
+      "webReference": "turn2071view1",
+      "claim": "Product-layer taxonomy, not an all-in-one license.",
+      "limit": "Navigation page, not counted as a core substantive page."
+    },
+    {
+      "id": "S9",
+      "url": "https://docs.tokeny.com/docs/t-rex-platform",
+      "publishedDate": null,
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened through documentation link and revisited overview extraction.",
+      "webReference": "turn2075view3",
+      "claim": "Platform documentation route confirmed.",
+      "limit": "Servicing page V8 provides the substantive lifecycle evidence; overview not counted toward core quota."
+    }
+  ],
+  "failedAccess": [
+    {"url": "https://docs.tokeny.com/docs/servicing-app.md", "accessDate": "2026-12-09", "result": "Web tool returned internal error / not accessible", "treatment": "Not counted as accessed evidence; HTML version V8 was read successfully"}
+  ],
+  "searchOnlyLeadsNotCountedAsRead": [
+    {"url": "https://www.sec.gov/Archives/edgar/data/1794142/000179414221000002/xslFTA1X01/primary_doc.xml", "treatment": "Historical Tokensoft TA filing surfaced in search; no claim of opening or using as current-status proof"},
+    {"url": "https://www.sec.gov/files/ctf-written-vertalo-sec-comment-letter-07-16-2026.pdf", "treatment": "Earlier letter surfaced; September correction V6 read instead"},
+    {"url": "https://www.apexgroup.com/insights/apex-group-chainlink-t-rex-network-and-the-erc-3643-association-demonstrate-interoperable-compliance-for-on-chain-capital-markets-aligned-with-swift-standards/", "treatment": "November initiative surfaced in search; not treated as opened evidence or proof of mainnet availability"},
+    {"url": "https://tokensoft.com/about", "treatment": "Historical product timeline surfaced; not used to infer present product availability"},
+    {"url": "https://www.coindesk.com/business/2022/01/05/inx-continues-spending-spree-with-tokensoft-transfer-agent-acquisition", "treatment": "Secondary acquisition lead; replaced by opened EDGAR release V3"},
+    {"url": "https://www.dataprivacyframework.gov/participant/1369", "treatment": "Privacy-program participation surfaced; not securities-registration evidence"},
+    {"url": "https://chain.com/about", "treatment": "Chain/Onyx search disambiguation only; no verified relationship to Tokensoft established or asserted"}
+  ],
+  "brandEntityProductChecks": [
+    {"subject": "Tokensoft", "finding": "Current site retains Tokensoft name; historical transfer-agent subsidiary was acquired by INX. Software supplier, historical subsidiary and current appointment are not equivalent.", "sources": ["V1", "V2", "V3", "S1"], "unresolved": "Current offering-specific legal entities, registration evidence, supported product package and service appointments must be obtained."},
+    {"subject": "Vertalo", "finding": "Vertalo, Inc. has public transfer-agent filing evidence and explicit alternative engagement roles. Detailed September architecture correction takes precedence over an oversimplified blockchain-only interpretation.", "sources": ["V4", "V5", "V6", "S3", "S6"], "unresolved": "Proposed issue's actual architecture, signed role and precedence policy."},
+    {"subject": "Tokeny", "finding": "Published terms identify Tokeny S.à r.l. and SaaS scope. Apex majority-stake announcement is verified, but future full-control steps are not established as completed. Platform, Engine, Protocol and Network/Ledger are distinct layers.", "sources": ["V7", "V8", "V9", "V10", "S2", "S8"], "unresolved": "Current cap table, current order terms, entity appointments and network architecture/production availability for this issuer."}
+  ],
+  "coverageMatrix": [
+    {"requirement": "Exact entity and product scope", "sections": ["Compare the Proposed Engagements", "Tokensoft", "Vertalo", "Tokeny"], "sources": ["V1", "V3", "V4", "V7", "S1", "S3"], "status": "Covered with unresolved current-contract limits"},
+    {"requirement": "Current brand, acquisition and product changes", "sections": ["Tokensoft", "Tokeny", "Newer T-REX Network Infrastructure Is a Separate Decision"], "sources": ["V3", "V9", "V10", "S1", "S2", "S6"], "status": "Verified announcements separated from unverified future completion and deployment"},
+    {"requirement": "Authoritative holder record", "sections": ["The Decision Is About the Official Record", "Vertalo"], "sources": ["V2", "V5", "V6", "V10", "S5"], "status": "Record-precedence policy proposed; conflicting descriptions retained rather than silently resolved"},
+    {"requirement": "Transfer controls", "sections": ["Compare Transfer Controls Through Bypass Tests"], "sources": ["V1", "V2", "V5", "V8", "S4"], "status": "Capabilities distinguished from actual configured and tested controls"},
+    {"requirement": "Post-close operations", "sections": ["Make Post-Close Responsibilities Visible", "Rehearse Recovery Without Duplicating Entitlements", "Require an Exit Pack Before Launch"], "sources": ["V2", "V4", "V8", "S4"], "status": "Original responsibility matrices and proposed acceptance gates"},
+    {"requirement": "No software-as-license equivalence", "sections": ["Introduction", "Compare the Proposed Engagements", "Tokeny"], "sources": ["V3", "V4", "V7", "S5"], "status": "Explicit throughout"},
+    {"requirement": "No numeric prices or provider rankings", "sections": ["Choose by Unresolved Dependencies"], "sources": [], "status": "No price figures, numerical scores or invented results"}
+  ],
+  "primaryClaimSourceMap": [
+    {"claim": "INX acquired Tokensoft's transfer-agent subsidiary, not all of Tokensoft", "sources": ["V3"], "confidenceBoundary": "Historical transaction directly announced in filed release"},
+    {"claim": "Later reporting identifies INX Transfer Agent LLC", "sources": ["S1"], "confidenceBoundary": "Disclosure naming only; no invented current certificate trail"},
+    {"claim": "Vertalo offers agent-of-record, sub-agent and technology roles", "sources": ["V4"], "confidenceBoundary": "Public kit, subject to actual appointment"},
+    {"claim": "Vertalo describes offchain shared-ledger master file with onchain component", "sources": ["V6"], "confidenceBoundary": "Specific dated correction, not a regulator finding or proof of every deployment"},
+    {"claim": "Tokeny terms identify entity and technology/SaaS scope", "sources": ["V7"], "confidenceBoundary": "Published terms; current negotiated order may differ"},
+    {"claim": "Tokeny documents issuer-and-agent administration capabilities", "sources": ["V8", "S4"], "confidenceBoundary": "Documentation, not observed production tests"},
+    {"claim": "Apex announced majority acquisition and later full-control plan", "sources": ["V9"], "confidenceBoundary": "No assumption full-control plan has completed"},
+    {"claim": "T-REX network sources differ in architecture language and reference testnet/planned mainnet", "sources": ["V10", "S2"], "confidenceBoundary": "Conflict expressly reported; no inferred launch or invented hybrid architecture"},
+    {"claim": "Issuer-sponsored token models can use different official-record relationships", "sources": ["S5"], "confidenceBoundary": "US staff guidance only"}
+  ],
+  "productionReadOnlyReview": {
+    "root": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing",
+    "filesRead": [
+      {"path": "content/blog/how-to-tokenize-real-world-assets.md", "purpose": "Quoted single-line frontmatter convention and adjacent issuer intent"},
+      {"path": "content/blog/tokenized-asset-transfer-agents-fund-administrators.md", "purpose": "Role taxonomy and internal link destination"},
+      {"path": "content/blog/securitize-vs-tokeny-vs-zoniqx-enterprise-tokenization-software.md", "purpose": "Existing broader enterprise software comparison; avoid repeating generic platform positioning"}
+    ],
+    "inventorySearch": "Listed matching Tokeny, issuance and RFP article filenames; listing alone not represented as reading their contents.",
+    "distinctIntent": "This specific vendor trio is compared through official-record responsibility, corporate/entity changes, transfer authority and post-close acceptance workflows. It does not recreate a generic enterprise software comparison.",
+    "internalLinksUsed": ["/blog/tokenized-asset-transfer-agents-fund-administrators"],
+    "writesToProduction": false,
+    "gitBuildDeployPerformed": false
+  },
+  "draftValidation": {
+    "date": "2026-12-09",
+    "bodyWordCount": 2882,
+    "bodyWordCountMethod": "Whitespace-separated words after closing frontmatter; includes headings and tables, excludes frontmatter and FAQs stored there.",
+    "passed": ["Quoted single-line frontmatter", "Required dates and review fields", "Reader and image flags", "Exact title-plus-brand imageAlt", "Matching image and socialImage paths", "Eight FAQ pairs", "Required CTA", "Existing internal article destination", "No commercial external body hyperlinks", "No em dashes", "No numeric pricing patterns", "Valid JSON", "Every sourceReferences URL mapped to accessed evidence"],
+    "notPerformed": ["Build", "Deploy", "Git operations", "Image creation", "Vendor-system tests"]
+  },
+  "explicitLimits": [
+    "No Google ranking, AI citation status or independent search-performance evidence observed or claimed.",
+    "No numerical provider scores, prices, invented totals, savings or user-count claims.",
+    "No vendor system was tested; all demonstrations, failure scenarios and acceptance criteria are proposed.",
+    "No assertion of global legal permission or licensing equivalence across these providers.",
+    "No automatic inclusion of transfer agency, custody, banking, distribution, administration or trading access in a software purchase.",
+    "Acquisition announcements are not proof of every subsequent ownership change or offering-specific appointment.",
+    "No direct registry-certified current legal-status opinion; recent filing evidence and vendor legal materials support bounded descriptions only.",
+    "Product and architecture conflicts were not resolved by guessing. Production network availability remains unverified for the proposed buyer.",
+    "No commercial hyperlinks in public body; exact official URLs retained in sourceReferences and this private file.",
+    "Thumbnail paths are metadata references; no images were generated or existing assets verified.",
+    "This research JSON is private and must not be published as article content."
+  ]
+}

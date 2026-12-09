@@ -1,0 +1,185 @@
+{
+  "private": true,
+  "articleSlug": "security-token-issuance-cost",
+  "articleTitle": "Security Token Issuance Cost: Budgeting the Offering and Its Operating Life",
+  "researchDate": "2026-12-09",
+  "accessDate": "2026-12-09",
+  "dateBasis": "User-provided working environment date; no claim of a separate server timestamp.",
+  "targetQuery": "cost of issuing a security token",
+  "scope": "Offering-specific responsibility and lifecycle workload budgeting without numeric prices, totals, savings estimates or provider rankings.",
+  "method": {
+    "search": "Web search followed by opening official pages and reading extracted substantive text. Search snippets alone were not used as final verification.",
+    "coreSubstantivePagesRead": 9,
+    "accessMeaning": "The exact URL was opened successfully through the web tool. For long documents, relevant extracted sections were read, not every page. No authenticated provider account, private proposal or production system was accessed.",
+    "queries": [
+      "site.sec.gov transfer agents functions master securityholder file tokenized securities January 28 2026",
+      "site.sec.gov private placements rule 506 c verification accredited investors",
+      "site.fatf-gafi.org source of funds risk based approach securities sector",
+      "site.ofac.treasury.gov virtual currency industry sanctions compliance guidance October 2021",
+      "site.sec.gov general solicitation Rule 506 c Form D"
+    ],
+    "originalContribution": "Offering work ledger; accountability-versus-payer matrix; funding acceptance gates; exception acceptance tests; responsibility walkthrough. These are editorial planning recommendations, not source quotations, vendor guarantees or observed results."
+  },
+  "sources": [
+    {
+      "id": "C1",
+      "url": "https://www.sec.gov/newsroom/speeches-statements/corp-fin-statement-tokenized-securities-012826-statement-tokenized-securities",
+      "title": "Statement on Tokenized Securities",
+      "publisher": "SEC staff divisions",
+      "publishedDate": "2026-01-28",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully; read introduction, issuer-sponsored models and beginning of third-party models, extracted lines 20-45.",
+      "webReference": "turn2071view3",
+      "supports": ["Issuer-sponsored and third-party models differ", "Token format does not remove applicable securities-law requirements", "Onchain and offchain records can interact in different ways"],
+      "limits": "Staff statement, not a rule, transaction approval or universal non-US classification."
+    },
+    {
+      "id": "C2",
+      "url": "https://www.sec.gov/about/divisions-offices/division-trading-markets/transfer-agents",
+      "title": "Transfer Agents",
+      "publisher": "SEC",
+      "publishedDate": "2017-10-11",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully and used find to read ownership-record functions, registration scope and ongoing requirements, extracted lines 21-76.",
+      "webReference": "turn2091view5",
+      "supports": ["Transfer agents record ownership changes and maintain holder records", "Registration analysis is scoped to qualifying securities and activities"],
+      "limits": "Older general overview; paired with more recent DLT staff FAQs rather than treated as exhaustive current legal advice."
+    },
+    {
+      "id": "C3",
+      "url": "https://www.sec.gov/rules-regulations/staff-guidance/trading-markets-frequently-asked-questions/frequently-asked-questions-relating-crypto-asset-activities-distributed-ledger-technology",
+      "title": "Frequently Asked Questions Relating to Crypto Asset Activities and Distributed Ledger Technology",
+      "publisher": "SEC Division of Trading and Markets staff",
+      "publishedDate": "2025-05-15",
+      "observedUpdates": "Page includes later marked updates; transfer-agent analysis used Q10 and Q11 only.",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully; read status disclaimer and transfer-agent questions through open and find, especially extracted lines 52-63.",
+      "webReference": "turn2091view6",
+      "supports": ["Transfer-agent registration depends on securities and functions", "DLT may serve as the official master securityholder file or a component subject to applicable requirements", "A duplicate exclusively offchain file is not necessarily required under the staff view"],
+      "limits": "Staff views have no legal force or effect; not used to assert that all token issuers require registered transfer agents."
+    },
+    {
+      "id": "C4",
+      "url": "https://www.sec.gov/resources-small-businesses/capital-raising-building-blocks/assessing-accredited-investors-under-regulation-d",
+      "title": "Assessing Accredited Investors under Regulation D",
+      "publisher": "SEC",
+      "publishedDate": "2025-03-21",
+      "observedReviewedOrUpdatedDate": "2026-04-24",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened successfully; read assessment distinction and verification section via find, extracted lines 25-59.",
+      "webReference": "turn2091view7",
+      "supports": ["Different Regulation D routes use different assessment standards", "Investor eligibility verification is not merely identity verification"],
+      "limits": "No numeric financial eligibility thresholds or timing safe harbors reproduced; issuer-specific counsel review remains necessary."
+    },
+    {
+      "id": "C5",
+      "url": "https://www.sec.gov/resources-small-businesses/exempt-offerings/general-solicitation-rule-506c",
+      "title": "General solicitation - Rule 506(c)",
+      "publisher": "SEC",
+      "publishedDate": "2024-06-21",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read substantive overview, extracted lines 21-30.",
+      "webReference": "turn2091view1",
+      "supports": ["Accredited purchaser and verification conditions", "Restricted-security and filing considerations"],
+      "limits": "Illustrative US offering route, not advice to select it or a complete offering checklist."
+    },
+    {
+      "id": "C6",
+      "url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Rba-securities-sector.html",
+      "title": "Risk-based Approach Guidance for the Securities Sector",
+      "publisher": "FATF",
+      "publishedDate": "2018-10-26",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read publication purpose, non-binding status and explicit warning about subsequent standards revisions, extracted lines 143-180.",
+      "webReference": "turn2083view4",
+      "supports": ["Risk-based approach context", "Guidance has not incorporated subsequent standards revisions"],
+      "limits": "Landing page and PDF are distinct URLs but the same guidance family. The limitation text on the landing page is substantive and is the reason it is retained separately."
+    },
+    {
+      "id": "C7",
+      "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/guidance/RBA-Securities-Sector.pdf",
+      "title": "Guidance for a Risk-Based Approach: Securities Sector",
+      "publisher": "FATF",
+      "publishedDate": "2018-10",
+      "accessDate": "2026-12-09",
+      "actualAccess": "PDF opened successfully; read extracted relevant risk assessment and source-of-funds sections via find, including PDF pages 28 and 31 and third-party funding indicators near page 59. Not a complete cover-to-cover review.",
+      "webReference": "turn2094view2",
+      "supports": ["Source of funds and wealth are risk considerations", "Unexplained third-party funding deserves analysis", "Enhanced due diligence can involve further evidence"],
+      "limits": "Non-binding older guidance; not presented as universal current legal requirements or a mandatory documentary checklist."
+    },
+    {
+      "id": "C8",
+      "url": "https://ofac.treasury.gov/media/913571/download",
+      "title": "Sanctions Compliance Guidance for the Virtual Currency Industry",
+      "publisher": "US Treasury OFAC",
+      "publishedDate": "2021-10",
+      "accessDate": "2026-12-09",
+      "actualAccess": "PDF opened successfully; read introduction and extracted internal-control, screening and investigation sections, including PDF pages 15-20. Not a complete sanctions-program audit.",
+      "webReference": "turn2094view1",
+      "supports": ["Virtual-currency payment routes can carry sanctions risks", "Risk-based controls, screening and investigation are distinct operating tasks"],
+      "limits": "Historical guidance is not a current sanctions list. No assertion that a specific holder, country, asset or refund is currently prohibited."
+    },
+    {
+      "id": "C9",
+      "url": "https://eips.ethereum.org/EIPS/eip-3643",
+      "title": "ERC-3643: T-REX - Token for Regulated EXchanges",
+      "publisher": "Ethereum Improvement Proposals",
+      "createdDate": "2021-07-09",
+      "observedStatus": "Final",
+      "accessDate": "2026-12-09",
+      "actualAccess": "Opened and read abstract, required interfaces, identity requirements and administrative capabilities, extracted lines 33-66.",
+      "webReference": "turn2071view2",
+      "supports": ["Identity and compliance interfaces", "Freeze, recovery, pause, mint, burn and agent-role capabilities"],
+      "limits": "Interface specification, not proof of a vendor deployment, operational test or regulatory authorization."
+    }
+  ],
+  "coverageMatrix": [
+    {"requirement": "Offering structure and rights", "sections": ["Start With an Offering Brief", "Let Structure Explain the Workload"], "sources": ["C1"], "status": "Covered; structure-to-workload mapping is editorial analysis"},
+    {"requirement": "One-time, recurring, per-event work", "sections": ["Build a Work Ledger With Three Cadences"], "sources": ["C2", "C3", "C4", "C8"], "status": "Covered as proposed budgeting workflow, not observed pricing"},
+    {"requirement": "Who is responsible and who pays", "sections": ["Separate Accountability From Who Pays"], "sources": ["C2", "C3"], "status": "Covered with transaction-specific legal limits"},
+    {"requirement": "Transfer agent and holder record", "sections": ["Budget the Register Before Token Deployment"], "sources": ["C1", "C2", "C3"], "status": "Covered without blanket registration requirement"},
+    {"requirement": "Custody, payment, eligibility, servicing", "sections": ["Distinguish Every Meaning of Custody", "Make Payment Finality an Operating Decision", "Eligibility and Source of Funds Are Different Gates", "Fund the Post-Close Service Calendar"], "sources": ["C2", "C4", "C5", "C8", "C9"], "status": "Covered with separate named-role schedules"},
+    {"requirement": "Source-of-funds acceptance", "sections": ["Eligibility and Source of Funds Are Different Gates"], "sources": ["C6", "C7", "C8"], "status": "Covered as proposed gates, not universal law"},
+    {"requirement": "Exception and recovery acceptance", "sections": ["Test the Budget Against Exceptions"], "sources": ["C3", "C7", "C8", "C9"], "status": "Covered; tests are explicitly proposed and not performed"},
+    {"requirement": "Buyer questions and CTA", "sections": ["Compare Proposals With a Responsibility Walkthrough"], "sources": [], "status": "Original procurement recommendations and required CTA"}
+  ],
+  "primaryClaimSourceMap": [
+    {"claim": "Token format does not remove securities obligations and rights vary by structure", "primarySources": ["C1"], "articleTreatment": "Attributed and limited to SEC staff framing"},
+    {"claim": "Holder recordkeeping is a substantive function; registered transfer agency is not universally required for every token", "primarySources": ["C2", "C3"], "articleTreatment": "Conditional, with counsel assessment"},
+    {"claim": "An official file can include DLT subject to other requirements", "primarySources": ["C3"], "articleTreatment": "No claim that blockchain alone completes the record"},
+    {"claim": "Identity checks do not themselves satisfy offering-specific accreditation assessment", "primarySources": ["C4", "C5"], "articleTreatment": "US example without thresholds or detailed legal advice"},
+    {"claim": "Source-of-funds evidence and unusual payer relationships need risk-sensitive review", "primarySources": ["C6", "C7"], "articleTreatment": "Non-binding guidance with express currency limitation"},
+    {"claim": "Digital-asset payments can need sanctions controls", "primarySources": ["C8"], "articleTreatment": "No automatic-return or current list conclusion"},
+    {"claim": "Token controls can include recovery and identity interfaces", "primarySources": ["C9"], "articleTreatment": "Capability separated from appointment and authority"}
+  ],
+  "productionReadOnlyReview": {
+    "root": "/Users/shefalisharma/Documents/FluidRWA/FluidRWA-Publishing",
+    "filesRead": [
+      {"path": "content/blog/how-to-tokenize-real-world-assets.md", "purpose": "Frontmatter convention and issuer-launch intent"},
+      {"path": "content/blog/enterprise-tokenization-platform-cost.md", "purpose": "Avoid replacing enterprise platform ownership and shared software cost intent"},
+      {"path": "content/blog/how-much-does-it-cost-to-tokenize-an-asset.md", "purpose": "Avoid duplicating general asset-level cost overview; existing numeric example was not reused"},
+      {"path": "content/blog/tokenized-asset-transfer-agents-fund-administrators.md", "purpose": "Confirm surrounding role coverage and relevant internal destination"}
+    ],
+    "distinctIntent": "An offering-specific work ledger and financial acceptance process across issuance, operating events and wind-down, rather than general asset tokenization costs or enterprise platform procurement.",
+    "internalLinksUsed": ["/blog/how-much-does-it-cost-to-tokenize-an-asset", "/blog/enterprise-tokenization-platform-cost"],
+    "writesToProduction": false,
+    "gitBuildDeployPerformed": false
+  },
+  "draftValidation": {
+    "date": "2026-12-09",
+    "bodyWordCount": 2611,
+    "bodyWordCountMethod": "Whitespace-separated words after closing frontmatter; includes headings and tables, excludes frontmatter and FAQs stored there.",
+    "passed": ["Quoted single-line frontmatter", "Required dates and review fields", "Reader and image flags", "Exact title-plus-brand imageAlt", "Matching image and socialImage paths", "Eight FAQ pairs", "Required CTA", "Existing internal article destinations", "No commercial external body hyperlinks", "No em dashes", "No numeric pricing patterns", "Valid JSON", "Every sourceReferences URL mapped to accessed evidence"],
+    "notPerformed": ["Build", "Deploy", "Git operations", "Image creation", "Vendor-system tests"]
+  },
+  "explicitLimits": [
+    "No numeric prices, invented totals, provider rankings or claimed savings.",
+    "No Google rank, AI citation visibility or search-performance observations were made or claimed.",
+    "No real offering, investor file, production system or vendor acceptance test was examined.",
+    "All failure tests, matrices and acceptance gates are recommendations, not test results.",
+    "Jurisdiction-specific legal, tax, AML, custody and distribution analysis remains outside scope.",
+    "No assurance that linked internal production articles have themselves been refreshed or are error-free.",
+    "Thumbnail paths are metadata references only; no image was created or verified.",
+    "Research JSON is private and must not be rendered into the public article."
+  ]
+}

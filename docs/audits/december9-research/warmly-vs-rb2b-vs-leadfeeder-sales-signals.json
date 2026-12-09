@@ -1,0 +1,224 @@
+{
+  "private": true,
+  "slug": "warmly-vs-rb2b-vs-leadfeeder-sales-signals",
+  "article_file": "warmly-vs-rb2b-vs-leadfeeder-sales-signals.md",
+  "research_date": "2026-12-09",
+  "review_date": "2026-12-09",
+  "access": {
+    "method": "Web searches followed by successful open calls and substantive extracted-text reading, with additional line-position opens.",
+    "actual_access": true,
+    "substantive_pages_opened_and_read": 10,
+    "counting_rule": "Unique exact URLs below; repeat reads and search snippets excluded.",
+    "access_date_for_all_sources": "2026-12-09",
+    "time_check_after_research_utc": "2026-12-09 07:34:35 UTC",
+    "per_request_timestamps": "Not supplied by tool; page-level times not invented.",
+    "not_performed": ["Tracking script installation", "Authenticated product access", "Visitor identification trials", "CRM writes", "Outreach", "Collection of personal data", "Meeting-conversion experiments", "Private contract or audit inspection"]
+  },
+  "searches": [
+    "site:warmly.ai website visitor identification privacy US",
+    "site:rb2b.com person identification US Leadfeeder Dealfront",
+    "site:leadfeeder.com Dealfront Leadfeeder brand 2026",
+    "site:rb2b.com privacy person US only",
+    "site:help.rb2b.com US only person company global GDPR consent",
+    "site:help.warmly.ai US identification",
+    "site:help.leadfeeder.com identify individuals CRM duplicates consent",
+    "site:ico.org.uk cookies similar technologies fingerprinting consent guidance",
+    "site:support.rb2b.com identification US company privacy",
+    "site:help.warmly.ai person identification GDPR geography",
+    "Warmly documentation person identification US only GDPR data privacy",
+    "Leadfeeder help CRM duplicate companies HubSpot matching",
+    "Warmly person GDPR US documentation"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.warmly.ai/how-it-works",
+      "title": "How Warmly Works | AI-Powered Revenue Orchestration",
+      "official": true,
+      "actual_access": "Opened successfully and read current product names, workflow descriptions and shared-data framing.",
+      "tool_references": ["turn2098view0"],
+      "relevant_lines": "15-30, 101-217",
+      "publication_or_update_date": "Not displayed",
+      "observation": "Inbound Agent and TAM Agent share Context Graph; on-site engagement and off-site orchestration are distinct components.",
+      "limit": "Marketing functionality descriptions are not plan entitlements, identification accuracy or measured meeting lift."
+    },
+    {
+      "id": "S2",
+      "url": "https://help.warmly.ai/articles/3408847859-warmly-privacy-faq",
+      "title": "Warmly Privacy FAQ",
+      "official": true,
+      "actual_access": "Opened successfully; tracking/privacy discussion and provider geography boundary read, including follow-up at question 6.",
+      "tool_references": ["turn2098view1", "turn2102view0"],
+      "relevant_lines": "7-10, 23-60, 69-98",
+      "publication_or_update_date": "Page displays Last updated 1 year ago; no exact date inferred",
+      "observation": "Provider-resolved people restricted to US traffic; EU individual matching excluded. Customers retain disclosure and privacy responsibilities.",
+      "limit": "Provider policy is not a blanket legal conclusion; first-party identification and actual customer configuration need separate review."
+    },
+    {
+      "id": "S3",
+      "url": "https://help.warmly.ai/articles/5643444357-overview-of-warmly-s-data-data-quality",
+      "title": "Overview of Warmly's Data & Data Quality",
+      "official": true,
+      "actual_access": "Opened successfully and read matching mechanisms, quality controls and likely-person fallback in follow-up.",
+      "tool_references": ["turn2098view2", "turn2102view1"],
+      "relevant_lines": "16-30, 36-57",
+      "publication_or_update_date": "Page displays Last updated 11 months ago; no exact date inferred",
+      "observation": "Distinguishes matching inputs and suggested likely people when only company evidence exists.",
+      "limit": "Accuracy, coverage and cookie-policy assertions not independently verified or reproduced as benchmarks. Suggested prospects are not proven visitors."
+    },
+    {
+      "id": "S4",
+      "url": "https://support.rb2b.com/en/articles/11155094-company-level-identification",
+      "title": "Company-Level Identification",
+      "official": true,
+      "actual_access": "Opened successfully; company model, shared-device limits, metrics, integrations and consent-responsibility sections read.",
+      "tool_references": ["turn2098view3", "turn2102view2"],
+      "relevant_lines": "28-68, 114-161",
+      "publication_or_update_date": "2026-07-20",
+      "observation": "Global company matching, US person boundary, separate metrics and destination toggles; customer must enforce consent.",
+      "limit": "No coverage percentage adopted; shared devices can misattribute. Destination toggles are not assumed to stop collection."
+    },
+    {
+      "id": "S5",
+      "url": "https://support.rb2b.com/en/articles/10922296-geographical-location-faqs",
+      "title": "Geographical Location FAQs",
+      "official": true,
+      "actual_access": "Opened successfully and full substantive geographic FAQ read.",
+      "tool_references": ["turn2098view4"],
+      "relevant_lines": "14-24",
+      "publication_or_update_date": "2026-01-06",
+      "observation": "Person-level identification is US-based; customer businesses can be elsewhere; non-US matching is company-level.",
+      "limit": "Vendor assurances about legal compliance not treated as approval for the buyer's site or outreach."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.leadfeeder.com/product-updates/dealfront-is-rebranding-as-leadfeeder-faq/",
+      "title": "FAQ: Dealfront becomes Leadfeeder",
+      "official": true,
+      "actual_access": "Opened successfully; date, renamed features and unchanged-contracting-entity sections read in follow-up opens.",
+      "tool_references": ["turn2100view0", "turn2102view3", "turn2107view1"],
+      "relevant_lines": "159-168, 246-272, 349-371",
+      "publication_or_update_date": "2026-03-24",
+      "observation": "Dealfront unified as Leadfeeder; visitor feature renamed Web Visitors; existing contracting entities unchanged by rebrand.",
+      "limit": "Brand transition does not establish the entity in a new buyer's order form or all later product changes."
+    },
+    {
+      "id": "S7",
+      "url": "https://help.leadfeeder.com/en/articles/13922368-viewing-individual-visitors-in-web-visitors-s-activity-tab",
+      "title": "Viewing Individual Visitors in Web Visitors's Activity Tab",
+      "official": true,
+      "actual_access": "Opened successfully and full substantive identification and limitations sections read.",
+      "tool_references": ["turn2100view1"],
+      "relevant_lines": "43-70",
+      "publication_or_update_date": "2026-11-06",
+      "observation": "Known individuals can appear through supported email tools, HubSpot and Identify(); historical association and feature limits are documented.",
+      "limit": "Not evidence of general anonymous person resolution. Customer integration consent is not substituted for visitor consent."
+    },
+    {
+      "id": "S8",
+      "url": "https://help.leadfeeder.com/en/articles/13921707-crm-integration-faqs",
+      "title": "CRM Integration FAQs",
+      "official": true,
+      "actual_access": "Opened successfully and read company/contact matching, sync behavior and duplicate warnings in follow-up.",
+      "tool_references": ["turn2100view2", "turn2102view4"],
+      "relevant_lines": "44-97, 156-199",
+      "publication_or_update_date": "2026-11-06",
+      "observation": "Matching uses multiple identifiers; location and overlapping feed automations can create duplicates; sync has separate timing.",
+      "limit": "No universal realtime or deduplication guarantee. Does not establish Warmly or RB2B connector behavior."
+    },
+    {
+      "id": "S9",
+      "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-storage-and-access-technologies/",
+      "title": "What are storage and access technologies?",
+      "official": true,
+      "actual_access": "Opened successfully and read scope of PECR, technologies covered and relation to personal data.",
+      "tool_references": ["turn2100view3"],
+      "relevant_lines": "47-95",
+      "publication_or_update_date": "No exact date displayed in opened text; current guidance inspected on research date",
+      "observation": "Rules address device storage/access across cookies, pixels, fingerprinting and scripts; UK GDPR also applies to personal data.",
+      "limit": "UK regulator guidance, not global legal advice or product certification."
+    },
+    {
+      "id": "S10",
+      "url": "https://ico.org.uk/for-organisations/direct-marketing-and-privacy-and-electronic-communications/guidance-on-the-use-of-storage-and-access-technologies/what-are-the-exceptions/",
+      "title": "What are the exceptions?",
+      "official": true,
+      "actual_access": "Opened successfully; exception purposes and detailed statistical-purpose exclusions read in follow-up.",
+      "tool_references": ["turn2100view4", "turn2102view5", "turn2107view0"],
+      "relevant_lines": "47-79, 204-266",
+      "publication_or_update_date": "No exact date displayed in opened text",
+      "observation": "Exceptions are narrow and purpose-dependent; statistical exception does not authorize individual visitor tracking/profiling or advertising purposes.",
+      "limit": "Actual design and jurisdiction require qualified assessment; no blanket analytics-consent statement reused from older guidance."
+    }
+  ],
+  "primary_claim_source_map": [
+    {"claim_id": "SC1", "article_location": "Comparison table, naming and Warmly section", "claim_scope": "Current Warmly product names and connected engagement framing", "source_ids": ["S1"], "status": "Official current product page, untested"},
+    {"claim_id": "SC2", "article_location": "Warmly and evidence-state sections; FAQ 4", "claim_scope": "US provider resolution, EU boundary and likely-person fallback", "source_ids": ["S2", "S3"], "status": "Official documentation; no inferred legal exemption"},
+    {"claim_id": "SC3", "article_location": "RB2B section; FAQ 3", "claim_scope": "US person/global company boundary and separate feed controls", "source_ids": ["S4", "S5"], "status": "Official documentation, deployment must be checked"},
+    {"claim_id": "SC4", "article_location": "Product names; FAQ 5", "claim_scope": "Leadfeeder rebrand and Web Visitors name", "source_ids": ["S6"], "status": "Official rebrand FAQ"},
+    {"claim_id": "SC5", "article_location": "Leadfeeder section; FAQ 6", "claim_scope": "Known individual visibility is distinct from anonymous person resolution", "source_ids": ["S7"], "status": "Supported mechanism and conditions documented"},
+    {"claim_id": "SC6", "article_location": "Leadfeeder and CRM sections", "claim_scope": "Matching and duplicate/sync risks", "source_ids": ["S8"], "status": "Documented risks; connector-specific"},
+    {"claim_id": "SC7", "article_location": "Geography and Consent Belong Before the Reveal", "claim_scope": "Device-access scope and narrow UK exceptions", "source_ids": ["S9", "S10"], "status": "Official regulator guidance, not global advice"},
+    {"claim_id": "SC8", "article_location": "Evidence-state table, eligibility gate, CRM exercises and acceptance matrix", "claim_scope": "Original decision model and proposed failure tests", "source_ids": [], "status": "Buyer analysis, no test result claims"},
+    {"claim_id": "SC9", "article_location": "Measure Held Qualified Meetings", "claim_scope": "Original account-cohort pilot, stage definitions and outcome measures", "source_ids": [], "status": "Proposed evaluation, no invented meetings or lift"}
+  ],
+  "coverage_matrix": [
+    {"requirement": "Current product naming", "covered_in": "First, Update the Product Names", "sources": ["S1", "S4", "S6"], "limit": "Exact plan and entitlements require proposal"},
+    {"requirement": "Identity resolution geography", "covered_in": "Warmly, RB2B and consent sections", "sources": ["S2", "S4", "S5"], "limit": "Visitor geography versus customer location distinguished; no global person promise"},
+    {"requirement": "Consent and privacy", "covered_in": "Geography and Consent Belong Before the Reveal", "sources": ["S2", "S4", "S9", "S10"], "limit": "No universal lawful-use declaration; actual collection and purposes assessed"},
+    {"requirement": "CRM deduplication", "covered_in": "Make CRM Deduplication an Explicit Contract", "sources": ["S8"], "limit": "Original cross-vendor tests, no assumed Warmly/RB2B dedupe guarantees"},
+    {"requirement": "Account versus person confidence", "covered_in": "Keep Five Evidence States Separate", "sources": ["S3", "S4", "S7"], "limit": "Suggested contact never relabeled as observed visitor"},
+    {"requirement": "Activation", "covered_in": "Eligibility gate and common acceptance matrix", "sources": ["S1", "S4", "S8"], "limit": "No sending performed; hard restrictions precede scoring"},
+    {"requirement": "Qualified-meeting measurement", "covered_in": "Measure Held Qualified Meetings, Not a Larger Dashboard", "sources": [], "limit": "Original proposed account-level cohort workflow, no measured lift"},
+    {"requirement": "No personal data examples", "covered_in": "All proposed exercises", "sources": [], "limit": "No individual names, addresses, profiles or example personal records included"}
+  ],
+  "distinct_intent_and_internal_links": {
+    "production_repository_access": "Read only; no git, build or deploy commands run.",
+    "format_reference_read": "content/blog/how-to-tokenize-real-world-assets.md",
+    "articles_read": [
+      "content/blog/common-room-vs-usergems-vs-unify-buying-signals.md",
+      "content/blog/clay-vs-apollo-vs-instantly-sales-prospecting.md",
+      "content/blog/clay-vs-fullenrich-vs-prospeo-lead-enrichment.md"
+    ],
+    "existing_article_presence_checked": "content/blog/hubspot-vs-salesforce-vs-attio-crm-operations.md via file inventory",
+    "intent": "Own-site event-to-action evaluation: match provenance, geographic/consent boundaries, CRM handoff and incremental qualified meetings. Not multi-source relationship signals, list building or contact-enrichment waterfall selection.",
+    "links_used": [
+      "/blog/common-room-vs-usergems-vs-unify-buying-signals",
+      "/blog/clay-vs-apollo-vs-instantly-sales-prospecting",
+      "/blog/hubspot-vs-salesforce-vs-attio-crm-operations"
+    ]
+  },
+  "conflicts_and_exclusions": [
+    "Older comparisons calling Leadfeeder simply Dealfront are superseded by the official rebrand FAQ. A separate help rebrand snippet had a later page date; the article uses month-level transition language and the opened announcement.",
+    "Leadfeeder company-level only is too absolute given opened known-individual documentation.",
+    "Warmly broad person-identification marketing is bounded by its Privacy FAQ and likely-person fallback documentation.",
+    "RB2B Global Visitor Tracking search result mentioned selected plans, while the newer opened company page says all plans. Article avoids plan-entitlement and credit claims and requires configuration confirmation.",
+    "RB2B accuracy search snippets contain inconsistent phrasing; no numeric accuracy or match-rate claims adopted.",
+    "Warmly data guide includes strong accuracy, cookie-policy and third-party behavior claims not independently verified; article does not repeat them.",
+    "Third-party Warmly pending-deal search result was not verified, opened or used; no acquisition statement made.",
+    "Older cookie-guidance search results were not used as current legal authority; current storage/access guidance was opened instead.",
+    "Leadfeeder Academy search snippet and help FAQ differ on overlapping feed duplicate behavior. Only opened help FAQ is used to justify testing the risk, not to state universal behavior.",
+    "Commercial comparisons, testimonials, vendor outcome totals, numeric prices and personal examples from source pages excluded."
+  ],
+  "explicit_limits": [
+    "No live accuracy, coverage, integration, outreach or meeting outcomes observed.",
+    "Identification and vendor confidence are not treated as ground truth or outreach permission.",
+    "No claim every visitor can be identified; unresolved events remain legitimate outcomes.",
+    "Company-level output is not assumed anonymous or exempt from tracking obligations.",
+    "No product compliance badge treated as legal approval; geography statements are documented service boundaries.",
+    "No personal data collected or personal-data examples authored.",
+    "No Google ranking or AI citation evidence observed or status claimed.",
+    "Body contains no commercial vendor hyperlinks; only internal links and two neutral ICO links.",
+    "Thumbnail metadata supplied as requested; image assets were not generated or verified."
+  ],
+  "draft_checks": {
+    "body_words_whitespace_count": 2884,
+    "body_word_target": "2500-3500",
+    "faq_pairs": 8,
+    "quoted_single_line_yaml_values": true,
+    "numeric_pricing_in_deliverable": false,
+    "em_dashes_in_deliverable": false,
+    "public_research_or_search_performance_notes": false,
+    "hands_on_results_claimed": false
+  }
+}

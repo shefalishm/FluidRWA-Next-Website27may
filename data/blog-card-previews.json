@@ -1070,5 +1070,37 @@
   "crypto-real-estate-coops-investing": {
     "src": "/assets/blog-thumbnails/crypto-real-estate-coops-investing.webp",
     "alt": "FluidRWA: Crypto-Based Co-ops for Real Estate Investing: Rights, Risks and Buyer Checks. Shared property ownership, member voting, signed agreements and a property cash waterfall."
+  },
+  "white-label-crypto-trading-platform-cost": {
+    "src": "/assets/blog-thumbnails/white-label-crypto-trading-platform-cost.webp",
+    "alt": "White-Label Crypto Trading Platform Cost: Scope, Responsibilities and a Buyer RFP | FluidRWA. A trading operations workbench connects order records, custody approvals, liquidity routes and a reconciled ledger."
+  },
+  "onchain-crypto-explained": {
+    "src": "/assets/blog-thumbnails/onchain-crypto-explained.webp",
+    "alt": "Onchain Crypto Explained: Transactions, Balances and What a Block Explorer Can Prove FluidRWA"
+  },
+  "hyperledger-besu-buyer-guide": {
+    "src": "/assets/blog-thumbnails/hyperledger-besu-buyer-guide.webp",
+    "alt": "Hyperledger Besu: Public Ethereum, Private Networks and Production Buyer Checks FluidRWA"
+  },
+  "security-token-issuance-cost": {
+    "src": "/assets/blog-thumbnails/security-token-issuance-cost.webp",
+    "alt": "Security Token Issuance Cost: Budgeting the Offering and Its Operating Life FluidRWA"
+  },
+  "tokenized-equities-trading-jurisdictions": {
+    "src": "/assets/blog-thumbnails/tokenized-equities-trading-jurisdictions.webp",
+    "alt": "FluidRWA: Tokenized Equities Trading by Jurisdiction: Rules, Products and Investor Access. Separate glass entry gates connect a legal document, investor identity and trading route across a conceptual map."
+  },
+  "alphapoint-vs-hollaex-vs-shift-markets-exchange-software": {
+    "src": "/assets/blog-thumbnails/alphapoint-vs-hollaex-vs-shift-markets-exchange-software.webp",
+    "alt": "AlphaPoint vs HollaEx vs Shift Markets: Choosing Exchange Software You Can Operate FluidRWA"
+  },
+  "tokensoft-vs-vertalo-vs-tokeny-issuance-operations": {
+    "src": "/assets/blog-thumbnails/tokensoft-vs-vertalo-vs-tokeny-issuance-operations.webp",
+    "alt": "Tokensoft vs Vertalo vs Tokeny: Security-Token Issuance and Operations FluidRWA"
+  },
+  "warmly-vs-rb2b-vs-leadfeeder-sales-signals": {
+    "src": "/assets/blog-thumbnails/warmly-vs-rb2b-vs-leadfeeder-sales-signals.webp",
+    "alt": "Warmly vs RB2B vs Leadfeeder: Turn Website Visits Into Qualified Sales Actions FluidRWA"
   }
 }
