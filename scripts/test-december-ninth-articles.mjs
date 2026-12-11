@@ -5,6 +5,7 @@ import sharp from 'sharp';
 const selection = JSON.parse(fs.readFileSync('docs/audits/december9-research/selection.json'));
 const previews = JSON.parse(fs.readFileSync('data/blog-card-previews.json'));
 const neutralDomains = ['ethereum.org', 'soliditylang.org', 'besu-eth.org', 'linuxfoundation.org', 'lfdecentralizedtrust.org', 'githubusercontent.com', 'sec.gov', 'govinfo.gov', 'esma.europa.eu', 'finma.ch', 'fca.org.uk', 'mas.gov.sg', 'sfc.hk', 'adgm.com', 'sebi.gov.in', 'fincen.gov', 'nist.gov', 'fatf-gafi.org', 'treasury.gov', 'ico.org.uk'];
+const firstPartyEvidence = new Set(['https://www.hollaex.com/pricing', 'https://tokeny.com/']);
 
 for (const { slug } of selection.articles) {
   const raw = fs.readFileSync(`content/blog/${slug}.md`, 'utf8');
@@ -20,7 +21,7 @@ for (const { slug } of selection.articles) {
   });
   const article = schemas.find(s => s['@type'] === 'Article');
   assert.equal(article.datePublished, '2026-12-09');
-  assert.equal(article.dateModified, '2026-12-09');
+  assert.equal(article.dateModified, field('modifiedDate'));
   assert.ok(article.citation.length >= 5);
   assert.equal(schemas.find(s => s['@type'] === 'FAQPage').mainEntity.length, 8);
   assert.equal((raw.match(/^faq\d+q:/gm) || []).length, 8);
@@ -29,7 +30,7 @@ for (const { slug } of selection.articles) {
   assert.ok(html.includes('source=blog-shortlist'));
   for (const match of body.matchAll(/\]\((https?:\/\/[^)]+)\)/g)) {
     const host = new URL(match[1]).hostname;
-    assert.ok(neutralDomains.some(domain => host === domain || host.endsWith(`.${domain}`)), `${slug}: commercial backlink ${host}`);
+    assert.ok(firstPartyEvidence.has(match[1]) || neutralDomains.some(domain => host === domain || host.endsWith(`.${domain}`)), `${slug}: unexpected external link ${host}`);
   }
   for (const match of body.matchAll(/\]\((\/[^)]+)\)/g)) {
     const pathname = new URL(match[1], 'https://www.fluidrwa.com').pathname;

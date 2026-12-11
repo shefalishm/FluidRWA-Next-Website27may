@@ -193,7 +193,7 @@ Notabene is usually the stronger fit for enterprise orchestration. Sygna and Ver
 
 For tokenization and RWA teams, the first step is to confirm whether the product actually triggers Travel Rule workflows. If it does, the provider should be evaluated alongside KYC, AML, wallet screening, custody and transfer-control infrastructure.
 
-Compare the wider [compliance infrastructure directory](/vendors/compliance-infrastructure-providers/), [KYC and AML providers](/vendors/kyc-aml-providers/) and [blockchain analytics providers](/vendors/blockchain-analytics-companies/). Teams evaluating a broader financial-crime stack can also review [Fenergo vs ComplyAdvantage vs Napier AI](/blog/fenergo-vs-complyadvantage-vs-napier-ai-financial-crime-compliance/).
+Compare the wider [compliance infrastructure directory](/vendors/compliance-infrastructure-providers/), [KYC and AML providers](/vendors/kyc-aml-providers/) and [blockchain analytics comparison](/blog/chainalysis-vs-trm-vs-elliptic-blockchain-analytics). Teams evaluating a broader financial-crime stack can also review [Fenergo vs ComplyAdvantage vs Napier AI](/blog/fenergo-vs-complyadvantage-vs-napier-ai-financial-crime-compliance/).
 
 ## Primary Sources
 

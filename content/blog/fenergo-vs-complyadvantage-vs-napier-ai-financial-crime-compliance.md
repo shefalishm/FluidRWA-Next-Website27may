@@ -124,7 +124,7 @@ Measure analyst corrections and missed known risks, not only automation rates. F
 
 Shortlist by architecture. Fenergo should receive extra consideration when client lifecycle and legal-entity complexity dominate. ComplyAdvantage should receive extra consideration when risk intelligence, screening and embedded APIs dominate. Napier AI should receive extra consideration when transaction-monitoring and financial-crime operations modernization dominate.
 
-Compare [compliance infrastructure providers](/vendors/compliance-infrastructure-providers/), [KYC and AML providers](/vendors/kyc-aml-providers/), [blockchain analytics vendors](/vendors/blockchain-analytics-companies/) and [identity solutions](/vendors/identity-solution-providers/) around one decision and data model. Use the [AI-assisted compliance case-management use case](/use-cases/ai-assisted-compliance-case-management/) to test analyst controls.
+Compare [compliance infrastructure providers](/vendors/compliance-infrastructure-providers/), [KYC and AML providers](/vendors/kyc-aml-providers/), the [blockchain analytics comparison](/blog/chainalysis-vs-trm-vs-elliptic-blockchain-analytics) and [identity solutions](/vendors/identity-solution-providers/) around one decision and data model. Use the [AI-assisted compliance case-management use case](/use-cases/ai-assisted-compliance-case-management/) to test analyst controls.
 
 ## Primary Sources
 

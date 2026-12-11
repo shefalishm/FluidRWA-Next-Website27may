@@ -9,6 +9,7 @@
     "build:blog-assets": "node scripts/assign-blog-images.mjs && node scripts/generate-social-images.mjs && node scripts/generate-comparison-infographics.mjs",
     "verify:source": "node scripts/verify-source-of-truth.mjs && node scripts/verify-blog-previews.mjs && node scripts/verify-network-registry.mjs && node scripts/build-vendor-search-asset.mjs --check && node scripts/build-fund-research.mjs --check && node scripts/build-fund-report-exhibits.mjs --check && node scripts/build-fund-comparison-pack.mjs --check && node scripts/build-fund-evidence-statistics.mjs --check && node scripts/test-fund-comparison.mjs && node scripts/test-comparison-links.mjs && node scripts/test-learn-tutorials.mjs && node scripts/test-vendor-social-previews.mjs && node scripts/test-growth-marketing-category.mjs && node scripts/test-fiat-ramp-category.mjs && node scripts/test-public-buyer-copy.mjs",
     "test:circle-lab": "node scripts/test-circle-wallet-lab.mjs",
+    "test:search-quality": "node scripts/test-search-quality-fixes.mjs && node scripts/test-company-profile-evidence.mjs && node scripts/repair-directory-metadata.mjs",
     "verify:learn-publication": "node scripts/verify-learn-publication.mjs",
     "verify:network-data": "node scripts/verify-network-registry.mjs",
     "verify:production": "node scripts/verify-production.mjs",

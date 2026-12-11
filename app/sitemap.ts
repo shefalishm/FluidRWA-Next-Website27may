@@ -9,6 +9,7 @@ import { spanishPages, spanishUrl } from "@/lib/spanishPages";
 import networkSnapshot from "@/data/network-intelligence.json";
 import { registryUpdated, rampReviewed, regulatoryReviewed } from "@/lib/network-intelligence";
 import supplySnapshot from "@/data/onchain-supply-page-snapshot.json";
+import directoryContentDates from "@/data/directory-content-dates.json";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const blogRoot = path.join(process.cwd(), "content/blog");
@@ -17,9 +18,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
         const raw = fs.readFileSync(path.join(blogRoot, file), "utf8");
         if (/^redirectTo:\s*/m.test(raw)) return [];
         const slug = raw.match(/slug:\s*"([^"]+)"/)?.[1] || file.replace(/\.md$/, "");
-        const reviewedDate = raw.match(/reviewedDate:\s*"([^"]+)"/)?.[1] || "2026-06-06";
+        const publishedDate = raw.match(/^date:\s*"([^"]+)"/m)?.[1];
+        const reviewedDate = raw.match(/^reviewedDate:\s*"([^"]+)"/m)?.[1];
         const modifiedDate = raw.match(/^modifiedDate:\s*"([^"]+)"/m)?.[1];
-        return [{ url: `${siteUrl}/blog/${slug}`, lastModified: modifiedDate || reviewedDate, changeFrequency: "monthly" as const, priority: 0.72 }];
+        const lastModified = [publishedDate, reviewedDate, modifiedDate].filter((date): date is string => Boolean(date)).sort().at(-1);
+        return [{ url: `${siteUrl}/blog/${slug}`, lastModified, changeFrequency: "monthly" as const, priority: 0.72 }];
       })
     : [];
 
@@ -82,7 +85,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
     ...sitemapRoutePaths().filter((route) => route !== "fluidrwa/tokenizer-estate").map((route) => ({
       url: `${siteUrl}/${route}`,
-      lastModified: ["about", "vendors/stablecoin-infrastructure-providers", "vendors/compliance-infrastructure-providers"].includes(route) ? "2026-11-25" : ["vendors/growth-marketing-companies", "vendors/blockchain-development-companies"].includes(route) ? "2026-11-09" : route === "vendors/tokenization-platforms" ? "2026-11-08" : ["vendors/crypto-accounting-tax-software", "vendors/fiat-on-off-ramp-providers"].includes(route) ? "2026-11-06" : route === "vendors/institutional-digital-asset-trading-platforms" ? "2026-10-10" : undefined,
+      lastModified: (directoryContentDates as Record<string, string>)[route] || (["about", "vendors/stablecoin-infrastructure-providers", "vendors/compliance-infrastructure-providers"].includes(route) ? "2026-11-25" : route === "vendors/institutional-digital-asset-trading-platforms" ? "2026-10-10" : undefined),
       changeFrequency: "weekly" as const,
       priority: route.startsWith("vendors/") ? 0.8 : 0.75
     })),

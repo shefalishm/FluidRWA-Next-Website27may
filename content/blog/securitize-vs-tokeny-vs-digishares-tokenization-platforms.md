@@ -2,13 +2,13 @@
 title: "Securitize vs Tokeny vs DigiShares: Tokenization Platform Comparison (2026)"
 description: "Compare Securitize, Tokeny and DigiShares for real-world asset tokenization, investor onboarding, securities lifecycle management, compliance controls and marketplace operations."
 date: "2026-09-02"
-reviewedDate: "2026-09-02"
-reviewedLabel: "September 2, 2026"
+reviewedDate: "2026-12-10"
+reviewedLabel: "December 10, 2026"
 category: "Tokenization Platforms"
 slug: "securitize-vs-tokeny-vs-digishares-tokenization-platforms"
 image: "/assets/blog-images/securitize-vs-tokeny-vs-digishares-tokenization-platforms.svg"
 imageAlt: "Securitize vs Tokeny vs DigiShares: Tokenization Platform Comparison (2026) editorial infrastructure visual"
-answer: "Choose Securitize when a programme needs to investigate a regulated, vertically integrated tokenized-securities operating model; Tokeny when permissioned-token standards, embedded compliance and an EVM-oriented white-label or API approach are central; and DigiShares when an issuer needs to evaluate a configurable platform for tokenization, investor management and related marketplace workflows. The first decision, however, is not the software vendor: it is the asset, legal structure, jurisdictions, regulated roles and servicing model that the platform must support."
+answer: "Securitize describes a transfer-agent and broker-dealer/ATS operating model; Tokeny provides ERC-3643 issuance and servicing software; DigiShares provides white-label investor and fund-administration software while disclaiming regulated intermediary and payment roles. Compare who owns the register, keys and legal obligations."
 ctaTitle: "Explore tokenization platforms vendors"
 ctaText: "Build a shortlist around your architecture, controls and operating model."
 ctaLabel: "Explore Vendor Ecosystem"
@@ -17,73 +17,78 @@ ctaSecondaryLabel: "Compare Vendor Websites"
 ctaSecondaryUrl: "/tools/vendor-comparison"
 socialImage: "/assets/social/blog-securitize-vs-tokeny-vs-digishares-tokenization-platforms.png"
 socialTitle: "Securitize vs Tokeny vs DigiShares"
-faq1q: "What should I decide before picking a tokenization platform?"
-faq1a: "The first decision is not the software vendor. It is the asset, legal structure, jurisdictions, regulated roles and servicing model the platform must support."
-faq2q: "How do the three platforms differ?"
-faq2a: "Securitize suits a regulated, vertically integrated tokenized-securities model. Tokeny suits permissioned-token standards, embedded compliance and an EVM-oriented white-label or API approach. DigiShares suits a configurable platform for tokenization, investor management and related marketplace workflows."
-faq3q: "Does this comparison recommend a platform?"
-faq3a: "No. It sets out starting points to investigate. Confirm scope, roles and current terms with each provider and your counsel."
+modifiedDate: "2026-12-10"
+reviewedBy: "FluidRWA Research Team"
+readerFirst: true
+faq1q: "Is DigiShares itself the regulated trading venue?"
+faq1a: "Its current capabilities page says it does not provide or organize trading of financial instruments, act as an investment intermediary, issue financial instruments or process payments. Software and partner integrations must be distinguished from those regulated roles."
+faq2q: "Can Tokeny recover every key?"
+faq2a: "No. Its Issue Tokens guide warns that the owner wallet cannot be restored or forced like other wallets. Investor-token recovery functions are not a universal recovery of issuer administration."
+faq3q: "Does Securitize's direct-registration model cover every token?"
+faq3a: "No. Its October 2026 letter describes its issuer-sponsored-token model and named subsidiaries. The actual instrument documents and transfer-agent appointment determine the ownership model of a particular asset."
+faq4q: "When was this comparison reviewed?"
+faq4a: "Reviewed on December 10, 2026 from the official sources linked in the article. This is a documentation review, not a hands-on benchmark or a guarantee of availability."
 ---
+
+## The short answer
+
+**Securitize** describes a regulated operating structure around ownership records and market access. **Tokeny** supplies permissioned-token issuance and lifecycle technology. **DigiShares** supplies branded investor and fund workflows while expressly distinguishing its software from regulated financial services.
+
+The first decision is who maintains the authoritative register and performs each regulated role. A token standard or investor portal cannot answer that alone.
+
+Reviewed December 10, 2026. No live issuances, KYC decisions, key-recovery operations or trading integrations were tested.
 
 ## Side-by-side comparison
 
-| Decision factor | Securitize | Tokeny | DigiShares |
+| Decision | Securitize | Tokeny | DigiShares |
 |---|---|---|---|
-| Primary orientation | Regulated, integrated tokenized-securities and fund infrastructure | Permissioned-token and onchain-finance platform built around ERC-3643 | Configurable issuer, investor-management and tokenization platform |
-| Best starting point | Institutional programme needing to evaluate a regulated operating stack | Institution or platform operator prioritising compliant EVM token controls and orchestration | Issuer or marketplace seeking configurable tokenization and investor workflows |
-| Lifecycle lens | Issuance, trading, servicing and regulated operating capabilities | Issue, manage and distribute permissioned tokenized securities | Onboarding, token issuance, cap table, distributions and related workflow configuration |
-| Architecture question | Which regulated entity performs each role and in which jurisdiction? | How do ERC-3643 controls, identity and external integrations map to the product? | How do configurable workflows map to the issuer's legal, investor and servicing model? |
-| Main diligence point | Licences, entity scope, custody, transfer-agent, broker-dealer and jurisdiction availability | Standard implementation, identity and compliance integration, distribution and chain design | Issuer responsibility, integrations, launch model, trading representation and legal workflow |
-| Do not assume | A regulated affiliate can provide every regulated service in every country | A token standard alone resolves securities, distribution or investor-protection obligations | A platform configuration gives an asset liquidity, legal enforceability or a secondary market by itself |
+| Evidence anchor | Named transfer-agent and broker-dealer/ATS subsidiaries | T-REX Engine, ERC-3643 and token-issuance docs | Current platform capabilities and service disclaimer |
+| Primary control question | How the token maps to the issuer's register | Who holds owner/agent authority and supplies identity claims | Who approves NAV, services investors and operates partners |
+| Market boundary | Admission and trading remain instrument-specific | Token controls are not a venue authorization | Internal-marketplace software is not DigiShares acting as an intermediary |
+| Version/scope issue | Issuer-sponsored model is not every possible structure | Old repository is deprecated; implementation version matters | Current fund workflows should not be inferred from old real-estate-only positioning |
 
-## Vendor profiles
+## Provider-specific findings
 
-### Securitize
+### Securitize: inspect the legal ownership model, not just token minting
 
-Securitize publicly presents a platform for tokenized real-world assets and describes regulated infrastructure for issuance, trading and servicing through its operating affiliates. It may be relevant where the buyer's first question is how technology maps to a regulated operating model.
+In its [October 25, 2026 comment letter to the SEC, pages 1-3](https://www.sec.gov/comments/SR-DTC-2026-012/srdtc2026012-1108719-3924407.pdf), Securitize names Securitize Transfer Agent, LLC and Securitize Markets, LLC, and says the latter operates an ATS. It describes issuer-sponsored tokens as direct registered interests maintained on the issuer's books, with wallet eligibility controls.
 
-**Good fit:** Asset managers and institutions evaluating a tokenized-securities programme that requires careful consideration of regulated roles, investor onboarding, lifecycle administration and distribution.
+**Fit and limit:** Relevant when transfer-agent recordkeeping and a coordinated securities operating model are central. The letter is Securitize's own submission, not an SEC approval of every product claim. It also discusses dependencies in moving positions from street name into direct registration. Do not assume every asset sold through the group uses the same structure, or that minting makes conversion from existing brokerage positions instantaneous.
 
-**Potential limitation:** Scope varies by entity, product and jurisdiction. The buyer must obtain current legal and commercial confirmation of which service, licence, investor type, geography and asset workflow is actually available.
+### Tokeny: distinguish software access, token authority and recovery
 
-### Tokeny
+[T-REX Engine](https://tokeny.com/t-rex-engine/) is an API and developer-tool suite for issuance and servicing. The [Issue Tokens guide](https://docs.tokeny.com/docs/tokenize-assets) distinguishes creating a token from importing an existing ERC-3643 token. It warns that the owner wallet is essential and cannot be restored or forced like other wallets.
 
-Tokeny publicly presents an onchain-finance platform centred on ERC-3643, with white-label and API-oriented products designed to issue, manage and distribute permissioned tokenized securities.
+The [ERC-3643 specification](https://eips.ethereum.org/EIPS/eip-3643) defines identity, trusted-issuer and compliance interfaces along with privileged functions. The [older Tokeny repository](https://github.com/TokenySolutions/T-REX) now marks itself deprecated and directs readers to the ERC-3643 organization.
 
-**Good fit:** Financial institutions and platform operators focused on embedded transfer controls, onchain identity and an EVM-oriented tokenization architecture.
+**Fit and limit:** Relevant for an EVM-oriented issuer integrating its own stack. Open specifications, hosted APIs and deployed contract administration are different dependencies. Pin the implementation version and owner-key design. Investor recovery support must not be represented as recovery of a lost issuer master key.
 
-**Potential limitation:** ERC-3643 and identity controls are infrastructure components, not legal conclusions. Validate the issuer, agent, investor, custody, payment, distribution and recordkeeping arrangements in the target market.
+### DigiShares: fund operations without assuming intermediary status
 
-### DigiShares
+The current [platform capabilities page](https://digishares.io/products/platform-capabilities) describes investor onboarding, ownership records, NAV publication, distributions and white-label integrations. It says the administrator approves NAV before onchain publication.
 
-DigiShares publicly presents configurable tokenization products for issuers, including investor onboarding, token and cap-table management, distributions and related marketplace or white-label workflows.
+The same page expressly disclaims providing or organizing trading in financial instruments, investment-intermediary services, issuance of financial instruments and payment processing.
 
-**Good fit:** Asset owners, funds and platform operators that need to evaluate a configurable issuer-facing system and wish to separate product configuration from bespoke development where possible.
+**Fit and limit:** Relevant for a manager or service provider needing a branded operating portal. The distinction matters: software can support a distribution or marketplace workflow without DigiShares legally performing the underlying service. Identify the actual administrator, transfer agent, payment provider and permitted venue. An internal-marketplace feature does not establish unrestricted resale or committed liquidity.
 
-**Potential limitation:** The platform does not become the issuer, regulated intermediary or legal adviser. Define asset rights, offering terms, KYC/AML responsibility, payment flows, custody, tax, servicing and secondary-transfer reality before launch.
+## Proposed lifecycle evaluation
 
-## Best fit by buyer scenario
+Use a single hypothetical restricted fund interest and an agreed investor population.
 
-| Buyer scenario | Likely starting point | Reason to investigate |
-|---|---|---|
-| Institutional tokenized-fund programme | Securitize after jurisdiction and regulated-role mapping | The buyer should first establish the issuer, investor, transfer, custody and servicing model. |
-| Permissioned-token infrastructure for a financial institution | Tokeny after architecture and identity design | The focus is on how compliance controls, token standards and connected systems enforce the chosen workflow. |
-| Real-estate or private-market issuer portal | DigiShares after legal and servicing design | A configurable issuer platform can be useful once the actual asset, investor and distribution model is clear. |
-| Tokenized public-equity initiative | Specialist securities counsel and transfer-agent design first | Public-company ownership, shareholder records, settlement and market infrastructure require a specific regulated model. |
-| Secondary-market promise | Validate market access independently | Issuance technology does not guarantee counterparties, permissions, liquidity, market-maker support or an executable transfer path. |
+1. **Securitize:** Reconcile a registered holder, wallet balance and transfer-agent record. If an existing security is involved, show the actual conversion path and dependencies rather than assuming all positions begin onchain.
+2. **Tokeny:** Test untrusted identity claims, an expired eligibility claim, freezing and investor recovery. Separately rehearse loss of an agent key and protection of the owner authority.
+3. **DigiShares:** Demonstrate administrator approval of NAV, a corrected NAV, distribution entitlements and failed payments. Separate portal status from bank settlement.
+4. **All three:** Reject a prohibited transfer, perform a permitted exception, process an investor exit and export the complete ownership and corporate-action history.
+5. **Migration:** Demonstrate which identities, documents, contracts and signing authorities remain usable when the software subscription ends.
 
-## Demonstrate one investor's full lifecycle
+These exercises are proposed. No platform has passed them for FluidRWA.
 
-Ask each platform to show an eligible investor subscribing, receiving the asset, changing wallet, collecting income and redeeming or transferring under your proposed restrictions. Request the ownership record at each step and identify any transfer agent, custodian or broker that sits outside the platform. This makes the implementation boundaries visible before you choose a vendor.
+## Programme decision
 
-## Conclusion
+Securitize diligence should start with entity appointments and the instrument's registered-ownership structure. Tokeny diligence should start with contract versions, identity issuers and administrative keys. DigiShares diligence should start with the fund's operating responsibilities and third-party financial-service agreements.
 
-Choose Securitize when a programme needs to investigate a regulated, vertically integrated tokenized-securities operating model; Tokeny when permissioned-token standards, embedded compliance and an EVM-oriented white-label or API approach are central; and DigiShares when an issuer needs to evaluate a configurable platform for tokenization, investor management and related marketplace workflows. The first decision, however, is not the software vendor: it is the asset, legal structure, jurisdictions, regulated roles and servicing model that the platform must support.
+Select the model that preserves accurate ownership through corrections, distributions and recovery. Do not choose based on a generic claim of compliance or secondary liquidity.
 
-## Research basis
+## Source limits
 
-This comparison was prepared from publicly available vendor materials, documentation and product information. External source links are intentionally not included.
-
-- Securitize tokenization platform materials
-- Tokeny solutions overview
-- DigiShares platform products materials
+The official letter, technical specification, repository notice and product guides support the distinctions above. They do not establish legal suitability for a new offering, comparative implementation quality or operational performance. The Securitize homepage required JavaScript, so the linked dated company submission supplies the checkable entity and ownership-model reference.

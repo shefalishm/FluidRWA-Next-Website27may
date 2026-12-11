@@ -515,10 +515,11 @@ function getAlternatives(company, categories, companyProfiles) {
   return alternatives;
 }
 
-function pageHtml(company, profile, alternatives) {
+export function pageHtml(company, profile, alternatives) {
   const canonical = `${siteUrl}/fluidrwa/${company.slug}`;
   const categoryPath = `/vendors/${company.categoryRoute}`;
-  const logo = profile.logoPath || "/assets/fluidrwa-favicon.png";
+  const logoPath = profile.logoPath || "";
+  const logo = new URL(logoPath, siteUrl).pathname.toLowerCase() === "/assets/fluidrwa-favicon.png" ? "" : logoPath;
   const officialDescription = company.fullDescription
     ? decodeEntities(stripTags(company.fullDescription))
     : company.slug === "minddeft-technologies"
@@ -567,13 +568,14 @@ function pageHtml(company, profile, alternatives) {
     "@context": "https://schema.org",
     "@graph": [
       {
-        "@type": "ProfilePage",
+        "@type": "WebPage",
         "@id": `${canonical}#webpage`,
         url: canonical,
         name: `${company.name} Vendor Profile | FluidRWA`,
         description: `FluidRWA profile for ${company.name}: what the company offers, category fit, alternatives and FAQs for digital asset and Web3 vendor discovery.`,
         isPartOf: { "@type": "WebSite", name: "FluidRWA", url: `${siteUrl}/` },
         about: { "@id": `${canonical}#organization` },
+        mainEntity: { "@id": `${canonical}#organization` },
         inLanguage: "en"
       },
       {
@@ -581,7 +583,7 @@ function pageHtml(company, profile, alternatives) {
         "@id": `${canonical}#organization`,
         name: company.name,
         url: profile.sourceUrl,
-        logo: logo.startsWith("http") ? logo : `${siteUrl}${logo}`,
+        ...(logo ? { logo: absoluteUrl(logo, siteUrl) } : {}),
         description: officialDescription,
         knowsAbout
       },
@@ -639,7 +641,7 @@ function pageHtml(company, profile, alternatives) {
       .company-hero-grid{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(320px,.68fr);gap:64px;align-items:center}
       .company-logo-card{background:rgba(255,255,255,.92);border:1px solid #d6e1eb;border-radius:8px;padding:32px;box-shadow:0 20px 54px rgba(18,33,58,.1)}
       .company-logo-wrap{display:grid;place-items:center;min-height:112px;padding:18px;border-bottom:1px solid #e2e9f0}
-      .company-logo-card img{display:block;max-width:250px;max-height:82px;object-fit:contain;margin:0}
+      .company-logo-card img{display:block;max-width:250px;max-height:82px;object-fit:contain;margin:0}${logo ? "" : '\n      .company-name-fallback{max-width:100%;margin:0;color:#4d5a70;font-size:1.25rem;font-weight:600;line-height:1.4;text-align:center;overflow-wrap:anywhere}'}
       .company-hero h1{max-width:840px;font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.7rem,5.2vw,4.8rem);line-height:1;letter-spacing:0;margin:0 0 22px;overflow-wrap:anywhere}
       .company-title-tail{display:block;color:#2e67ad;font-size:.72em;margin-top:6px}
       .company-lede{font-size:clamp(1.02rem,1.7vw,1.24rem);line-height:1.68;color:#4d5a70;max-width:780px;margin:0}
@@ -690,7 +692,7 @@ function pageHtml(company, profile, alternatives) {
             </div>
           </div>
           <aside class="company-logo-card">
-            <div class="company-logo-wrap"><img src="${esc(logo)}" alt="${esc(company.name)} logo" loading="eager"></div>
+            <div class="company-logo-wrap">${logo ? `<img src="${esc(logo)}" alt="${esc(company.name)} logo" loading="eager">` : `<span class="company-name-fallback">${esc(company.name)}</span>`}</div>
             <dl class="company-facts"><div><dt>Category</dt><dd>${esc(category)}</dd></div><div><dt>Coverage</dt><dd>${esc(coverage)}</dd></div><div><dt>Profile type</dt><dd>${isWeb3Profile ? "Vetted directory listing" : "FluidRWA directory research"}</dd></div></dl>
             <p class="company-source">Official source used: ${esc(profile.siteName || profile.sourceUrl)}. FluidRWA summarizes public vendor information for discovery and comparison.</p>
           </aside>
@@ -838,7 +840,9 @@ async function main() {
   console.log(`Generated ${companies.length} FluidRWA company profile pages.`);
 }
 
-main().catch((error) => {
-  console.error(error);
-  process.exit(1);
-});
+if (process.argv[1] && path.resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  main().catch((error) => {
+    console.error(error);
+    process.exit(1);
+  });
+}

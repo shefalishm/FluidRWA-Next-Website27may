@@ -2,13 +2,13 @@
 title: "Immutable vs Ronin vs Oasys: Web3 Gaming Infrastructure Comparison (2026)"
 description: "Compare Immutable, Ronin and Oasys for blockchain games, player onboarding, wallets, digital assets, marketplaces, game-chain infrastructure and developer tooling."
 date: "2026-09-01"
-reviewedDate: "2026-09-01"
-reviewedLabel: "September 1, 2026"
+reviewedDate: "2026-12-10"
+reviewedLabel: "December 10, 2026"
 category: "Gaming"
 slug: "immutable-vs-ronin-vs-oasys-web3-gaming-infrastructure"
 image: "/assets/blog-images/immutable-vs-ronin-vs-oasys-web3-gaming-infrastructure.svg"
 imageAlt: "Immutable vs Ronin vs Oasys: Web3 Gaming Infrastructure Comparison (2026) editorial comparison visual"
-answer: "Choose Immutable when a studio wants a broad gaming stack that combines chain infrastructure with player onboarding, assets, commerce and growth tooling; Ronin when access to a gaming-native chain and Sky Mavis ecosystem distribution is central; and Oasys when a studio wants an EVM-compatible, multi-layer gaming chain architecture designed around gas-free player interactions."
+answer: "Immutable should be evaluated on its post-Immutable-X stack, Ronin on its migrated Ethereum OP Stack L2, and Oasys on the selected Verse and its operator. Wallet onboarding, gas sponsorship and withdrawal paths matter more than a generic gaming-chain label."
 ctaTitle: "Explore gaming vendors"
 ctaText: "Build a shortlist around your architecture, controls and operating model."
 ctaLabel: "Explore Vendor Ecosystem"
@@ -17,77 +17,77 @@ ctaSecondaryLabel: "Compare Vendor Websites"
 ctaSecondaryUrl: "/tools/vendor-comparison"
 socialImage: "/assets/social/blog-immutable-vs-ronin-vs-oasys-web3-gaming-infrastructure.png"
 socialTitle: "Immutable vs Ronin vs Oasys"
-faq1q: "Which gaming infrastructure fits which studio?"
-faq1a: "Immutable suits studios wanting a broad stack with onboarding, assets, commerce and growth tooling. Ronin suits studios that want a gaming-native chain and Sky Mavis ecosystem distribution. Oasys suits studios wanting an EVM-compatible, multi-layer gaming chain designed around gas-free player interactions."
-faq2q: "What is the main decision factor?"
-faq2a: "Whether you need a full gaming stack, access to an existing gaming ecosystem or a particular chain architecture."
-faq3q: "Does this comparison name a best option?"
-faq3a: "No. It describes starting points based on each provider's public documentation. Confirm current terms with each provider."
+modifiedDate: "2026-12-10"
+reviewedBy: "FluidRWA Research Team"
+readerFirst: true
+faq1q: "Is Immutable X still the deployment target?"
+faq1a: "Immutable's migration repository records its sunset on February 11, 2026 and completion of automated remaining-fund migration in March. A new integration should not assume old Immutable X guides describe the current target."
+faq2q: "Is Ronin still the old sidechain architecture?"
+faq2a: "Ronin's May 13, 2026 announcement reports migration to an Ethereum OP Stack L2, retaining RON for gas. Review the current L2 infrastructure rather than the historical validator model alone."
+faq3q: "Does Oasys gas-free gameplay mean no operating cost?"
+faq3a: "No. Oasys documentation assigns rollup gas costs to Verse Builders, and bridge or Hub interactions can incur fees. The player experience and the operator's obligations are different."
+faq4q: "When was this comparison reviewed?"
+faq4a: "Reviewed on December 10, 2026 from the official sources linked in the article. This is a documentation review, not a hands-on benchmark or a guarantee of availability."
 ---
+
+## The short answer
+
+**Immutable** is relevant when onboarding and game-asset services are central. **Ronin** is relevant when its wallet and gaming ecosystem match the title. **Oasys** is relevant when the studio wants to deploy on, or operate, a Verse. The architecture descriptions must be current: Immutable X has been sunset, and Ronin reports completion of its Ethereum L2 migration.
+
+Reviewed December 10, 2026. This is a documentation comparison, not a gameplay, throughput or wallet-recovery benchmark.
 
 ## Side-by-side comparison
 
-| Decision factor | Immutable | Ronin | Oasys |
+| Decision | Immutable | Ronin | Oasys |
 |---|---|---|---|
-| Primary orientation | Full-stack gaming infrastructure and player growth platform | Gaming-native chain and Sky Mavis ecosystem tools | Gaming-first public blockchain with Hub and Verse layers |
-| Publicly described stack | Immutable Chain, Passport, asset contracts, orderbook, checkout, indexer and game-growth tooling | Developer Console, wallet, market, store, smart-contract tools and builder rewards | EVM-compatible architecture with a Hub Layer and Verse Layer for scalable, gas-free interactions |
-| Strongest starting point | Studios seeking one broad ecosystem for build, onboarding and growth | Teams wanting to build within the Ronin player and commerce ecosystem | Studios seeking a gaming-focused EVM architecture and Verse deployment model |
-| Player UX | Email or social onboarding and gas sponsorship are prominent public features | Wallet, market and store tools sit within the Ronin ecosystem | Public materials describe instant, gas-free transactions through its double-layer approach |
-| Developer approach | Unity, Unreal, JavaScript and REST tooling are publicly described | Developer Console and no-code/contract deployment paths are available | Developer toolkit, EVM compatibility and Verse Layer deployment are publicly described |
-| Main diligence point | Commercial terms, chain status, account model and integration boundaries | Ecosystem fit, security model, store/market terms and bridge exposure | Verse operator responsibilities, sequencer/governance model and game-specific ecosystem support |
-| Do not assume | Web3 tooling automatically creates player demand or sustainable game economies | An ecosystem's past game success transfers to every new title | Gas-free UX removes the need for secure wallets, asset recovery and fraud controls |
+| Current scope to establish | Post-Immutable-X chain, Passport and asset integration | Ethereum OP Stack L2 and current gaming services | A named Verse, not simply the Hub |
+| Material version issue | Legacy X guides can describe a retired environment | Old sovereign-chain assumptions no longer describe the migration announcement | Verse v0 and OP Stack-based v1 differ |
+| Cost question | Which player actions are sponsored, and by whom? | Who supplies RON gas or sponsorship? | Who operates the Verse and pays rollup costs? |
+| Main portability risk | Legacy asset/address and account mapping | L2 bridge, RPC and indexer dependencies | Verse-specific deployment and bridge dependencies |
 
-## Vendor profiles
+## Provider-specific findings
 
-### Immutable
+### Immutable: separate the live stack from legacy X material
 
-Immutable describes a gaming stack that combines its chain infrastructure with Passport identity and wallets, asset contracts, marketplace and commerce primitives, indexing, and game-growth tooling. Its public material highlights Unity and Unreal SDKs and a model intended to make blockchain interactions less visible to players.
+Immutable's [asset-migration repository](https://github.com/immutable/imx-migration-contracts/blob/main/README.md) states that Immutable X was sunset on February 11, 2026 and that automated remaining-fund migration concluded in March. It distinguishes unfinished, manually initiated Ethereum withdrawals from the automated migration.
 
-**Good fit:** Game teams that want an integrated infrastructure, asset and player-onboarding stack rather than assembling each component separately.
+The [current Passport overview](https://devsupport.immutable.com/learn/products/passport/) describes authentication and an embedded wallet for Immutable zkEVM, with email/social sign-in and token/NFT management. The [older X-path page](https://devsupport.immutable.com/x/passport/) still contains legacy availability and engine-support language. Use the current overview for product scope; do not use the older page to establish native-engine SDK parity.
 
-**Potential limitation:** Validate the exact chain environment, product maturity, pricing, wallet and account controls, content-platform policy considerations, and which services are mandatory versus optional for the planned game.
+**Fit and limit:** Investigate Immutable for shared player identity and asset services, but get the current SDK, account type, supported engine and chain endpoint in writing. Do not repeat a blanket claim that every Unity, Unreal and browser path has equal support.
 
-### Ronin
+### Ronin: evaluate the L2, not only historical sidechain security
 
-Ronin's documentation describes a gaming-oriented developer environment with contract deployment, a Developer Console, wallet and market tools, a Ronin Store, game-development resources and a builder reward programme. It is closely associated with the Sky Mavis and Axie ecosystem.
+The official [“Ronin is Home” announcement, May 13, 2026](https://blog.roninchain.com/p/ronin-is-home), reports completion of migration to an Ethereum OP Stack chain, led by Conduit, while retaining RON as the gas token.
 
-**Good fit:** Studios that value a gaming-native chain and ecosystem distribution, particularly where the market, store and community fit the planned title.
+**Fit and limit:** This changes the infrastructure questions. Review sequencer availability, Ethereum settlement, bridge exits, RPC providers and upgrade authority for the current deployment. An Ethereum L2 label does not, by itself, establish a particular withdrawal time, fault-proof configuration or absence of privileged operators. The migration announcement is not a full security specification.
 
-**Potential limitation:** The team should assess chain security, bridge exposure, key and wallet recovery, marketplace terms, game economy design and whether the ecosystem's audience matches the genre and geographic strategy.
+The ecosystem can be a distribution consideration, but FluidRWA has not established conversion, retention or commercial access for a new title. An audience associated with one game is not a guaranteed audience for another.
 
-### Oasys
+### Oasys: the Verse is the actual game environment
 
-Oasys describes a gaming-oriented public blockchain protocol that uses a Hub Layer and Verse Layer architecture. Its public developer materials emphasize EVM compatibility, high-throughput gaming use cases and gas-free player interactions.
+Oasys's [Verse developer introduction](https://docs.oasys.games/docs/verse-developer/intro) says games deploy on the Verse layer, with the Hub responsible for the wider infrastructure. It identifies v1 as based on OP Stack and v0 as based on legacy Optimism.
 
-**Good fit:** Studios seeking EVM compatibility together with a gaming-first chain architecture that separates broader network and game-layer considerations.
+The [tokenomics documentation](https://docs.oasys.games/docs/whitepaper/tokenomics) assigns rollup gas to Verse Builders and identifies fees for Hub and bridge interactions.
 
-**Potential limitation:** Understand the operator, governance, validator, deployment, data-availability and exit model for the selected Verse. A game-specific chain configuration is an operational responsibility, not merely a deployment choice.
+**Fit and limit:** A studio joining an existing Verse and a studio running a Verse have different responsibilities. Gas-free player messaging must not be turned into a claim of cost-free operation. EVM compatibility also does not establish identical marketplace indexing, wallet support or asset portability across Verses.
 
-## Best fit by buyer scenario
+## Proposed game-flow tests
 
-| Buyer scenario | Likely starting point | Reason to investigate |
-|---|---|---|
-| Studio wanting an integrated wallet, assets and growth stack | Immutable | Its published products extend from chain and assets to onboarding and growth. |
-| Title designed for the Ronin commerce and player ecosystem | Ronin | Its tools include developer, wallet, market and store paths within one gaming ecosystem. |
-| EVM game requiring a dedicated gaming layer | Oasys | Its Verse architecture is designed around gaming-specific scale and gas UX. |
-| Traditional studio adding collectible cosmetics | Start with a narrow proof of value | Test whether ownership adds player value before committing to a full token economy or marketplace. |
-| Competitive multiplayer economy | Any after security and game-economy review | Asset custody, anti-cheat, sanctions, age gating, fraud, recovery and live-ops policies will matter as much as chain throughput. |
+1. **New player:** Complete login, wallet creation, first asset receipt and a sponsored interaction without pre-funding. Record where sponsorship stops and what the player sees on failure.
+2. **Returning player:** Recover on a second device and verify the same inventory. For migrated Immutable assets, reconcile old and new addresses rather than matching display names alone.
+3. **Purchase retry:** Interrupt checkout after payment authorization but before inventory confirmation. Prove that retry does not charge twice or duplicate the item.
+4. **Chain interruption:** Simulate an unavailable RPC or sequencer and verify that the game distinguishes pending ownership from a completed transfer.
+5. **Exit:** Transfer an eligible asset out of the game and reconcile marketplace ownership. For Ronin and Oasys, separately document the current bridge and withdrawal process.
+6. **Abuse:** Exhaust sponsorship limits with repeated actions and demonstrate that ordinary players retain a usable fallback.
 
-## Put a player through the whole experience
+These tests are proposed, not completed. Keep game-server authority, account recovery and transaction authority distinct.
 
-Test sign-up, wallet creation, an in-game purchase, a failed transaction and support recovery with the same game build. Record which parts of the experience depend on the network, the wallet, the marketplace or your own team. Ask how assets and player records can be accessed if you later change distribution or infrastructure partners.
+## Studio decision
 
-## Conclusion
+For Immutable, prioritize a supported post-X integration and asset-migration reconciliation. For Ronin, establish the current L2 operating and exit model before relying on historical chain descriptions. For Oasys, select the Verse and operator before promising player gas behavior.
 
-Choose Immutable when a studio wants a broad gaming stack that combines chain infrastructure with player onboarding, assets, commerce and growth tooling; Ronin when access to a gaming-native chain and Sky Mavis ecosystem distribution is central; and Oasys when a studio wants an EVM-compatible, multi-layer gaming chain architecture designed around gas-free player interactions.
+None of the reviewed sources demonstrates that blockchain infrastructure improves a game's retention, economy or revenue. Those remain title-specific product questions.
 
-## Research basis
+## Source notes
 
-This comparison was prepared from publicly available vendor materials, documentation and product information. External source links are intentionally not included.
-
-- Immutable Chain
-- Immutable documentation
-- Ronin documentation
-- Ronin Developer Console
-- Oasys developers
-- Oasys documentation
+The official migration repository, current Passport overview, Ronin migration announcement, and Oasys technical guides are the primary references. The legacy Passport page is explicitly treated as version-sensitive evidence, not a current support guarantee.

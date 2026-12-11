@@ -358,13 +358,17 @@ function isComparisonPost(post) {
   return /(?:-vs-|-comparison-|^top-)/.test(post.slug) || /\b(?:compared|comparison|top\s+\d+)\b/i.test(post.title);
 }
 
-function applyComparisonLinkPolicy(html, post) {
-  if (!isComparisonPost(post)) return html;
-  const approved = {
+function approvedComparisonLinks(post) {
+  return {
     "nownodes-vs-getblock-vs-drpc-multichain-rpc": new Set(["https://nownodes.io/"]),
     "sumsub-vs-persona-vs-chainalysis-kyc-aml-providers": new Set(["https://www.socure.com/"]),
     "akash-vs-io-net-vs-aethir-decentralized-gpu-compute": new Set(["https://lium.io/"])
   }[post.slug] || new Set();
+}
+
+function applyComparisonLinkPolicy(html, post) {
+  if (!isComparisonPost(post)) return html;
+  const approved = approvedComparisonLinks(post);
   return html.replace(/<a\b([^>]*\bhref="(https?:\/\/[^\"]+)"[^>]*)>/gi, (match, attributes, href) => {
     if (approved.has(href)) return match;
     if (/\brel="/i.test(attributes)) {
@@ -379,8 +383,9 @@ function postPage(post, posts) {
   const description = cleanDescription(post);
   const seoTitle = searchTitles[`/blog/${post.slug}`] || post.seoTitle || post.title;
   const documentTitle = `${seoTitle} | FluidRWA`.length < 70 ? `${seoTitle} | FluidRWA` : seoTitle;
-  const postReviewedDate = post.reviewedDate || reviewedDate;
-  const postReviewedLabel = post.reviewedLabel || reviewedLabel;
+  const postReviewedDate = [post.date, post.reviewedDate, post.modifiedDate].filter(Boolean).sort().at(-1);
+  const postReviewedLabel = new Intl.DateTimeFormat("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" }).format(new Date(`${postReviewedDate}T00:00:00Z`));
+  const byline = `By <a href="/about#research-team">FluidRWA Research Team</a> · ${postReviewedDate > post.date ? "Updated" : "Published"} ${esc(postReviewedLabel)}`;
   const socialImage = post.socialImage || post.image;
   const imageUrl = socialImage && socialImage.startsWith("/") ? `${site}${socialImage}` : socialImage;
   const infographicUrl = post.infographicImage
@@ -406,7 +411,14 @@ function postPage(post, posts) {
     .slice(0, 4);
   const research = post.rampDataset === "true" || post.readerFirst === "true" ? null : getBlogResearch(post.slug);
   const sourceReferences = Array.isArray(post.sourceReferences) ? post.sourceReferences : post.sourceReferences ? [post.sourceReferences] : [];
-  const citations = post.reviewedBy || post.comparisonItems ? [...new Set([...post.html.matchAll(/href="(https:\/\/[^"]+)"/g)].map(match => match[1]).concat(sourceReferences))] : research?.sources?.map(([, href]) => href) || [];
+  const citations = [...new Set([...post.html.matchAll(/href="(https:\/\/[^"]+)"/g)].map(match => match[1].replaceAll("&amp;", "&")).concat(sourceReferences, research?.sources?.map(([, href]) => href) || []))];
+  const promotionalLinks = approvedComparisonLinks(post);
+  const sourceLinks = citations.filter(href => /^https:\/\//.test(href) && !promotionalLinks.has(href)).map(href => {
+    const source = new URL(href);
+    const label = `${source.hostname.replace(/^www\./, "")} - ${decodeURIComponent(source.pathname).split("/").filter(Boolean).at(-1)?.replace(/[-_]/g, " ") || "source documentation"}`;
+    return `<li><a href="${esc(href)}" target="_blank" rel="noopener noreferrer">${esc(label)}</a></li>`;
+  });
+  const evidenceSection = `<section class="article-evidence" aria-labelledby="article-evidence-title"><h2 id="article-evidence-title">Sources and editorial responsibility</h2><p>Prepared by the <a href="/about#research-team">FluidRWA Research Team</a>. Editorial lead: Shefali Sharma. Supporting documents are linked below; provider documentation is not independent product testing.</p>${sourceLinks.length ? `<ul>${sourceLinks.join("")}</ul>` : ""}<p>For corrections or additional supporting documents, <a href="/contact">contact our editorial team</a>. This guide is informational. Obtain advice from qualified specialists before acting on legal, tax or security decisions.</p></section>`;
   const comparisonItems = (Array.isArray(post.comparisonItems) ? post.comparisonItems : String(post.comparisonItems || "").split("|")).map(name => name.trim()).filter(Boolean);
   for (const name of comparisonItems) {
     if (!post.html.toLowerCase().includes(name.toLowerCase())) throw new Error(`Schema item is not visible: ${post.slug}: ${name}`);
@@ -414,7 +426,7 @@ function postPage(post, posts) {
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
-      { "@type": "Article", headline: post.title, description, image: infographicUrl ? [imageUrl, infographicUrl] : imageUrl, datePublished: post.date, dateModified: post.modifiedDate || postReviewedDate, author: { "@type": "Organization", name: "FluidRWA", url: site }, publisher: { "@type": "Organization", name: "FluidRWA", logo: { "@type": "ImageObject", url: `${site}/assets/fluidrwa-small-logo.png` } }, mainEntityOfPage: url, citation: citations, speakable: { "@type": "SpeakableSpecification", cssSelector: [".answer-box", ".research-block"] }, about: [{ "@type": "Thing", name: post.category }, { "@type": "Thing", name: "Web3 vendor discovery" }, { "@type": "Thing", name: "Digital asset infrastructure" }] },
+      { "@type": "Article", headline: post.title, description, image: infographicUrl ? [imageUrl, infographicUrl] : imageUrl, datePublished: post.date, dateModified: postReviewedDate, author: { "@type": "Organization", name: "FluidRWA Research Team", url: `${site}/about#research-team` }, publisher: { "@type": "Organization", name: "FluidRWA", logo: { "@type": "ImageObject", url: `${site}/assets/fluidrwa-small-logo.png` } }, mainEntityOfPage: url, citation: citations, speakable: { "@type": "SpeakableSpecification", cssSelector: [".answer-box", ".research-block"] }, about: [{ "@type": "Thing", name: post.category }, { "@type": "Thing", name: "Web3 vendor discovery" }, { "@type": "Thing", name: "Digital asset infrastructure" }] },
       { "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: site }, { "@type": "ListItem", position: 2, name: "Insights", item: `${site}/blog` }, { "@type": "ListItem", position: 3, name: post.title, item: url }] },
       ...(comparisonItems.length ? [{ "@type": "ItemList", name: `${post.title}: providers discussed`, itemListOrder: "https://schema.org/ItemListUnordered", numberOfItems: comparisonItems.length, itemListElement: comparisonItems.map(name => ({ "@type": "ListItem", name })) }] : []),
       ...(faqs.length ? [{ "@type": "FAQPage", mainEntity: faqs.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })) }] : []),
@@ -451,10 +463,11 @@ function postPage(post, posts) {
     ? `${answerBlock}${topCta}${opening}${readerImage}${infographicBlock(post)}${remaining}${researchBlock(post)}`
     : `<img src="${esc(post.image)}?v=visual-6" alt="${esc(post.imageAlt || post.title)}" width="960" height="540" loading="eager" decoding="async">${answerBlock}${topCta}${infographicBlock(post)}${post.considerationAfterTable === "true" ? "" : consideration}${researchBlock(post)}${articleBody}`;
   const linkedContent = applyComparisonLinkPolicy(content, post);
+  const linkedEvidence = applyComparisonLinkPolicy(evidenceSection, post);
   const faqSection = faqs.length
     ? `<section class="faq-list" aria-labelledby="faq-title"><h2 id="faq-title">FAQ</h2>${faqs.map((f) => `<details><summary>${esc(f.q)}</summary><p>${esc(f.a)}</p></details>`).join("")}</section>`
     : "";
-  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(documentTitle)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><meta name="author" content="FluidRWA"><meta property="article:modified_time" content="${post.modifiedDate || postReviewedDate}"><link rel="canonical" href="${url}"><link rel="icon" href="/assets/favicon.png" type="image/png"><link rel="preload" as="image" href="/assets/fluidrwa-small-logo.png" fetchpriority="high"><link rel="stylesheet" href="/assets/styles-yellow-blue.css?v=forms-1"><meta property="og:type" content="article"><meta property="og:site_name" content="FluidRWA"><meta property="og:title" content="${esc(seoTitle)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(imageUrl)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(imageUrl)}">${blogStyles()}<script type="application/ld+json">${JSON.stringify(schema)}</script></head><body class="light-home blog-page">${header("blog")}<main><section class="post-hero"><div class="light-container"><p class="post-meta">${esc(post.category)}</p><h1>${esc(post.title)}</h1><p>${esc(description)}</p><p class="reviewed-line">${post.reviewedBy ? `Reviewed by ${esc(post.reviewedBy)}` : "Reviewed and updated by FluidRWA"} · ${postReviewedLabel}${post.editorialUpdatedLabel ? ` · Editorial update ${esc(post.editorialUpdatedLabel)}` : ""}</p></div></section><div class="light-container post-layout"><article class="post-main">${linkedContent}${faqSection}<section class="post-cta"><h2>${esc(post.ctaTitle || "Find the right vendor faster.")}</h2><p>${esc(post.ctaText || "Use FluidRWA to move from broad research to a focused vendor path.")}</p><div class="post-cta-actions"><a href="${esc(post.ctaUrl || "/submit-requirement")}">${esc(post.ctaLabel || "Submit Project")}</a>${secondaryCta}</div></section></article><aside class="toc"><strong>In this article</strong>${research ? `<a href="#research-${esc(post.slug)}">${esc(research.label)}</a>` : ""}${toc}<strong style="margin-top:24px">Related insights</strong>${related.map((p) => `<a href="${blogPath(p.slug)}">${esc(p.title)}</a>`).join("")}</aside></div></main>${footer()}<script src="/assets/site.js?v=forms-1" defer></script></body></html>`;
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>${esc(documentTitle)}</title><meta name="description" content="${esc(description)}"><meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1"><meta name="author" content="FluidRWA"><meta property="article:modified_time" content="${postReviewedDate}"><link rel="canonical" href="${url}"><link rel="icon" href="/assets/favicon.png" type="image/png"><link rel="preload" as="image" href="/assets/fluidrwa-small-logo.png" fetchpriority="high"><link rel="stylesheet" href="/assets/styles-yellow-blue.css?v=forms-1"><meta property="og:type" content="article"><meta property="og:site_name" content="FluidRWA"><meta property="og:title" content="${esc(seoTitle)}"><meta property="og:description" content="${esc(description)}"><meta property="og:url" content="${url}"><meta property="og:image" content="${esc(imageUrl)}"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="${esc(imageUrl)}">${blogStyles()}<script type="application/ld+json">${JSON.stringify(schema)}</script></head><body class="light-home blog-page">${header("blog")}<main><section class="post-hero"><div class="light-container"><p class="post-meta">${esc(post.category)}</p><h1>${esc(post.title)}</h1><p>${esc(description)}</p><p class="reviewed-line">${byline}</p></div></section><div class="light-container post-layout"><article class="post-main">${linkedContent}${faqSection}${linkedEvidence}<section class="post-cta"><h2>${esc(post.ctaTitle || "Find the right vendor faster.")}</h2><p>${esc(post.ctaText || "Use FluidRWA to move from broad research to a focused vendor path.")}</p><div class="post-cta-actions"><a href="${esc(post.ctaUrl || "/submit-requirement")}">${esc(post.ctaLabel || "Submit Project")}</a>${secondaryCta}</div></section></article><aside class="toc"><strong>In this article</strong>${research ? `<a href="#research-${esc(post.slug)}">${esc(research.label)}</a>` : ""}${toc}<strong style="margin-top:24px">Related insights</strong>${related.map((p) => `<a href="${blogPath(p.slug)}">${esc(p.title)}</a>`).join("")}</aside></div></main>${footer()}<script src="/assets/site.js?v=forms-1" defer></script></body></html>`;
 }
 
 const thumbnailAlt = {
@@ -680,7 +693,7 @@ updateLlms(posts);
   for (const post of posts.filter(post => selectedSlugs.has(post.slug))) {
     const url = blogUrl(post.slug);
     const entry = sitemap.split("<url>").find(part => part.startsWith(`<loc>${url}</loc>`));
-    if (entry) sitemap = sitemap.replace(entry, entry.replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${esc(post.modifiedDate || post.reviewedDate || reviewedDate)}</lastmod>`));
+    if (entry) sitemap = sitemap.replace(entry, entry.replace(/<lastmod>[^<]*<\/lastmod>/, `<lastmod>${esc([post.date, post.reviewedDate, post.modifiedDate].filter(Boolean).sort().at(-1))}</lastmod>`));
     else sitemap = sitemap.replace("</urlset>", `<url><loc>${url}</loc><lastmod>${esc(post.modifiedDate || post.reviewedDate || post.date)}</lastmod></url>\n</urlset>`);
   }
   fs.writeFileSync(sitemapPath, sitemap);

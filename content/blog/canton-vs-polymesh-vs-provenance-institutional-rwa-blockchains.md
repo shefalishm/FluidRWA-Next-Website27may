@@ -2,142 +2,93 @@
 title: "Canton vs Polymesh vs Provenance: Institutional RWA Blockchains Compared (2026)"
 description: "Compare Canton Network, Polymesh and Provenance Blockchain for institutional tokenization, privacy, identity, compliance, settlement, financial assets and ecosystem connectivity."
 date: "2026-09-12"
-reviewedDate: "2026-09-12"
-reviewedLabel: "September 12, 2026"
+reviewedDate: "2026-12-10"
+reviewedLabel: "December 10, 2026"
 category: "Institutional Blockchain Networks"
 slug: "canton-vs-polymesh-vs-provenance-institutional-rwa-blockchains"
 image: "/assets/blog-images/canton-vs-polymesh-vs-provenance-institutional-rwa-blockchains.svg"
 imageAlt: "Canton vs Polymesh vs Provenance: Institutional RWA Blockchains Compared (2026) editorial infrastructure visual"
-answer: "Canton is a natural starting point for multi-party institutional workflows where selective disclosure, privacy and atomic interoperability between applications are central; Polymesh for regulated assets that benefit from protocol-level identity, compliance, settlement and corporate-action primitives; and Provenance for public financial-services applications using purpose-built modules for assets, attributes, permissions and lifecycle workflows. The decision should follow the required market structure and privacy model, not headline transaction throughput."
+answer: "Canton is the privacy-oriented Daml application model; Polymesh provides identity-claim-based asset controls; Provenance provides marker permissions and financial-asset modules. Compare disclosure, authority and the exact runtime version before comparing throughput."
 ctaTitle: "Turn this comparison into a qualified shortlist"
 ctaText: "Share your project requirements and FluidRWA can help identify providers that fit your operating model, controls and market."
 ctaLabel: "Explore Vendor Ecosystem"
 ctaUrl: "/web3vendorecosystem"
 ctaSecondaryLabel: "Submit Requirements"
 ctaSecondaryUrl: "/submit-requirement"
-faq1q: "Which provider is best?"
-faq1a: "Canton is a natural starting point for multi-party institutional workflows where selective disclosure, privacy and atomic interoperability between applications are central; Polymesh for regulated assets that benefit from protocol-level identity, compliance, settlement and corporate-action primitives; and Provenance for public financial-services applications using purpose-built modules for assets, attributes, permissions and lifecycle workflows. The decision should follow the required market structure and privacy model, not headline transaction throughput."
-faq2q: "Can these providers be used together?"
-faq2a: "Sometimes. They may serve different layers, but buyers should define one authoritative system, one policy owner and one incident owner for every overlapping function."
-faq3q: "What should be tested before signing?"
-faq3a: "Test the hardest production workflow, prohibited actions, dependency failure, recovery, reporting and data export using realistic scale and permissions."
-faq4q: "Is a product demo enough?"
-faq4a: "No. A production decision also requires security, legal, operational, financial and contractual evidence."
-faq5q: "How current is this comparison?"
-faq5a: "It was reviewed on September 12, 2026 using linked primary vendor materials. Verify current availability and contractual scope directly with each provider."
 socialImage: "/assets/social/blog-canton-vs-polymesh-vs-provenance-institutional-rwa-blockchains.png"
 socialTitle: "Canton Network vs Polymesh vs Provenance Blockchain"
+modifiedDate: "2026-12-10"
+reviewedBy: "FluidRWA Research Team"
+readerFirst: true
+faq1q: "Does Polymesh identity registration prove KYC?"
+faq1a: "Not by itself. Current documentation describes v8 DID registration as the onboarding gate and CDD as a legacy claim. Issuer-specific KYC still needs appropriate claims and configured compliance rules."
+faq2q: "Is Canton an EVM chain?"
+faq2a: "The architecture reviewed uses Daml applications, participant nodes and synchronizers. An existing Solidity application is not a drop-in deployment in that model."
+faq3q: "Does a restricted Provenance marker make all data private?"
+faq3a: "No. Marker transfer permissions are asset controls, not a general confidentiality guarantee for transaction data or linked documents."
+faq4q: "When was this comparison reviewed?"
+faq4a: "Reviewed on December 10, 2026 from the official sources linked in the article. This is a documentation review, not a hands-on benchmark or a guarantee of availability."
 ---
 
 ## The short answer
 
-Canton is a natural starting point for multi-party institutional workflows where selective disclosure, privacy and atomic interoperability between applications are central; Polymesh for regulated assets that benefit from protocol-level identity, compliance, settlement and corporate-action primitives; and Provenance for public financial-services applications using purpose-built modules for assets, attributes, permissions and lifecycle workflows. The decision should follow the required market structure and privacy model, not headline transaction throughput.
+Choose the architecture before the ecosystem: **Canton** for selectively disclosed multi-party Daml workflows, **Polymesh** for identity-aware native asset rules, and **Provenance** for marker-based asset permissions and financial records. None supplies a complete legal issuance or custody arrangement merely by running the chain.
 
-This is not a ranking. It is a buyer-fit comparison based on public product information. Capabilities, legal entities, integrations, coverage and commercial terms can change. Use the analysis to frame a shortlist, then verify every material requirement in a current proposal and contract.
+Reviewed December 10, 2026 from the official references below. No nodes were operated and no settlement or privacy tests were performed.
 
 ## Side-by-side comparison
 
-| Decision factor | Canton Network | Polymesh | Provenance Blockchain |
+| Decision | Canton | Polymesh | Provenance |
 |---|---|---|---|
-| Primary orientation | Privacy-preserving institutional applications and synchronized finance | Public permissioned network purpose-built for regulated assets | Public proof-of-stake network purpose-built for financial services |
-| Privacy model | Need-to-know distribution and sub-transaction privacy | Verified identities with asset-level compliance and developing confidential-asset capabilities | Protocol modules plus permissioned data and encrypted offchain object storage patterns |
-| Asset model | Application contracts composed across independently operated applications | Native protocol-level fungible and non-fungible assets | Financial asset modules, metadata, attributes and smart contracts |
-| Best fit | Institutions connecting confidential markets, collateral and settlement workflows | Security-token issuance and transfer rules anchored at network level | Lending, servicing, funds and financial products using a public financial-services chain |
-| Core diligence question | Can every participant disclose only what policy and regulation require? | Can identity and compliance rules represent every transfer and exception case? | Which data is public, permissioned or offchain, and who operates each dependency? |
-| Do not assume | Privacy removes integration, governance or regulatory work | Purpose-built primitives replace legal, custody or transfer-agent services | Existing asset activity guarantees fit for a new product or jurisdiction |
+| Control boundary | Daml contract visibility and authorization | Identity claims and asset compliance rules | Marker access grants and restricted-token controls |
+| Coordination | Participant nodes connected through synchronizers | Settlement instructions and affirmations | Module messages and application logic |
+| Version-sensitive issue | Application and synchronizer configuration | v8 DID/CDD distinction | Marker message and runtime compatibility |
+| Do not equate | Selective disclosure with public EVM execution | A DID with completed issuer KYC | Restricted transfers with private records |
 
-The most important cells should become written acceptance criteria. “Supported” may mean generally available, limited to selected configurations, delivered by a partner or dependent on a separate agreement.
+## Provider-specific findings
 
-## What to compare
+### Canton: privacy depends on the workflow's disclosure model
 
-1. **Network participation model.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
-2. **Privacy and data distribution.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
-3. **Identity and permissioning.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
-4. **Asset and compliance primitives.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
-5. **Settlement and interoperability.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
-6. **Developer environment.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
-7. **Governance and upgrades.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
-8. **Ecosystem, operations and exit.** Ask for evidence that maps to the planned production workflow rather than a general capability statement.
+Canton's [protocol description](https://www.canton.network/protocol) places contract visibility and authority in Daml and enforcement in the Canton protocol. Participant nodes hold relevant ledgers; synchronizers order and route messages and coordinate commits. The page distinguishes dedicated synchronizers from the Global Synchronizer and describes encrypted, need-to-know distribution.
 
-## Vendor-by-vendor fit
+**Practical consequence:** The buyer must model which parties see each contract and which organizations operate participants. A private synchronizer is not the same procurement decision as using the Global Synchronizer.
 
-### Canton Network
+**Limitation:** These architecture statements do not establish the confidentiality of your own application. An incorrectly authorized observer or an offchain export can disclose information despite protocol-level privacy. Existing Solidity contracts also require a different application model, not merely a new RPC endpoint.
 
-Canton documents a public layer-1 network designed for privacy-preserving transactions. Applications and validators distribute data on a need-to-know basis and can coordinate atomic multi-party workflows through the Global Synchronizer.
+### Polymesh: identity registration is not the compliance policy
 
-**Good fit:** Capital-markets, collateral, payments and trade-finance systems where counterparties require confidentiality but still need cross-application synchronization.
+The current [identity-onboarding documentation](https://developers.polymesh.network/identity/verification/) describes v8 DID registration, including self-registration and registrar-assisted registration. It distinguishes this from the legacy CDD claim model. This is a documentation-version finding; verify the deployed runtime and SDK before applying it to a particular environment.
 
-**What to verify:** Daml and Canton architecture differ from EVM systems. Validate validator operations, party identity, disclosure rules, application governance, synchronizer dependencies, wallet and custody support, interoperability, observability and disaster recovery.
+The [Compliance Manager documentation](https://developers.polymesh.network/compliance/) explains trusted claim issuers, scopes and expiry. Conditions within a rule are combined, while alternative rules can permit a transfer. It explicitly warns that an asset with no compliance requirements allows transfers by default.
 
-### Polymesh
+**Practical consequence:** Network identity does not automatically impose the issuer's accreditation or jurisdiction policy. A permissive alternative rule can also defeat the intended restriction.
 
-Polymesh is a public permissioned blockchain built for regulated assets, with verified onchain identity and protocol-level features for assets, compliance, settlement, portfolios, custody management and corporate actions.
+The [settlement documentation](https://developers.polymesh.network/docs/settlement/settlement-process/) describes counterparty affirmation and asset-specific exemptions. Do not assume every incoming transfer always requires a fresh affirmation.
 
-**Good fit:** Issuers and market participants that want security-token rules and identity-aware transfer controls embedded into the base network.
+### Provenance: inspect who can change marker controls
 
-**What to verify:** Confirm onboarding and CDD roles, jurisdictional rule mapping, confidential-asset maturity, key recovery, settlement assets, custody integration, POLYX economics, governance, node operations and portability of assets and records.
+The [marker message reference](https://developer.provenance.io/docs/sdk/marker/messages/) specifies lifecycle transitions, access changes and restricted-marker controls. Required attributes and deny-send lists can be changed by authorized transfer actors or governance under the documented conditions. Enabling or disabling forced transfer is described as a governance operation for a qualifying restricted marker.
 
-### Provenance Blockchain
+The [loan-pool example](https://developer.provenance.io/docs/learn/asset-lifecycle/lending-example/) illustrates loans represented as NFTs and pools represented by markers. It is an implementation pattern, not evidence that a new loan programme is serviced or valued automatically.
 
-Provenance is a public proof-of-stake blockchain designed for financial services. Its documentation describes modules for markers, sanctions, names, attributes, metadata and financial-asset workflows, plus smart contracts and permissioned data patterns.
+**Practical consequence:** Review marker administration, transfer authority and governance permissions as separate powers. “Restricted” does not mean the token has no privileged transfer path or that associated documents are confidential.
 
-**Good fit:** Financial institutions and fintechs building lending, servicing, funds, payments or marketplace applications that benefit from purpose-built public-chain modules.
+## Proposed architecture tests
 
-**What to verify:** Map public and private data, account attributes, contract execution, validator dependencies, HASH economics, module governance, chain upgrades, integration with legacy records and the legal role of each application operator.
+1. **Canton disclosure:** Model issuer, buyer, custodian and auditor as separate parties. Verify exactly which transaction components each receives, including application logs and exports. Repeat after adding an observer.
+2. **Polymesh eligibility:** Test expired KYC, an untrusted claim issuer, incorrect claim scope and an empty compliance configuration. Verify the intended denial and explicitly test alternative-rule bypasses.
+3. **Polymesh settlement:** Compare a normal affirmed instruction with a pre-approved receiving asset. Test rejection before execution and identify when assets become locked.
+4. **Provenance authority:** Attempt a restricted transfer without authority, change required attributes through the permitted role, and inspect the resulting events. Separately review forced-transfer governance.
+5. **Ownership continuity:** For each candidate, reconcile the application register with onchain balances after recovery and an application outage.
 
-## The deeper buyer questions
+These are proposed tests, not reported outcomes. Pin the runtime, contract packages, SDK and network in the acceptance record.
 
-### Privacy architectures are not interchangeable
+## Operational trade-offs
 
-Compare exactly who receives transaction data, who can decrypt it, what validators observe, how regulators or auditors gain access and what metadata remains public. 'Private' can describe very different guarantees.
+Canton procurement needs participant hosting, synchronizer connectivity and application disclosure ownership. Polymesh needs claim-issuer governance and rule-maintenance responsibilities, including the migration from older identity assumptions. Provenance needs a marker-permission inventory and an explicit distinction between chain state and any offchain record service.
 
-### Native compliance still needs policy owners
+The decisive question is not which network advertises the most financial activity. It is whether the chosen authority and disclosure model can represent the actual holders, intermediaries and exceptions without an undocumented manual override.
 
-A protocol can enforce a rule only after an authorized party defines identity attributes, eligibility, exemptions and emergency actions. Legal interpretation, data quality and exception governance remain offchain responsibilities.
+## Primary references
 
-### Ecosystem fit beats abstract chain performance
-
-Inventory custody, wallets, stablecoins, transfer agents, administrators, analytics, developer talent and counterparties. The fastest chain is a poor choice if the required institutions and controls cannot operate on it.
-
-## Best fit by scenario
-
-| Buyer scenario | Likely starting point | Why |
-|---|---|---|
-| Confidential repo or collateral mobility | Canton | Selective disclosure and atomic coordination across institutional applications are core requirements. |
-| Regulated security with network-enforced transfer rules | Polymesh | Identity and compliance primitives sit directly in the asset and settlement model. |
-| Loan origination and servicing ecosystem | Provenance | Purpose-built financial modules and an existing lending-oriented ecosystem may be relevant. |
-| Public DeFi distribution | Test connectivity before choosing | Institutional controls can reduce composability with public EVM liquidity and wallets. |
-| Multi-chain issuance strategy | Use a chain abstraction and record-authority plan | No network choice removes the need to reconcile ownership, compliance and corporate actions across ledgers. |
-
-These are hypotheses for building a shortlist, not universal recommendations. A bank, startup, asset manager and regulated market operator can reach different conclusions because their legal entities, users, controls and internal capabilities differ.
-
-## Proof-of-concept checklist
-
-1. Use a production-like workflow, not the vendor's easiest demo.
-2. Include realistic users, permissions, data, volume and failure conditions.
-3. Test at least one prohibited action and confirm it is blocked and logged.
-4. Reconcile identifiers, timestamps, records and financial outputs across every system boundary.
-5. Test dependency failure, retry behavior, recovery and manual fallback.
-6. Export the records and configuration needed for audit and migration.
-7. Record gaps as generally available, configurable, partner-delivered or roadmap-only.
-
-## Commercial and contract questions
-
-Request full pricing for implementation, platform access, usage, premium integrations, support, data, overages and exit assistance. Add internal engineering, security, legal, compliance, reconciliation and vendor-management cost. The lowest subscription can create the highest total cost when operations remain manual.
-
-The contract should identify the precise service and legal entity, service levels, data rights, incident notification, audit support, subcontractors, liability, change control and termination assistance. Product pages are not contractual commitments.
-
-## Final recommendation
-
-Canton is a natural starting point for multi-party institutional workflows where selective disclosure, privacy and atomic interoperability between applications are central; Polymesh for regulated assets that benefit from protocol-level identity, compliance, settlement and corporate-action primitives; and Provenance for public financial-services applications using purpose-built modules for assets, attributes, permissions and lifecycle workflows. The decision should follow the required market structure and privacy model, not headline transaction throughput.
-
-Score the providers against the exact workflow and give full credit only where the capability is documented, demonstrated and included in the proposed contract. Treat partner dependencies and roadmap promises separately. The strongest recommendation is the one that remains workable during failure, audit and eventual migration.
-
-## Primary sources reviewed
-
-- [Canton Network overview](https://docs.canton.network/overview/understand/what-is-canton)
-- [Canton Network](https://www.canton.network/)
-- [Polymesh developer overview](https://developers.polymesh.network/)
-- [Polymesh key pillars](https://polymesh.network/key-pillars-overview)
-- [Provenance Blockchain](https://provenance.io/)
-- [Provenance financial-services architecture](https://developer.provenance.io/docs/learn/purpose-built/)
+The linked Canton protocol page, Polymesh identity/compliance/settlement guides, and Provenance marker-message and loan-pool references were reviewed on December 10, 2026. They establish technical mechanisms, not regulatory approval, measured performance or production readiness for a new issuance.

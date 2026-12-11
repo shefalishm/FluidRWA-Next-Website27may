@@ -7,6 +7,7 @@ import { vendorAnswerGuidance } from "./vendorAnswerGuidance";
 import { searchTitle } from "./searchTitle";
 import { vendorSocialPreview } from "./vendorSocialPreviews";
 import { organizationId, researchTeamId } from "./brandIdentity";
+import directoryContentDates from "@/data/directory-content-dates.json";
 
 const root = process.cwd();
 const defaultSocialImage = `${siteUrl}/assets/social/fluidrwa-preview.jpg`;
@@ -411,12 +412,8 @@ export function legacyJsonLd(file: string) {
           url: `${siteUrl}/about#research-team`
         };
         entry.publisher = { "@id": organizationId };
-        entry.reviewedBy = {
-          "@type": "Organization",
-          "@id": researchTeamId,
-          name: "FluidRWA Research Team",
-          url: `${siteUrl}/about#research-team`
-        };
+        // Authorship does not establish a separate specialist review.
+        delete entry.reviewedBy;
         const sources = articleSources[file];
         if (sources?.length) {
           const existing = Array.isArray(entry.citation) ? entry.citation : [];
@@ -428,14 +425,14 @@ export function legacyJsonLd(file: string) {
   if (file === "vendor-ecosystem.html") {
     const graph = normalized.flatMap((item: { "@graph"?: unknown[] }) => item?.["@graph"] || []);
     const vendorList = graph.find((item: { "@id"?: string }) => item?.["@id"]?.endsWith("#vendors"));
-    if (vendorList) vendorList.numberOfItems = 1000;
+    if (vendorList && Array.isArray(vendorList.itemListElement)) vendorList.numberOfItems = vendorList.itemListElement.length;
   }
   if (file === "vendors/tokenization-platforms/index.html") {
     const graph = normalized.flatMap((item: { "@graph"?: unknown[] }) => item?.["@graph"] || []);
     const providerList = graph.find((item: { "@id"?: string }) => item?.["@id"]?.endsWith("#providers"));
     const items = providerList?.itemListElement;
     const collection = graph.find((item: { "@type"?: string }) => item?.["@type"] === "CollectionPage");
-    if (collection) collection.dateModified = "2026-11-08";
+    if (collection) collection.dateModified = directoryContentDates["vendors/tokenization-platforms"];
     if (Array.isArray(items)) {
       for (const entry of items) {
         const correction = tokenizationScopeCorrections[entry.item?.name];
@@ -450,6 +447,12 @@ export function legacyJsonLd(file: string) {
         items.splice(9, 0, zoniqx);
         items.forEach((item: { position?: number }, index: number) => { item.position = index + 1; });
       }
+    }
+  }
+  const contentDate = Object.entries(directoryContentDates).find(([route]) => fileForRoute(route) === file)?.[1];
+  if (contentDate) {
+    for (const block of normalized) for (const entry of block?.["@graph"] || [block]) {
+      if (entry?.["@type"] === "CollectionPage") entry.dateModified = contentDate;
     }
   }
   return ensureSecurityVendorSchema(file, normalized);

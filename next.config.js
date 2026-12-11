@@ -24,6 +24,9 @@ const nextConfig = {
   },
   async redirects() {
     return [
+      { source: "/vendors", destination: "/web3vendorecosystem", permanent: true },
+      { source: "/vendors/node-as-a-service-rpc", destination: "/vendors/node-as-a-service-rpc-providers", permanent: true },
+      { source: "/vendors/defi-trading-platforms", destination: "/vendors/defi-trading-margin-infrastructure", permanent: true },
       { source: "/vendors/cross-chain-interoperability-providers", destination: "/vendors/defi-infrastructure-providers", permanent: true },
       { source: "/vendors/cybersecurity-companies", destination: "/vendors/security-audit-companies", permanent: true },
       { source: "/vendors/mpc-wallet-providers", destination: "/vendors/crypto-custody-providers", permanent: true },
