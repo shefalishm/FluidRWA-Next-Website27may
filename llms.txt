@@ -391,6 +391,7 @@ FluidRWA exists because finding a Web3 vendor is not easy. It gives teams a simp
 - Superstate FundOS vs Securitize Fund Services vs KAIO: Tokenized Fund Operations Compared: https://www.fluidrwa.com/blog/superstate-fundos-vs-securitize-vs-kaio-tokenized-funds
 - Tokenized ETF Liquidity Explained: Trading, NAV, Redemptions and Exit Risks: https://www.fluidrwa.com/blog/tokenized-etf-liquidity-trading-nav-redemptions
 - How Much Does It Cost to Launch and Distribute a Tokenized Investment Fund?: https://www.fluidrwa.com/blog/tokenized-investment-fund-launch-distribution-cost
+- Jim Chanos on AI, Nvidia and Private Credit: What the Interview Means for Buyers: https://www.fluidrwa.com/blog/jim-chanos-ai-nvidia-private-credit-interview-analysis
 
 ## Core vendor categories
 
