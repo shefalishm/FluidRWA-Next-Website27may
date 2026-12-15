@@ -96,9 +96,46 @@ async function supplyResponse(env: WorkerEnv): Promise<Response> {
   }
 }
 
+const newsPath = "/api/top-news";
+let firstNewsAttempt = 0;
+
+async function updateHeadlines(env: WorkerEnv, context: unknown) {
+  // Call Next directly; public requests only read the last complete edition.
+  const response = await worker.fetch(new Request("https://www.fluidrwa.com" + newsPath), env, context);
+  if (!response.ok) throw new Error("News feed HTTP " + response.status);
+  const edition = await response.json() as { stories: string[][] };
+  if (edition.stories?.length !== 5) throw new Error("Incomplete news edition");
+  await env.NETWORK_DB.prepare("CREATE TABLE IF NOT EXISTS homepage_news (id INTEGER PRIMARY KEY, edition TEXT NOT NULL)").bind().run();
+  await env.NETWORK_DB.prepare("INSERT OR REPLACE INTO homepage_news (id, edition) VALUES (1, ?)")
+    .bind(JSON.stringify(edition)).run();
+  return edition;
+}
+
 export default {
   async fetch(request: Request, env: WorkerEnv, context: unknown) {
     const url = new URL(request.url);
+    if (url.pathname === newsPath && request.method === "GET") {
+      let missing = false;
+      try {
+        const { results } = await env.NETWORK_DB.prepare("SELECT edition FROM homepage_news WHERE id = ?")
+          .bind(1).all<{edition:string}>();
+        if (results.length) return new Response(results[0].edition, {headers:{
+          "Content-Type":"application/json", "Cache-Control":"public, max-age=300", "X-Robots-Tag":"noindex"
+        }});
+        missing = true;
+      } catch (error) {
+        missing = String(error).includes("no such table");
+      }
+      // Warm an empty deployment once per isolate, not on every page view.
+      if (missing && Date.now() - firstNewsAttempt > 300000) {
+        firstNewsAttempt = Date.now();
+        try {
+          const edition = await updateHeadlines(env, context);
+          return Response.json(edition);
+        } catch (error) { console.error("Initial news refresh failed", error); }
+      }
+      return Response.json({available:false}, {status:503});
+    }
     if (blockedIncidentSource(request)) {
       return Response.json({ ok: false, code: "request_rejected", message: "This request could not be accepted." }, { status: 403 });
     }
@@ -139,10 +176,15 @@ export default {
   },
 
   async scheduled(
-    _controller: unknown,
+    controller: { scheduledTime: number },
     env: WorkerEnv,
     context: { waitUntil(promise: Promise<unknown>): void }
   ) {
+    // Existing half-hour trigger, aligned to midnight and every three hours in India.
+    const india = new Date(controller.scheduledTime + 330 * 60000);
+    if (india.getUTCMinutes() === 0 && india.getUTCHours() % 3 === 0) {
+      context.waitUntil(updateHeadlines(env, context).catch(error => console.error("News refresh failed", error)));
+    }
     context.waitUntil(
       env.WORKER_SELF_REFERENCE.fetch(new Request("https://www.fluidrwa.com/api/market-signals/ingest")).then((response) => {
         if (!response.ok) throw new Error(`Market signal ingestion failed: HTTP ${response.status}`);

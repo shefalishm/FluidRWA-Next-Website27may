@@ -482,7 +482,8 @@ export async function fetchRssItems(source: RssSource) {
     const title = getTag(block, "title");
     const canonicalUrl = getLink(block);
     const summary = excerpt(getTag(block, "description") || getTag(block, "summary") || getTag(block, "content"));
-    const publishedAt = safeDate(getTag(block, "pubDate") || getTag(block, "published") || getTag(block, "updated"));
+    const date = getTag(block, "pubDate") || getTag(block, "published") || getTag(block, "updated");
+    const publishedAt = Number.isFinite(Date.parse(date)) ? safeDate(date) : "";
     const category = categorize(`${title} ${summary}`, source.defaultCategory);
     const imageUrl = getRssImage(block);
 
@@ -496,7 +497,7 @@ export async function fetchRssItems(source: RssSource) {
       publishedAt,
       imageUrl: imageUrl || undefined
     } satisfies NewsItem;
-  }).filter((item) => item.title && item.canonicalUrl);
+  }).filter((item) => item.title && item.canonicalUrl && item.publishedAt);
 }
 
 export async function fetchGreenhouseJobs(source: GreenhouseSource) {
