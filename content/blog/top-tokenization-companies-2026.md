@@ -159,9 +159,13 @@ For example:
 
 Do not choose a vendor only because it says "RWA tokenization" on its website. Ask what asset classes it has actually supported.
 
-For example, [**Tokenizer.Estate**](/fluidrwa/tokenizer-estate) is a specialist to evaluate if you own or manage a property and want to launch an offering under your own brand. It provides white-label software for offering pages, token issuance, investor onboarding and payment integrations. The company also describes coordinating with outside legal, banking and payment providers. That coordination is distinct from providing those services itself.
+**Real World Use Case**
 
-*Disclosure: Tokenizer.Estate is a paying FluidRWA partner.*
+**Real estate offerings.** [Tokenizer.Estate](/fluidrwa/tokenizer-estate) provides white-label software for offering pages, token issuance, investor onboarding and payment integrations. For a property owner, the key question is who takes responsibility for each step. Tokenizer.Estate coordinates with outside legal, banking and payment providers rather than delivering those services itself.
+
+**Germany: white-label bond subscriptions and investor portals.** A German company issuing a bond may want investors to subscribe on its own website. Karlsruhe-based [ONINO](/fluidrwa/onino) supplies the software for that process. Issuers can collect investor information, manage subscription documents and reconcile payments under their own brand, whether or not they issue tokens.
+
+ONINO describes two different launches. HWK 1365 used its own subscription portal for a tokenized bond. CanTra used the software to build a marketplace starting with fine art. For a direct bond offering, ask ONINO to demonstrate what happens when an investor signs for €10,000 but transfers only €9,000. Can the issuer hold the allocation, resolve the difference and show who approved the release? For a marketplace, repeat that test across two offerings and check that the investor records stay separate.
 
 ### 2. Compliance and Transfer Controls
 
@@ -490,7 +494,7 @@ Evaluate Centrifuge, Maple Finance, Figure and Provenance Blockchain. Focus on b
 
 ### Best for Real Estate Tokenization
 
-Evaluate [Tokenizer.Estate](/fluidrwa/tokenizer-estate) first for a branded real estate issuance and onboarding workflow, alongside DigiShares, Zoniqx and Brickken. Compare which parts each provider handles directly and which require separate partners. Real estate tokenization requires careful SPV structuring, title review, income distribution, tax handling and investor communications.
+Compare [Tokenizer.Estate](/fluidrwa/tokenizer-estate), DigiShares, Zoniqx and Brickken for branded real estate issuance and onboarding. Compare which parts each provider handles directly and which require separate partners. Real estate tokenization requires careful SPV structuring, title review, income distribution, tax handling and investor communications.
 
 ### Best for Banks and Financial Institutions
 

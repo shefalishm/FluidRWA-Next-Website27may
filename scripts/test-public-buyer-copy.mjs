@@ -31,7 +31,9 @@ for(const slug of blogs){
  const metadata=s=>s.match(/^---\n[\s\S]*?\n---/)[0];
  assert.equal(metadata(source),metadata(before),slug+' preserve metadata, evidence dates, FAQs and source references');
  const links=s=>[...s.matchAll(/\]\(([^)]+)\)/g)].map(m=>m[1]).sort();
- assert.deepEqual(links(source),links(before),slug+' preserve source and internal links');
+ const expectedLinks=links(before);
+ if(slug==='top-tokenization-companies-2026') expectedLinks.push('/fluidrwa/onino');
+ assert.deepEqual(links(source),expectedLinks.sort(),slug+' preserve source and internal links');
 }
 assert.ok(!parse(fs.readFileSync('vendors/growth-marketing/index.html','utf8')).querySelector('#vendor-directory .bc-directory-head'));
 console.log('PASS: 16 recent pages have reader-facing copy; historical snapshots preserved, including the explicitly updated custody guide.');

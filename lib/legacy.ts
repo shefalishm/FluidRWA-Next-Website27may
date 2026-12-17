@@ -142,10 +142,10 @@ const seoOverrides: Record<string, SeoOverride> = {
     openGraphType: "article"
   },
   "vendors/tokenization-platforms/index.html": {
-    title: "RWA Tokenization Platform Directory: 12 Providers | FluidRWA",
-    description: "Browse 12 issuer-side tokenization platforms and service providers. Filter by project fit, compare asset and jurisdiction requirements, and build a shortlist.",
+    title: "RWA Tokenization Platform Directory: 13 Providers | FluidRWA",
+    description: "Browse 13 issuer-side tokenization platforms and service providers. Filter by project fit, compare asset and jurisdiction requirements, and build a shortlist.",
     heading: "RWA Tokenization Platform Directory",
-    socialImageAlt: "FluidRWA tokenization directory: 12 issuer-side platforms and service providers in directory order, not a ranking."
+    socialImageAlt: "FluidRWA tokenization directory: 13 issuer-side platforms and service providers in directory order, not a ranking."
   },
   "vendors/custody-solutions/index.html": {
     title: "28 Institutional Crypto Custody Providers Compared",
@@ -258,7 +258,7 @@ function shouldShowWeb3VettedBadges(file: string) {
 }
 
 function addVettedBadgeToVendorCard(cardHtml: string) {
-  if (cardHtml.includes('id="sherlock"')) return cardHtml;
+  if (cardHtml.includes('id="sherlock"') || cardHtml.includes('id="onino"')) return cardHtml;
   if (cardHtml.includes('class="bc-vetted-badge"') || cardHtml.includes('class="vendor-vetted-badge"')) {
     return cardHtml;
   }
@@ -441,12 +441,8 @@ export function legacyJsonLd(file: string) {
         entry.item.knowsAbout = correction.tags;
         entry.item.additionalType = correction.role;
       }
-      const zoniqxIndex = items.findIndex((item: { item?: { name?: string } }) => item?.item?.name === "Zoniqx");
-      if (zoniqxIndex >= 0 && items.length >= 10) {
-        const [zoniqx] = items.splice(zoniqxIndex, 1);
-        items.splice(9, 0, zoniqx);
-        items.forEach((item: { position?: number }, index: number) => { item.position = index + 1; });
-      }
+      items.sort((a, b) => vendorNameOrder.compare(a.item?.name ?? "", b.item?.name ?? ""));
+      items.forEach((item: { position?: number }, index: number) => { item.position = index + 1; });
     }
   }
   const contentDate = Object.entries(directoryContentDates).find(([route]) => fileForRoute(route) === file)?.[1];
@@ -604,9 +600,9 @@ export function legacyMainHtml(file: string) {
     renderedHtml = renderedHtml.replace(/(<h1>[^<]+<\/h1>)<p>[^<]+<\/p>/, '$1<p>Start with the job: accept stablecoins, pay recipients, issue a token or manage treasury. Shortlist providers that support your corridor, then confirm who holds funds, who converts them and when the recipient can use the proceeds.</p>');
   }
   if (file === "vendors/tokenization-platforms/index.html") {
-    renderedHtml = moveZoniqxToTenth(renderedHtml)
+    renderedHtml = sortTokenizationCards(renderedHtml)
       .replace(/(<h1[^>]*>)[\s\S]*?(<\/h1>)/, `$1${seoOverrides[file].heading}$2`)
-      .replace(/(<h1[^>]*>[\s\S]*?<\/h1>)\s*<p>[\s\S]*?<\/p>/, '$1<p>Browse 12 issuer-side tokenization platforms and service providers for funds, securities and real-world assets. Separate configurable issuance software from custom implementation services, then confirm asset eligibility, investor restrictions and the entities responsible for each jurisdiction.</p>')
+      .replace(/(<h1[^>]*>[\s\S]*?<\/h1>)\s*<p>[\s\S]*?<\/p>/, '$1<p>Browse 13 issuer-side tokenization platforms and service providers for funds, securities and real-world assets. Separate configurable issuance software from custom implementation services, then confirm asset eligibility, investor restrictions and the entities responsible for each jurisdiction.</p>')
       .replace('<strong>Full</strong><span>asset lifecycle support</span>', '<strong>Issuer-side</strong><span>software and services</span>')
       .replace('<strong>Multi-chain</strong><span>coverage</span>', '<strong>Project fit</strong><span>confirm network support</span>')
       .replace('This page is now limited to issuer-side platforms whose core product helps teams tokenize, manage and service assets.', 'Issuer software, white-label platforms and implementation services have different delivery models. HQ is not service availability or licensing. Asset and chain labels are discovery aids, not confirmation that your offering or investors are eligible.')
@@ -676,14 +672,15 @@ function normalizeVendorCategoryCounts(html: string) {
   });
 }
 
-function moveZoniqxToTenth(html: string) {
+const vendorNameOrder = new Intl.Collator("en", { sensitivity: "base" });
+
+function sortTokenizationCards(html: string) {
   const gridPattern = /(<div class="bc-company-grid"[^>]*>)([\s\S]*?)(<\/div>\s*<\/div>\s*<\/section>)/;
   return html.replace(gridPattern, (_match, open: string, content: string, close: string) => {
     const cards = content.match(/<article class="bc-company-card[\s\S]*?<\/article>/g) || [];
-    const zoniqxIndex = cards.findIndex((card) => card.includes('id="zoniqx"'));
-    if (zoniqxIndex < 0 || cards.length < 10) return `${open}${content}${close}`;
-    const [zoniqx] = cards.splice(zoniqxIndex, 1);
-    cards.splice(9, 0, zoniqx);
+    if (!cards.length) return _match;
+    const name = (card: string) => card.match(/<h3[^>]*>([^<]+)<\/h3>/)?.[1] ?? "";
+    cards.sort((a: string, b: string) => vendorNameOrder.compare(name(a), name(b)));
     return `${open}${cards.map((card, index) => card.replace(/<p class="bc-company-index">\d{2} \/ /, `<p class="bc-company-index">${String(index + 1).padStart(2, "0")} / `)).join("")}${close}`;
   });
 }

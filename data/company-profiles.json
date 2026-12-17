@@ -1,4 +1,15 @@
 {
+  "onino": {
+    "name": "ONINO",
+    "slug": "onino",
+    "sourceUrl": "https://onino.io/",
+    "officialTitle": "ONINO",
+    "siteName": "ONINO",
+    "officialDescription": "White-label financing software for investor onboarding, subscriptions and optional token issuance.",
+    "logoSource": "https://framerusercontent.com/images/EgRGizgFhL3cakQPSHM9PGSZrM.png",
+    "logoPath": "/assets/company-logos/onino.png",
+    "researchedAt": "2026-12-16"
+  },
   "tokenizer-estate": {
     "name": "Tokenizer.Estate",
     "slug": "tokenizer-estate",

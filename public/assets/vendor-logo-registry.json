@@ -1,4 +1,10 @@
 {
+  "onino": {
+    "name": "ONINO",
+    "logo": "/assets/company-logos/onino.png",
+    "domain": "onino.io",
+    "source": "official"
+  },
   "tokenizer-estate": {
     "name": "Tokenizer.Estate",
     "logo": "/assets/vendor-logos/tokenizer-estate.png",
