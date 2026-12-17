@@ -150,7 +150,10 @@ function inlineMarkdown(text) {
   return esc(text)
     .replace(/\*\*([^*]+)\*\*/g, "<strong>$1</strong>")
     .replace(/`([^`]+)`/g, "<code>$1</code>")
-    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '<a href="$2">$1</a>');
+    .replace(/\[([^\]]+)\]\(([^)]+)\)/g, (_, label, href) => {
+      const rel = href === "https://onino.io/product/whitelabel" ? ' rel="sponsored noopener"' : "";
+      return `<a href="${href}"${rel}>${label}</a>`;
+    });
 }
 
 function markdownTableCells(line) {
