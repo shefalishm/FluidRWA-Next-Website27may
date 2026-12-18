@@ -65,7 +65,7 @@ The desk still needs to know how much margin the proposed positions consume. In 
 
 That order of events matters for a hedger. The first thing the desk loses could be part of its hedge, even while the fund shares are still in the account. Ask for the remaining market exposure after the largest margin-consuming position closes. Portfolio margin has its own liquidation procedure, so use the relevant account rules.
 
-**Source:** Deribit Support, *Cross collateral specifications* (article 25944777203869, wallet note and currency table) and *Liquidations* (article 25944769313309, “Liquidations X:SM (cross collateral standard margin)” and “Cross collateral liquidation rebalancing”).
+**Source:** Deribit Support, “Cross collateral specifications” (article 25944777203869, wallet note and currency table) and “Liquidations” (article 25944769313309, “Liquidations X:SM (cross collateral standard margin)” and “Cross collateral liquidation rebalancing”).
 
 ## Aave Horizon: Borrowing Against Fund Shares
 
@@ -81,7 +81,7 @@ Three figures answer different questions:
 
 Aave expresses the distance to liquidation through a health factor. For one collateral asset, multiply its marked value by the liquidation threshold and divide by the current value of the debt. Below 1, the position is eligible for liquidation. With multiple assets, use the applicable weighted threshold. Do not import a standard Aave market's liquidation size or bonus into Horizon without checking its configuration.
 
-**Sources:** Aave, *Aave Horizon Launches* (aave.com, blog, horizon-launch); Aave Docs, *Aave Horizon RWA Market* (docs, aave-v3, horizon, “Supplying RWA Collateral” and “Borrowing Stablecoins”); Aave Help, *Health Factor & Liquidations* (help, borrowing, liquidations).
+**Sources:** Aave, “Aave Horizon Launches” (aave.com, blog, horizon-launch); Aave Docs, “Aave Horizon RWA Market” (docs, aave-v3, horizon, “Supplying RWA Collateral” and “Borrowing Stablecoins”); Aave Help, “Health Factor & Liquidations” (help, borrowing, liquidations).
 
 ## Worked Example: The Fund Value Never Falls
 
@@ -115,7 +115,7 @@ A liquidation has two sides. The borrower can lose shares as soon as an eligible
 
 **Finally, follow the payment.** Superstate identifies USTB as ownership in the Invesco Short Duration US Government Securities Fund. Its product page describes market-day liquidity in USD or USDC as well as a single-transaction Ethereum mint and redemption feature. For a weekend exit, establish how much the onchain route can pay at that moment and what happens to any excess. Real-time pricing alone does not answer either question.
 
-**Sources:** Aave Docs, *Aave Horizon RWA Market* (docs, aave-v3, horizon, “RWA Price Oracle Safeguards”); Superstate, *Invesco Short Duration US Government Securities Fund* (superstate.com, assets, ustb, “Continuous NAV/S” and “Protocol mint and redeem”).
+**Sources:** Aave Docs, “Aave Horizon RWA Market” (docs, aave-v3, horizon, “RWA Price Oracle Safeguards”); Superstate, “Invesco Short Duration US Government Securities Fund” (superstate.com, assets, ustb, “Continuous NAV/S” and “Protocol mint and redeem”).
 
 Consider a Friday afternoon when a desk needs USDC to reduce debt. Its only unpledged reserve is another holding in the same fund. If immediate redemption capacity runs out, both the collateral and the emergency reserve depend on the same delayed exit. For the repayment plan, count only the amount that can reach the repayment wallet before the deadline. Track the rest separately as a later recovery. The [fund redemption guide](/blog/tokenized-fund-redemptions-cutoffs-queues-cash) covers cutoffs, queues and when proceeds become usable.
 

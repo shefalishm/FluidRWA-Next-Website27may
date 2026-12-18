@@ -74,7 +74,7 @@ For a stock-linked product, use the [contract and investor rights checklist](/bl
 
 Ask whose name appears on the official record. If it's yours, request a dated statement and the procedure for giving instructions outside the platform. If it's a nominee's, the issuer might confirm the nominee's entire holding without knowing your share of it.
 
-One real example shows why it pays to read the recordkeeping section. Franklin Templeton Trust's *Franklin OnChain U.S. Government Money Fund™ Summary Prospectus*, January 3, 2025, describes a system combining traditional book entries and public blockchains. The fund's transfer agent controls the records in that system. Seeing a transaction on a public network tells you only part of how that fund records ownership.
+One real example shows why it pays to read the recordkeeping section. Franklin Templeton Trust's “Franklin OnChain U.S. Government Money Fund™ Summary Prospectus”, January 3, 2025, describes a system combining traditional book entries and public blockchains. The fund's transfer agent controls the records in that system. Seeing a transaction on a public network tells you only part of how that fund records ownership.
 
 Source: Franklin Templeton Trust, SEC EDGAR, Form 497K, accession 0001741773-25-000032, document c497k.htm, page 4, "Use of Blockchain." This dated example describes recordkeeping, not a bankruptcy or a promise of uninterrupted service.
 

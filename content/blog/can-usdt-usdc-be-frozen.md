@@ -48,13 +48,13 @@ An address-level restriction can affect the entire balance of that token at the 
 
 **USDT.** In December 2023, Tether announced a voluntary policy covering wallet addresses on the US Office of Foreign Assets Control's Specially Designated Nationals list. Its announcement covered existing addresses as well as new additions. In Tether's published Ethereum code, the ordinary transfer function checks whether the sender is blacklisted. A holder can retain the keys and still fail that check.
 
-Source: Tether, *Tether Introduces New Policy to Strengthen Ecosystem Security*, December 9, 2023, Tether.io, News. Contract reference: GitHub, `tethercoin/USDT`, `TetherToken.sol`, contracts `BlackList` and `TetherToken`, function `transfer`.
+Source: Tether, “Tether Introduces New Policy to Strengthen Ecosystem Security”, December 9, 2023, Tether.io, News. Contract reference: GitHub, `tethercoin/USDT`, `TetherToken.sol`, contracts `BlackList` and `TetherToken`, function `transfer`.
 
 **USDC.** Circle reserves the right to block onchain transfers both to and from an address under its blocklisting policy. Its terms also describe restrictions associated with suspected illegal activity or violations of the terms. Circle distinguishes these powers from freezing USDC in addresses it holds in custody.
 
 The terms cited here apply to holders outside the European Economic Area. They also require a Circle Mint account in good standing for direct redemption with Circle. A retail holder cannot assume that sending a redemption request will turn restricted USDC into a bank deposit. For EEA holders, Circle directs readers to its USDC white paper.
 
-Source: Circle, *USDC Terms*, Circle Legal, opening geographic notice, search for “User Type B”, “Blocked Addresses & Forfeited Funds” and “Blocklisting”.
+Source: Circle, “USDC Terms”, Circle Legal, opening geographic notice, search for “User Type B”, “Blocked Addresses & Forfeited Funds” and “Blocklisting”.
 
 A USDC block does not itself change your ETH balance or give Circle your wallet keys. A custodian could separately restrict access to every asset in your account. A legal prohibition could also cover property beyond the token that first alerted you to the problem.
 
