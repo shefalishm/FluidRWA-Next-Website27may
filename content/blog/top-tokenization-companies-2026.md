@@ -476,6 +476,18 @@ Midas offers tokenized investment products and is relevant for buyers evaluating
 
 **Watchouts:** it is more of a product provider than a complete enterprise tokenization platform.
 
+### 26. ONINO
+
+ONINO is a Karlsruhe-based white-label technology provider for branded investment portals and conventional or tokenized securities offerings. Its published customer examples include HWK 1365's bond subscription portal and CanTra's marketplace.
+
+**Best for:** European issuers and investment platforms that need branded offering pages, digital subscriptions, investor onboarding and operational records.
+
+**Strengths:** configurable issuer and investor workflows, subscription document handling and payment reconciliation; named implementations cover bonds and alternative assets.
+
+**Watchouts:** confirm the division of responsibilities between the software provider, issuer and appointed service partners. Check offering-specific eligibility rules, custody, payment settlement, integrations and security evidence before launch.
+
+**Useful next step:** explore the [ONINO company profile](/fluidrwa/onino) and its [white-label platform](https://onino.io/product/whitelabel). Ask for a recorded walkthrough of subscription, payment reconciliation and investor record updates.
+
 ## Best Tokenization Companies by Use Case
 
 These are starting points by role, not scored winners or findings from comparative provider tests.
@@ -503,6 +515,14 @@ Evaluate Taurus, Fireblocks, Tokeny, Securitize, R3, Canton Network, Ripple and 
 ### Best for Smaller Issuers
 
 Evaluate Brickken, DigiShares and accessible tokenization platforms first, then add legal, KYC, custody and payment providers as needed. Smaller issuers should avoid overbuying enterprise infrastructure before validating investor demand and compliance requirements.
+
+### Best for White-Label Issuance
+
+Evaluate ONINO, DigiShares, Brickken and Polymath when the issuer wants its own branded investor portal. Compare subscription journeys, investor eligibility controls, document generation, payment reconciliation and data exports. For conventional or tokenized bond subscriptions, ONINO's HWK 1365 example is a useful starting point for evaluating the workflow.
+
+### Best for European Issuers
+
+Evaluate ONINO for branded issuer portals, Tokeny for modular digital securities infrastructure and DigiShares for property-related investor administration. Establish the legal issuer, investment eligibility, settlement arrangements and the parties responsible for regulated activities in each target market. A European headquarters does not establish authorization to serve every European jurisdiction.
 
 ## Buyer Checklist Before Contacting Vendors
 
