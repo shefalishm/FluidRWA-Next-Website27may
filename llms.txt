@@ -398,6 +398,11 @@ FluidRWA exists because finding a Web3 vendor is not easy. It gives teams a simp
 - Spellbook vs Luminance vs Ironclad: AI Contract Review and Legal Automation: https://www.fluidrwa.com/blog/spellbook-vs-luminance-vs-ironclad
 - What Happens If a Tokenization Platform Goes Bankrupt? Who Protects Investors?: https://www.fluidrwa.com/blog/tokenization-platform-bankruptcy-investor-rights
 - Can Tokenized Treasuries Be Used as Collateral? Platforms, Haircuts and Liquidation Risks: https://www.fluidrwa.com/blog/tokenized-treasuries-collateral-haircuts-liquidation
+- DeepL vs Phrase vs Lokalise: AI Translation and Localization for Global Teams: https://www.fluidrwa.com/blog/deepl-vs-phrase-vs-lokalise-ai-localization
+- Lakera vs Prompt Security vs HiddenLayer: Enterprise AI Security: https://www.fluidrwa.com/blog/lakera-vs-prompt-security-vs-hiddenlayer
+- What Happens If You Lose the Wallet Holding Tokenized Securities? Investor Recovery and Reissuance: https://www.fluidrwa.com/blog/lost-wallet-tokenized-securities-recovery
+- SEON vs Sift vs Forter: Digital Payment Fraud Prevention for Merchants: https://www.fluidrwa.com/blog/seon-vs-sift-vs-forter-payment-fraud
+- What Happens When a Tokenized Bond Matures? Coupons, Redemption and Settlement: https://www.fluidrwa.com/blog/tokenized-bond-maturity-coupon-redemption
 
 ## Core vendor categories
 
