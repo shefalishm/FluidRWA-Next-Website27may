@@ -1,0 +1,198 @@
+{
+  "checked": "2026-12-21",
+  "previousCount": 2330,
+  "newIssuerListings": 26,
+  "newFunds": 2,
+  "claims": [
+    {
+      "assetId": "usdc",
+      "metric": "Reported circulation",
+      "currency": "USD",
+      "value": 68000000000,
+      "reportedAsOf": "2026-12-17",
+      "checked": "2026-12-21",
+      "source": "https://www.circle.com/usdc"
+    },
+    {
+      "assetId": "wtgxx",
+      "metric": "Reported assets under management",
+      "currency": "USD",
+      "value": 708861060,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-wtsyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1058310,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-flttx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1895110,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-wtpix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1593770,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-wttsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1243450,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-wtstx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 909480,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-wtlgx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 746770,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-tipsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 917100,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-spxux",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 18332740,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-techx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 6502510,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-wtsix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1294230,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-eqtyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1278660,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-lngvx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 560340,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-modrx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 513430,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "wisdomtree-crdyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 539960,
+      "reportedAsOf": "2026-12-18",
+      "checked": "2026-12-21",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds"
+    },
+    {
+      "assetId": "ustb",
+      "reportedAsOf": "2026-12-17",
+      "value": 761245216,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/ustb"
+    },
+    {
+      "assetId": "uscc",
+      "reportedAsOf": "2026-12-17",
+      "value": 76240386,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/uscc"
+    },
+    {
+      "assetId": "aprime",
+      "reportedAsOf": "2026-12-17",
+      "value": 110438149,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/aprime"
+    },
+    {
+      "assetId": "iroxx",
+      "reportedAsOf": "2026-12-17",
+      "value": 4885486,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/iroxx"
+    }
+  ],
+  "sourceCaptureHashes": [
+    {
+      "source": "https://api.xstocks.fi/api/v2/public/assets",
+      "sha256": "e040280f76f4e47da744953dafedde82fbfb07aa34e24edc1003cb8861573deb"
+    },
+    {
+      "source": "https://api.robinhood.com/rhj/assets",
+      "sha256": "59c2bbbc4f16c548402ca2c0cdd6620174cf6292638e8fe06a8be5be83ef2891"
+    }
+  ],
+  "xstocksPages": 16,
+  "sourceProducts": 1554,
+  "robinhoodProducts": 216,
+  "unresolved": [
+    "FOBXX issuer still shows October 31 net assets; replacement source only.",
+    "VBDC and CUSHY: no newer verified dated headline AUM; preserve history.",
+    "No token prices, network allocation, regulation or live-trading claims refreshed."
+  ]
+}

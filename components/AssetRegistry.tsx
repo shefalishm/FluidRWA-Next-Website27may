@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { ArrowDownToLine, ArrowUpRight } from "lucide-react";
-import { assetRegistry, dated, decemberAdditions, infrastructureRelationships, issuerListingChecks, issuerListSelections, money, registryUpdated, registryValueStatus, type RegistryAsset } from "@/lib/network-intelligence";
+import { assetRegistry, dated, decemberAdditions, december21Additions, infrastructureRelationships, issuerListingChecks, issuerListSelections, money, registryUpdated, registryValueStatus, type RegistryAsset } from "@/lib/network-intelligence";
 import styles from "./IntelligenceExplorer.module.css";
 
 const classes = [...new Set(assetRegistry.map(asset => asset.assetClass))];
@@ -32,7 +32,7 @@ export function RegistryCoverage({ now }: { now: number }) {
     <div className={styles.sectionHead}><div><h2>Network coverage</h2><p>Research profiles and dated issuer-list records, counted separately.</p></div><a href="/network-explorer/registry">Open asset registry <ArrowUpRight size={15} /></a></div>
     <div className={styles.coverageStats}>
       <div><strong>{assetRegistry.length}</strong><span>Identified assets</span></div>
-      <div><strong>{decemberAdditions.assets.length}</strong><span>Added 7 Dec 2026</span></div>
+      <div><strong>{december21Additions.assets.length + 2}</strong><span>Added 21 Dec 2026</span></div>
       <div><strong>{issuerListingChecks.records.length}</strong><span>Issuer listings checked 7 Dec</span></div>
       <div><strong>{assetRegistry.filter(asset => asset.cohort === "Research profile").length}</strong><span>Research profiles</span></div>
       <div><strong>{assetRegistry.filter(asset => asset.cohort === "Ondo issuer list").length}</strong><span>Ondo issuer list</span></div>

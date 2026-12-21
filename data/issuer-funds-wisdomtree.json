@@ -1,68 +1,68 @@
 {
   "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
-  "sourceReviewed": "2026-12-07",
-  "selection": "Fourteen WisdomTree Digital Funds in the issuer AUM table dated 4 December 2026, reviewed 7 December 2026. WTGXX has its own profile. The earlier issuer FAQ classification of blockchain as a secondary ownership record is retained; no contract, investor eligibility or trading availability is inferred.",
+  "sourceReviewed": "2026-12-21",
+  "selection": "Fourteen WisdomTree Digital Funds, distinct from WTGXX, issuer fund-level AUM dated 18 December 2026; no token supply or individual eligibility inference.",
   "assets": [
     {
       "symbol": "WTSYX",
-      "reportedValueUsd": 1056610
+      "reportedValueUsd": 1058310
     },
     {
       "symbol": "FLTTX",
-      "reportedValueUsd": 1891930
+      "reportedValueUsd": 1895110
     },
     {
       "symbol": "WTPIX",
-      "reportedValueUsd": 1596420
+      "reportedValueUsd": 1593770
     },
     {
       "symbol": "WTTSX",
-      "reportedValueUsd": 1239670
+      "reportedValueUsd": 1243450
     },
     {
       "symbol": "WTSTX",
-      "reportedValueUsd": 915320
+      "reportedValueUsd": 909480
     },
     {
       "symbol": "WTLGX",
-      "reportedValueUsd": 745130
+      "reportedValueUsd": 746770
     },
     {
       "symbol": "TIPSX",
-      "reportedValueUsd": 912860
+      "reportedValueUsd": 917100
     },
     {
       "symbol": "SPXUX",
-      "reportedValueUsd": 18168940
+      "reportedValueUsd": 18332740
     },
     {
       "symbol": "TECHX",
-      "reportedValueUsd": 6306360
+      "reportedValueUsd": 6502510
     },
     {
       "symbol": "WTSIX",
-      "reportedValueUsd": 1293070
+      "reportedValueUsd": 1294230
     },
     {
       "symbol": "EQTYX",
-      "reportedValueUsd": 1192270
+      "reportedValueUsd": 1278660
     },
     {
       "symbol": "LNGVX",
-      "reportedValueUsd": 566640
+      "reportedValueUsd": 560340
     },
     {
       "symbol": "MODRX",
-      "reportedValueUsd": 517800
+      "reportedValueUsd": 513430
     },
     {
       "symbol": "CRDYX",
-      "reportedValueUsd": 550120
+      "reportedValueUsd": 539960
     }
   ],
   "rosterSource": "https://www.wisdomtreeprime.com/faq/",
   "sourceLabel": "WisdomTree Onchain fund table",
-  "reportedAsOf": "2026-12-04",
+  "reportedAsOf": "2026-12-18",
   "reportedMetric": "Reported fund assets under management",
   "valueMethod": "AUM shown in USD thousands, multiplied by 1,000. Fund-level values, not circulating token value, network allocations or a market total."
 }

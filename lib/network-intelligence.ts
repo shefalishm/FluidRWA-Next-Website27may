@@ -13,15 +13,16 @@ import wisdomtreeFunds from "@/data/issuer-funds-wisdomtree.json";
 import infrastructureRelationships from "@/data/asset-infrastructure-relationships.json";
 import fundDisclosureHistory from "@/data/fund-disclosure-history.json";
 import decemberAdditions from "@/data/issuer-additions-december7.json";
+import december21Additions from "@/data/issuer-additions-december21.json";
 import issuerListingChecks from "@/data/issuer-listing-checks-december7.json";
 
 export { snapshot, ramp, fundDisclosureHistory };
 export { infrastructureRelationships };
-export { decemberAdditions, issuerListingChecks };
+export { decemberAdditions, december21Additions, issuerListingChecks };
 const listingCheckById = new Map(issuerListingChecks.records.map(row => [row.assetId, row]));
 export const rampReviewed = ramp.rows.map(row => row.checked).sort().at(-1) || ramp.checked;
 export const regulatoryReviewed = snapshot.regulations.map(row => row.sourceChecked).sort().at(-1) || snapshot.reviewed;
-export const issuerListSelections = [ondoTokenList.selection, issuerAdditions.selection, october30.selection, dinari.selection, xstocksTokenList.selection, robinhoodAssets.selection, wisdomtreeFunds.selection, november4.selection, novemberExpansion.selection, decemberAdditions.selection];
+export const issuerListSelections = [ondoTokenList.selection, issuerAdditions.selection, october30.selection, dinari.selection, xstocksTokenList.selection, robinhoodAssets.selection, wisdomtreeFunds.selection, november4.selection, novemberExpansion.selection, decemberAdditions.selection, december21Additions.selection];
 export const explorerViews = ["fund-comparison", "supply", "assets", "registry", "networks", "vendors", "jurisdictions", "research", "methodology"] as const;
 export type ExplorerView = "overview" | typeof explorerViews[number];
 export type Asset = typeof snapshot.assets[number];
@@ -44,6 +45,7 @@ export const assetRegistry = [
   ...november4.assets,
   ...novemberExpansion.assets,
   ...decemberAdditions.assets,
+  ...december21Additions.assets,
   ...xstocksTokenList.assets,
   ...robinhoodAssets.assets,
   ...wisdomtreeFunds.assets.map(({ symbol, reportedValueUsd }) => ({

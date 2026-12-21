@@ -14,6 +14,7 @@ const wisdomtreeList = JSON.parse(fs.readFileSync('data/issuer-funds-wisdomtree.
 const roles = JSON.parse(fs.readFileSync('data/asset-infrastructure-relationships.json', 'utf8'));
 const fundHistory = JSON.parse(fs.readFileSync('data/fund-disclosure-history.json', 'utf8'));
 const decemberAdditions = JSON.parse(fs.readFileSync('data/issuer-additions-december7.json', 'utf8'));
+const december21Additions = JSON.parse(fs.readFileSync('data/issuer-additions-december21.json', 'utf8'));
 const issuerListingChecks = JSON.parse(fs.readFileSync('data/issuer-listing-checks-december7.json', 'utf8'));
 const errors = [];
 // Editorial review dates use the research team's calendar, not the worker's UTC day.
@@ -125,13 +126,25 @@ for (const row of decemberAdditions.assets) {
     decemberKeys.add(key);
   }
 }
+for (const row of december21Additions.assets) {
+  if (ids.has(row.id) || !row.name || !https(row.source) || row.sourceReviewed !== '2026-12-21' ||
+      !/^0x[a-f0-9]{40}$/i.test(row.contractAddress) ||
+      [row.reportedValueUsd,row.reportedMetric,row.reportedAsOf,row.sourcePublished].some(v => v !== null) ||
+      !((row.issuer === 'Backed Assets (JE) Limited' && row.chainId === 1 && row.source.startsWith('https://api.xstocks.fi/api/v2/public/assets?page=')) ||
+        (row.issuer === 'Robinhood Assets (Jersey) Limited' && row.chainId === 4663 && row.source === 'https://api.robinhood.com/rhj/assets'))) errors.push(`Invalid 21 December listing: ${row.id}`);
+  ids.add(row.id);
+  for (const key of [row.contractAddress?.toLowerCase(), row.issuerProductId, row.productIsin].filter(Boolean)) {
+    if (decemberKeys.has(key)) errors.push(`Duplicate 21 December identity/deployment: ${row.id}`);
+    decemberKeys.add(key);
+  }
+}
 const checkedIds = new Set();
 for (const check of issuerListingChecks.records) {
   if (!ids.has(check.assetId) || checkedIds.has(check.assetId) || check.checked !== '2026-12-07' || !https(check.source) ||
       !['Issuer listing matched', 'Deployment differs', 'Not found in latest listing'].includes(check.status)) errors.push(`Invalid listing check: ${check.assetId}`);
   checkedIds.add(check.assetId);
 }
-const expectedRegistry = [...rows, ...november4.assets, ...novemberExpansion.assets, ...decemberAdditions.assets].map(row => row.id).sort();
+const expectedRegistry = [...rows, ...november4.assets, ...novemberExpansion.assets, ...decemberAdditions.assets, ...december21Additions.assets].map(row => row.id).sort();
 const registryPath = 'assets/datasets/network-asset-registry.json';
 const download = fs.readFileSync(`public/${registryPath}`, 'utf8');
 if (download !== fs.readFileSync(registryPath, 'utf8') ||

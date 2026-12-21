@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-21",
   "metric": "Reported fund assets under management",
   "currency": "USD",
   "scope": "Selected issuer-reported fund AUM, including book-entry shares. Not circulating token value, investment performance, net flows or a market total. No missing dates are filled.",
@@ -136,6 +136,34 @@
       "value": 27885595,
       "checked": "2026-12-07",
       "source": "https://superstate.com/assets/cushy"
+    },
+    {
+      "assetId": "ustb",
+      "reportedAsOf": "2026-12-17",
+      "value": 761245216,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/ustb"
+    },
+    {
+      "assetId": "uscc",
+      "reportedAsOf": "2026-12-17",
+      "value": 76240386,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/uscc"
+    },
+    {
+      "assetId": "aprime",
+      "reportedAsOf": "2026-12-17",
+      "value": 110438149,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/aprime"
+    },
+    {
+      "assetId": "iroxx",
+      "reportedAsOf": "2026-12-17",
+      "value": 4885486,
+      "checked": "2026-12-21",
+      "source": "https://superstate.com/assets/iroxx"
     }
   ]
 }

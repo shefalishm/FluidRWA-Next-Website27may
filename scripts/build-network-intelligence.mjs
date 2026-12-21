@@ -16,6 +16,7 @@ const wisdomtreeFunds = JSON.parse(fs.readFileSync('data/issuer-funds-wisdomtree
 const relationships = JSON.parse(fs.readFileSync('data/asset-infrastructure-relationships.json', 'utf8'));
 const fundHistory = JSON.parse(fs.readFileSync('data/fund-disclosure-history.json', 'utf8'));
 const decemberAdditions = JSON.parse(fs.readFileSync('data/issuer-additions-december7.json', 'utf8'));
+const december21Additions = JSON.parse(fs.readFileSync('data/issuer-additions-december21.json', 'utf8'));
 const issuerListingChecks = JSON.parse(fs.readFileSync('data/issuer-listing-checks-december7.json', 'utf8'));
 const listingCheckById = new Map(issuerListingChecks.records.map(row => [row.assetId, row]));
 const registry = [
@@ -36,6 +37,7 @@ const registry = [
   ...november4.assets,
   ...novemberExpansion.assets,
   ...decemberAdditions.assets,
+  ...december21Additions.assets,
   ...xstocksTokenList.assets,
   ...robinhoodAssets.assets,
   ...wisdomtreeFunds.assets.map(({ symbol, reportedValueUsd }) => ({
@@ -76,7 +78,7 @@ for (const root of ['assets','public/assets']) {
   const historyRows = fundHistory.observations.map(row => ({...row, metric:fundHistory.metric, currency:fundHistory.currency, scope:fundHistory.scope}));
   const historyKeys = Object.keys(historyRows[0]);
   fs.writeFileSync(`${root}/datasets/network-fund-disclosure-history.csv`,[historyKeys.map(cell).join(','),...historyRows.map(row => historyKeys.map(key => cell(row[key])).join(','))].join('\r\n'));
-  fs.writeFileSync(`${root}/datasets/network-asset-registry.json`,JSON.stringify({version:registryUpdated,reviewed:registryUpdated,scope:`${registry.length} identification records from research profiles and issuer or platform lists, including securities, property references and funds. These are not a complete market census, live-trading audit or comparable global market total.`,issuerListSelections:[ondoTokenList.selection,issuerAdditions.selection,october30.selection,dinari.selection,xstocksTokenList.selection,robinhoodAssets.selection,wisdomtreeFunds.selection,november4.selection,novemberExpansion.selection,decemberAdditions.selection],assets:registry,relationships},null,2));
+  fs.writeFileSync(`${root}/datasets/network-asset-registry.json`,JSON.stringify({version:registryUpdated,reviewed:registryUpdated,scope:`${registry.length} identification records from research profiles and issuer or platform lists, including securities, property references and funds. These are not a complete market census, live-trading audit or comparable global market total.`,issuerListSelections:[ondoTokenList.selection,issuerAdditions.selection,october30.selection,dinari.selection,xstocksTokenList.selection,robinhoodAssets.selection,wisdomtreeFunds.selection,november4.selection,novemberExpansion.selection,decemberAdditions.selection,december21Additions.selection],assets:registry,relationships},null,2));
   fs.writeFileSync(`${root}/datasets/network-infrastructure-relationships.json`,JSON.stringify({version:relationshipsUpdated,reviewed:relationshipsUpdated,scope:'Named service relationships in reviewed primary material; not a complete market census or endorsement.',relationships},null,2));
   fs.writeFileSync(`${root}/datasets/network-infrastructure-relationships.csv`,[Object.keys(relationships[0]).map(cell).join(','),...relationships.map(row => Object.keys(relationships[0]).map(key => cell(row[key])).join(','))].join('\r\n'));
   if (!process.argv.includes('--registry-only')) {
