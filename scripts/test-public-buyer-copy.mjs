@@ -29,10 +29,14 @@ for(const slug of blogs){
   continue;
  }
  const metadata=s=>s.match(/^---\n[\s\S]*?\n---/)[0];
- assert.equal(metadata(source),metadata(before),slug+' preserve metadata, evidence dates, FAQs and source references');
+ const editorialFields=/^(?:title|seoTitle|description|modifiedDate|editorialUpdatedLabel):.*\n/gm;
+ if(slug==='top-tokenization-companies-2026') {
+  assert.equal(metadata(source).replace(editorialFields,''),metadata(before).replace(editorialFields,''),slug+' preserve historical evidence dates and FAQs');
+  assert.match(source,/^modifiedDate: "2026-12-22"$/m);
+ } else assert.equal(metadata(source),metadata(before),slug+' preserve metadata, evidence dates, FAQs and source references');
  const links=s=>[...s.matchAll(/\]\(([^)]+)\)/g)].map(m=>m[1]).sort();
  const expectedLinks=links(before);
- if(slug==='top-tokenization-companies-2026') expectedLinks.push('/fluidrwa/onino','https://onino.io/product/whitelabel','/fluidrwa/onino','https://onino.io/product/whitelabel');
+ if(slug==='top-tokenization-companies-2026') expectedLinks.push('/fluidrwa/onino','https://onino.io/product/whitelabel','/fluidrwa/onino','https://onino.io/product/whitelabel','https://docs.erc3643.org/erc-3643');
  assert.deepEqual(links(source),expectedLinks.sort(),slug+' preserve source and internal links');
 }
 assert.ok(!parse(fs.readFileSync('vendors/growth-marketing/index.html','utf8')).querySelector('#vendor-directory .bc-directory-head'));

@@ -1,7 +1,7 @@
 ---
-title: "Top 10 RWA Tokenization Platforms & Companies for 2026"
-seoTitle: "10 RWA Tokenization Platforms Compared by Issuer Fit (2026)"
-description: "Compare 10 RWA tokenization platforms by issuance model, investor eligibility, custody and redemptions. See which questions to ask before shortlisting."
+title: "Top 10 RWA Tokenization Platforms & Companies: 2027 Buyer Guide"
+seoTitle: "Top 10 RWA Tokenization Platforms & Companies for 2027"
+description: "Compare 10 RWA tokenization platforms for real estate, funds, private credit and digital securities. Includes issuer fit, ownership, custody and redemption checks."
 date: "2026-07-11"
 reviewedDate: "2026-09-30"
 reviewedLabel: "September 30, 2026"
@@ -32,8 +32,8 @@ infographicWidth: "1600"
 infographicHeight: "1050"
 infographicMobileWidth: "900"
 infographicMobileHeight: "1600"
-modifiedDate: "2026-11-23"
-editorialUpdatedLabel: "November 23, 2026"
+modifiedDate: "2026-12-22"
+editorialUpdatedLabel: "December 22, 2026"
 comparisonItems: "Securitize|Tokeny|Zoniqx|Brickken|DigiShares|Polymath|ADDX|Taurus|InvestaX|KAIO"
 faq1q: "What are the best platforms for tokenized private companies in 2026?"
 faq1a: "Start with issuance and shareholder servicing rather than a tokenized investment product. Compare the issuer tooling described by Tokeny, DigiShares and Zoniqx against the company's ownership register, investor restrictions, corporate actions and intended jurisdictions. Obtain proposals for the actual operating model, not a general platform ranking."
@@ -53,7 +53,7 @@ faq8q: "Does ERC-3643 make a tokenized offering legally compliant?"
 faq8a: "No. ERC-3643 specifies identity and compliance interfaces and privileged token operations. The issuer still needs an appropriate legal structure, eligibility rules, accountable operators and applicable permissions. Test ordinary transfers and privileged administration separately."
 ---
 
-**Updated November 23, 2026.** This revision adds deployment, payment, permissions, standards and exit tests for issuers. Earlier fund observations and provider-specific reviews keep the reporting dates stated beside them; this is not a new audit of every product or offering.
+**2027 planning update: December 22, 2026.** This edition adds an asset-by-asset decision matrix and a worked ownership reconciliation example. Earlier provider observations retain their individual reporting dates.
 
 A tokenization demo can look finished long before the business is ready. The token appears in a wallet, the investor portal looks polished and the dashboard reports a successful issue. Then an investor changes wallets, a payment arrives with the wrong reference, or the first redemption needs approval from someone outside the platform. That is where the purchasing decision becomes real.
 
@@ -93,6 +93,25 @@ For examples of how named providers divide responsibilities in real funds, see t
 **Buyer guidance revised November 6, 2026. The broader ecosystem review remains dated September 30, 2026.**
 
 **Shortlist sources and the specific service-boundary notes below were reviewed November 8, 2026.** The wider ecosystem descriptions retain their earlier review date except where a current source is linked. Product descriptions are not independent performance tests or confirmation that your offering will be accepted.
+
+## Which RWA tokenization platform fits your asset?
+
+Start with the legal interest being issued, then select a platform for its required operating model. These examples are buyer scenarios rather than promises of product eligibility.
+
+| Asset class | Required lifecycle | Evidence to compare before signing |
+|---|---|---|
+| Real estate | Subscription, property income, investor transfers and asset sale | Reconcile property cash flows to distributions; demonstrate changes to the investor register and a property exit |
+| Private credit | Drawdown, interest accrual, repayments, late payments and defaults | Reconcile loan servicing records against token balances; demonstrate a missed payment and recovery waterfall |
+| Treasury and money-market funds | NAV, subscriptions, redemption cutoffs and cash availability | Show NAV timestamps, unit calculations, reserve or portfolio reporting and redemption workflow |
+| Private equity and company shares | Share-class rights, cap table, transfers and corporate actions | Demonstrate voting, dilution, restricted transfers, amendments and ownership export |
+| Commodities | Asset identification, storage, inventory and redemption | Link token units to custody records; demonstrate the process for physical delivery where offered |
+| Infrastructure | Project milestones, cash flows and long-lived servicing | Show how project reporting, investor distributions and operator replacement remain connected |
+
+### A worked example: reconcile ownership before buying software
+
+Imagine a fund issues 10,000 units at a starting NAV of 100 currency units. Three investors subscribe for 4,000, 3,500 and 2,500 units. The starting control total is 1,000,000 currency units. If one investor redeems 500 units at a later NAV of 102, the illustrative gross redemption is 51,000 currency units before applicable charges. The register should show 9,500 outstanding units after the redemption is completed, and the payment record must link to the approved request.
+
+Ask each candidate to demonstrate the same example with a rejected redemption, a replacement wallet and a correction to a previously recorded transaction. The application, onchain supply and authoritative register should reconcile according to the agreed model; discrepancies need an owner and a resolution process. These are hypothetical figures, not investment returns or vendor charges. For permissioned tokens, the [ERC-3643 standard documentation](https://docs.erc3643.org/erc-3643) provides a useful starting point for testing identity and transfer constraints.
 
 ## How to read the shortlist
 

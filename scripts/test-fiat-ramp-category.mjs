@@ -34,7 +34,7 @@ const allowed=['www.bcb.gov.br','www.banxico.org.mx'];
 for(const a of main.querySelectorAll('a')){const href=a.getAttribute('href')||'';if(href.startsWith('https:'))assert.ok(allowed.includes(new URL(href).hostname),`Vendor backlink ${href}`);if(href.startsWith('#'))assert.ok(root.querySelector(href),`Missing ${href}`);}
 const graph=root.querySelectorAll('script[type="application/ld+json"]').flatMap(s=>{const j=JSON.parse(s.text);return j['@graph']||[j];});
 const list=graph.find(x=>x['@type']==='ItemList');assert.equal(list.numberOfItems,rampRecords.length);assert.deepEqual(list.itemListElement.map(x=>x.name),names);
-assert.equal(graph.find(x=>x['@type']==='CollectionPage').dateModified,'2026-11-24');
+assert.equal(graph.find(x=>x['@type']==='CollectionPage').dateModified,'2026-12-22');
 const faq=graph.find(x=>x['@type']==='FAQPage');assert.equal(faq.mainEntity.length,rampFaq.length);
 for(const q of faq.mainEntity){assert.ok(main.text.includes(q.name));assert.ok(main.text.includes(q.acceptedAnswer.text));}
 assert.ok(main.text.split(/\s+/).length>3500);

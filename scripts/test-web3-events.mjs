@@ -21,7 +21,7 @@ for (const event of events) {
     assert.equal(Number(event.startDate.slice(0, 4)), event.year);
   } else assert.notEqual(event.status, "Confirmed dates");
   if (eventPeriod(event) !== "Past") {
-    assert.equal(event.checkedDate, "2026-11-07", `${event.slug}: future listings require review`);
+    assert.ok(["2026-11-07", "2026-12-22"].includes(event.checkedDate), `${event.slug}: future listings require review`);
     assert.ok(event.organizerUrl.startsWith("https://"));
     assert.ok(event.venue && event.access);
     assert.equal(new URL(organizerTrackingUrl(event)).searchParams.get("utm_source"), "fluidrwa");

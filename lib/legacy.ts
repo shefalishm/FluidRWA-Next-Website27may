@@ -69,9 +69,9 @@ const seoOverrides: Record<string, SeoOverride> = {
     openGraphType: "article"
   },
   "blog/top-tokenization-companies-2026/index.html": {
-    title: "10 RWA Tokenization Platforms Compared by Issuer Fit (2026)",
-    description: "Compare 10 RWA tokenization platforms by issuance model, investor eligibility, custody and redemptions. See which questions to ask before shortlisting.",
-    heading: "Top 10 RWA tokenization platforms for 2026",
+    title: "Top 10 RWA Tokenization Platforms & Companies for 2027",
+    description: "Compare 10 RWA tokenization platforms for real estate, funds, private credit and digital securities. Includes issuer fit, ownership, custody and redemption checks.",
+    heading: "Top 10 RWA Tokenization Platforms & Companies: 2027 Buyer Guide",
     socialImageAlt: "Illustrative investment documents and a globe outside an office building; not a provider office or evidence of a regulated offering.",
     openGraphType: "article"
   },
@@ -152,8 +152,8 @@ const seoOverrides: Record<string, SeoOverride> = {
     description: "Compare 28 institutional crypto custodians by regulatory status, MPC or cold-storage controls, insurance, asset support and operating model."
   },
   "vendors/blockchain-development/index.html": {
-    title: "Blockchain Development Companies & Infrastructure Directory",
-    description: "Browse blockchain engineering, RPC, security, data and network providers. Separate build partners from infrastructure and explore country hiring guides.",
+    title: "Blockchain Development Companies: Compare Web3 Services",
+    description: "Compare blockchain development companies, smart contract specialists, RPC and audit providers. Explore country hiring guides, delivery models and acceptance tests.",
     heading: "Blockchain Development Companies and Infrastructure",
     socialImageAlt: "FluidRWA blockchain development and infrastructure directory; provider listing order is not a ranking."
   },
@@ -164,8 +164,8 @@ const seoOverrides: Record<string, SeoOverride> = {
     socialImageAlt: "FluidRWA vendor ecosystem directory, including growth and marketing services; not a performance ranking."
   },
   "vendors/fiat-on-off-ramps/index.html": {
-    title: "Crypto On-Ramp & Off-Ramp Providers Compared | FluidRWA",
-    description: "Compare fiat and crypto ramps for wallets, business payouts and institutional conversion. Check PIX, SPEI, KYC, integration scope, settlement and refunds."
+    title: "30 Fiat-to-Crypto On-Ramp & Off-Ramp Providers Compared",
+    description: "Compare 30 crypto ramp and payment providers including MoonPay, Transak and Banxa. Review payment methods, fees, coverage, integration and payout tests."
   },
   "vendors/payments-stablecoins/index.html": {
     title: "Stablecoin Infrastructure Providers: Payments & Issuance",
@@ -448,7 +448,17 @@ export function legacyJsonLd(file: string) {
   const contentDate = Object.entries(directoryContentDates).find(([route]) => fileForRoute(route) === file)?.[1];
   if (contentDate) {
     for (const block of normalized) for (const entry of block?.["@graph"] || [block]) {
-      if (entry?.["@type"] === "CollectionPage") entry.dateModified = contentDate;
+      if (entry?.["@type"] === "CollectionPage") {
+        entry.dateModified = contentDate;
+        if (file === "vendors/blockchain-development/index.html" || file === "vendors/fiat-on-off-ramps/index.html") {
+          entry.name = seoOverrides[file].title;
+          entry.description = seoOverrides[file].description;
+        }
+        if (file === "vendor-ecosystem.html") {
+          entry.name = "Web3 & RWA Vendor Directory | Compare by Service";
+          entry.description = "Find Web3, RWA and AI service providers by category, including tokenization, blockchain development, custody, KYC, payments and security.";
+        }
+      }
     }
   }
   return ensureSecurityVendorSchema(file, normalized);
@@ -635,7 +645,8 @@ export function legacyMainHtml(file: string) {
   if (file.startsWith("vendors/") || file === "vendor-ecosystem.html") {
     renderedHtml += `<aside class="directory-disclosure" aria-label="Directory disclosure"><strong>How listings, logos and counts work</strong><p>FluidRWA organizes companies for discovery and comparison. Company names and logos are shown for identification only; inclusion does not imply endorsement. The 1,000+ vendor count includes Web3 and AI listings plus vendors tracked across blockchain-project ecosystems, and a company may appear in more than one relevant category. Vetted indicates that a listing has passed our baseline review. Vetted Plus is reserved for companies that complete FluidRWA's enhanced review process. No company currently holds Vetted Plus status. Buyers should complete their own diligence.</p></aside><p class="page-last-updated">Last updated: ${html.includes('id="growth-marketing-research"') ? 'November 24, 2026' : 'September 29, 2026'}</p>`;
   }
-  if (html.includes('id="fiat-ramp-research"')) renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: November 24, 2026');
+  if (html.includes('id="fiat-ramp-research"')) renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: December 22, 2026');
+  if (file === "vendor-ecosystem.html" || file === "vendors/blockchain-development/index.html") renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: December 22, 2026');
   if (html.includes('id="stablecoin-buyer-guide"')) renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: November 25, 2026');
   if (html.includes('id="compliance-buyer-guide"')) renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: November 25, 2026');
   if (["vendors/institutional-digital-asset-trading-platforms/index.html", "vendors/crypto-accounting-tax-software/index.html"].includes(file)) {

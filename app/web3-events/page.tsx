@@ -2,17 +2,17 @@ import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
 import { Web3EventsCalendar } from "@/components/Web3EventsCalendar";
 import { siteUrl } from "@/lib/routes";
-import { calendarEvents, familyOfficeEvents, eventPeriod, calendarReviewedDate } from "@/lib/web3Events";
+import { calendarEvents, familyOfficeEvents, eventPeriod } from "@/lib/web3Events";
 
 const pageUrl = `${siteUrl}/web3-events`;
 
 export const metadata: Metadata = {
-  title: "Web3, RWA & AI Events Calendar 2026-2028 | FluidRWA",
+  title: "Web3 & Crypto Conferences 2027: Global Events Calendar | FluidRWA",
   description:
-    "Organizer-verified Web3, RWA, blockchain, AI and private-capital events. Upcoming dates through December 2027, early-2028 announcements and a past-event archive. Reviewed November 7, 2026.",
+    "Find upcoming Web3, blockchain, crypto, RWA and AI conferences in 2027. Compare dates, cities, admission requirements and organizer announcements.",
   alternates: { canonical: pageUrl },
   openGraph: {
-    title: "Web3, RWA & AI Events Calendar: 2026-2028",
+    title: "Web3 & Crypto Conferences 2027: Global Events Calendar",
     description: "Plan your Web3, tokenization, private-capital and digital-asset conference calendar with organizer-announced events.",
     url: pageUrl,
     type: "website"
@@ -23,10 +23,10 @@ export default function Web3EventsPage() {
   const jsonLd = {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    name: "Web3, RWA & AI Events Calendar 2026-2028",
+    name: "Web3 & Crypto Conferences 2027: Global Events Calendar",
     url: pageUrl,
     description: metadata.description,
-    dateModified: calendarReviewedDate,
+    dateModified: "2026-12-22",
     mainEntity: {
       "@type": "ItemList",
       itemListElement: calendarEvents.map((event, index) => ({
@@ -45,10 +45,11 @@ export default function Web3EventsPage() {
         <div className="light-container events-hero-grid">
           <div>
             <p className="eyebrow light-eyebrow">FluidRWA field calendar</p>
-            <h1>Web3 events worth planning around</h1>
+            <h1>Web3 &amp; Crypto Conferences 2027</h1>
             <p>
               Organizer-announced Web3, RWA, digital-asset, AI and private-capital gatherings through March 2028, with confirmed dates kept separate from pending announcements.
             </p>
+            <p>Newly added on December 22: Blockchain Central Davos, Proof of Talk Paris and Bitcoin Nashville. Individual listings retain their organizer-check dates.</p>
           </div>
         </div>
       </section>
@@ -76,7 +77,7 @@ export default function Web3EventsPage() {
             </p>
           </div>
           <div className="events-private-capital-grid">
-            {familyOfficeEvents.filter((event) => eventPeriod(event) === "Upcoming").slice(0, 4).map((event) => (
+            {familyOfficeEvents.filter((event) => eventPeriod(event, "2026-12-22") === "Upcoming").slice(0, 4).map((event) => (
               <article key={event.slug}>
                 <span>{event.dateLabel}</span>
                 <h3>{event.name}</h3>
