@@ -478,6 +478,10 @@ function enhanceBlogDecisionPage(file: string, html: string) {
     const paths = `<section class="article-enquiry-paths" aria-label="Next steps for buyers and vendors"><div><h2>Choosing a tokenization platform?</h2><p>Share your asset, jurisdiction and requirements with FluidRWA.</p><a href="/submit-requirement?source=tokenization-article-buyer&category=Tokenization%20platform&${context}">Discuss your requirements</a></div><div><h2>Should your company be considered?</h2><p>Send your product information and evidence for editorial review.</p><a href="/vendor-membership?source=tokenization-article-vendor&${context}">Submit your company</a></div><p class="article-enquiry-email">Prefer email? <a href="mailto:contact@fluidrwa.com?subject=Tokenization%20platform%20enquiry">contact@fluidrwa.com</a></p></section>`;
     enhanced = enhanced.replace(/(<div class="answer-box">[\s\S]*?<\/div>)/i, `$1${paths}`);
   }
+  if (file === "blog/top-tokenization-companies-2026/index.html") {
+    enhanced = enhanced.replace(/(<div class="answer-box">[\s\S]*?<\/div>)/i, '$1<p>For a source-linked breakdown of the asset classes in our registry, read the <a href="/network-explorer/research/registry-coverage-december-2026">December 2026 tokenized asset coverage report</a>.</p>');
+    enhanced = enhanced.replace('href="/vendor-membership?source=tokenization-article-vendor', 'href="/apply?source=tokenization-article-vendor').replace('>Submit your company</a>', '>Apply to be a Vetted Vendor</a>');
+  }
 
   enhanced = enhanced.replace(/(<aside class="comparison-consideration"[\s\S]*?)(<\/div>)/g,
     (match, content: string, closing: string) => content.includes("mailto:contact@fluidrwa.com") ? match
@@ -647,6 +651,7 @@ export function legacyMainHtml(file: string) {
   }
   if (html.includes('id="fiat-ramp-research"')) renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: December 22, 2026');
   if (file === "vendor-ecosystem.html" || file === "vendors/blockchain-development/index.html") renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: December 22, 2026');
+  if (file === "vendor-ecosystem.html" || file.startsWith("vendors/")) renderedHtml = renderedHtml.replace('</p></aside><p class="page-last-updated">', '<br><a href="/about#vetting-methodology">Read the vendor review methodology</a> · <a href="/about#research-team">Meet the research team</a></p></aside><p class="page-last-updated">');
   if (html.includes('id="stablecoin-buyer-guide"')) renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: November 25, 2026');
   if (html.includes('id="compliance-buyer-guide"')) renderedHtml = renderedHtml.replace('Last updated: September 29, 2026', 'Last updated: November 25, 2026');
   if (["vendors/institutional-digital-asset-trading-platforms/index.html", "vendors/crypto-accounting-tax-software/index.html"].includes(file)) {

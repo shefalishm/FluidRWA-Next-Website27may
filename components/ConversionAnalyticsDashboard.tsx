@@ -11,9 +11,9 @@ type AnalyticsData = {
   pipeline: Record<string, number>;
   leads: Array<{ id: string; createdAt: string; company: string; type: string; status: string; originPath: string; source: string; notification: string; deliveryEvent: string; canVerifyNotification: boolean }>;
   summary: { submissions: number; qualifiedOrLater: number; vendorIntros: number; openBriefs: number; uniqueCategories: number; changePercent: number };
-  vendorApplications: { submissions: number; previousSubmissions: number; changePercent: number };
+  vendorApplications: { submissions: number; previousSubmissions: number; changePercent: number; qualifiedOrLater: number; paid: number };
   vendorEnquiries: { submissions: number; qualifiedOrLater: number };
-  daily: Array<{ date: string; count: number }>;
+  daily: Array<{ date: string; count: number; vendorApplications: number }>;
   profiles: Array<{ name: string; category: string; count: number; lastSubmittedAt: string }>;
   categories: Array<{ name: string; count: number; vendorSpecific: number; openBriefs: number }>;
   sources: Array<{ name: string; count: number }>;
@@ -182,6 +182,8 @@ export function ConversionAnalyticsDashboard() {
               <p><strong>{data.vendorEnquiries.submissions}</strong> accepted vendor enquiries and <strong>{data.vendorEnquiries.qualifiedOrLater}</strong> currently qualified, proposal sent or paid. Counts are based on submission date and current stage, not on the date of qualification.</p>
               <p>Of these, <strong>{data.vendorApplications.submissions}</strong> were listing applications, compared with {data.vendorApplications.previousSubmissions} in the previous {days} days ({data.vendorApplications.changePercent >= 0 ? "+" : ""}{data.vendorApplications.changePercent}%).</p>
               <p>Counts include saved vendor intake only. Direct emails, clicks and form starts are not submissions.</p>
+              <p><strong>{data.vendorApplications.qualifiedOrLater}</strong> applications are qualified or further along; <strong>{data.vendorApplications.paid}</strong> are marked paid. Neither status establishes approval.</p>
+              <details><summary>Daily vendor applications and buyer submissions</summary><table><thead><tr><th>Date</th><th>Vendor applications</th><th>Buyer submissions</th></tr></thead><tbody>{data.daily.map(item => <tr key={item.date}><th scope="row">{item.date}</th><td>{item.vendorApplications}</td><td>{item.count}</td></tr>)}</tbody></table></details>
             </section>
 
             <section className={styles.trend} aria-labelledby="conversion-trend-title">

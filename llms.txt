@@ -33,6 +33,9 @@ FluidRWA exists because finding a Web3 vendor is not easy. It gives teams a simp
 - Private credit vendor roles: https://www.fluidrwa.com/blog/private-credit-tokenization-vendors
 - Company profile and directory options: https://www.fluidrwa.com/blog/where-web3-vendors-should-list-their-company
 - Vendor ecosystem directory: https://www.fluidrwa.com/web3vendorecosystem
+- Network Explorer: https://www.fluidrwa.com/network-explorer
+- December 2026 source-linked registry coverage report: https://www.fluidrwa.com/network-explorer/research/registry-coverage-december-2026
+- Vendor review methodology and editorial team: https://www.fluidrwa.com/about#vetting-methodology
 - Solutions and specialized vendor categories: https://www.fluidrwa.com/solutions
 - FluidRWA Arcade vendor category game: https://www.fluidrwa.com/arcade
 - RWA tokenization providers and platforms: https://www.fluidrwa.com/vendors/tokenization-platforms

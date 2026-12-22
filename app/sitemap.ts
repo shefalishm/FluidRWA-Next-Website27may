@@ -39,6 +39,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${siteUrl}/tools`, lastModified: "2026-08-03", changeFrequency: "weekly", priority: 0.9 },
     { url: `${siteUrl}/network-explorer/research/tokenized-fund-infrastructure-october-2026`, lastModified: "2026-11-05", changeFrequency: "monthly", priority: 0.85 },
     { url: `${siteUrl}/network-explorer/research/fund-aum-november-2026`, lastModified: "2026-11-16", changeFrequency: "monthly", priority: 0.85 },
+    { url: `${siteUrl}/network-explorer/research/registry-coverage-december-2026`, lastModified: "2026-12-22", changeFrequency: "monthly", priority: 0.85 },
     { url: `${siteUrl}/network-explorer/fund-comparison`, lastModified: "2026-10-24", changeFrequency: "monthly", priority: 0.85 },
     ...["", "/supply", "/assets", "/registry", "/networks", "/vendors", "/jurisdictions", "/research", "/methodology", "/research/ramp-onboarding"].map(view => ({ url: `${siteUrl}/network-explorer${view}`, lastModified: ["", "/registry", "/methodology", "/research"].includes(view) ? registryUpdated : view === "/assets" ? networkSnapshot.updated : view === "/supply" ? supplySnapshot.pageSnapshotCapturedAt.slice(0, 10) : ["/vendors", "/research/ramp-onboarding"].includes(view) ? rampReviewed : view === "/jurisdictions" ? regulatoryReviewed : "2026-10-19", changeFrequency: "weekly" as const, priority: 0.85 })),
     { url: `${siteUrl}/tools/vendor-comparison`, lastModified: "2026-08-03", changeFrequency: "weekly", priority: 0.94 },

@@ -41,7 +41,7 @@ function isBuyerSource(value: unknown) {
 function isVendorApplication(row: LeadRow) {
   const source = clean(row.request_source).toLowerCase();
   if (/(^|[-_ ])(qa|test|smoke)([-_ ]|$)/.test(source)) return false;
-  return source === "vendor-review-application" || pathFromUrl(clean(row.page_url)) === "/vendor-membership";
+  return source === "vendor-review-application" || ["/vendor-membership", "/apply"].includes(pathFromUrl(clean(row.page_url)).replace(/\/$/, ""));
 }
 
 function isVendorEnquiry(row: LeadRow) {
@@ -271,7 +271,7 @@ export async function GET(request: NextRequest) {
 
   const daily = Array.from({ length: days }, (_, index) => {
     const date = new Date(currentStart.getTime() + index * 86_400_000).toISOString().slice(0, 10);
-    return { date, count: current.filter((row) => row.createdAt.slice(0, 10) === date).length };
+    return { date, count: current.filter((row) => row.createdAt.slice(0, 10) === date).length, vendorApplications: currentVendorApplications.filter(row => clean(row.created_at).slice(0, 10) === date).length };
   });
 
   return NextResponse.json({
@@ -303,6 +303,8 @@ export async function GET(request: NextRequest) {
     vendorApplications: {
       submissions: currentVendorApplications.length,
       previousSubmissions: previousVendorApplications.length,
+      qualifiedOrLater: qualificationCount(currentVendorApplications),
+      paid: currentVendorApplications.filter(row => clean(row.status) === "paid").length,
       changePercent: percentChange(currentVendorApplications.length, previousVendorApplications.length)
     },
     vendorEnquiries: {
