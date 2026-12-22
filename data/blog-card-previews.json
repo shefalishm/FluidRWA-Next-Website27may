@@ -1,4 +1,24 @@
 {
+  "onetrust-vs-trustarc-vs-osano-privacy-consent": {
+    "src": "/assets/blog-thumbnails/onetrust-vs-trustarc-vs-osano-privacy-consent-preview-20261221.webp",
+    "alt": "FluidRWA: OneTrust vs TrustArc vs Osano: Data Privacy and Consent Management. Lockbox holding consent forms and a brass padlock."
+  },
+  "pagerduty-vs-incident-io-vs-rootly-incident-management": {
+    "src": "/assets/blog-thumbnails/pagerduty-vs-incident-io-vs-rootly-incident-management-preview-20261221.webp",
+    "alt": "FluidRWA: PagerDuty vs incident.io vs Rootly: AI-Powered Incident Management. Server rack and red alert light."
+  },
+  "launchdarkly-vs-statsig-vs-optimizely-feature-flags": {
+    "src": "/assets/blog-thumbnails/launchdarkly-vs-statsig-vs-optimizely-feature-flags-preview-20261221.webp",
+    "alt": "FluidRWA: LaunchDarkly vs Statsig vs Optimizely: Feature Flags and Experimentation Platforms. Three illuminated control switches on a test panel."
+  },
+  "aprime-vs-centrifuge-vs-maple-tokenized-credit": {
+    "src": "/assets/blog-thumbnails/aprime-vs-centrifuge-vs-maple-tokenized-credit-preview-20261221.webp",
+    "alt": "FluidRWA: APRIME vs Centrifuge vs Maple Finance: Understanding Tokenized Credit Investments. Stacked bond certificates beside a balance scale."
+  },
+  "stablecoin-reserves-tokenized-money-market-funds": {
+    "src": "/assets/blog-thumbnails/stablecoin-reserves-tokenized-money-market-funds-preview-20261221.webp",
+    "alt": "FluidRWA: Can Stablecoin Issuers Hold Tokenized Money Market Funds as Reserves?. Treasury building, coins and reserve accounting folders."
+  },
   "lost-wallet-tokenized-securities-recovery": {
     "src": "/assets/blog-thumbnails/lost-wallet-tokenized-securities-recovery-preview-20261220.webp",
     "alt": "FluidRWA: What Happens If You Lose the Wallet Holding Tokenized Securities? Investor Recovery and Reissuance. Hardware wallet and key in a safety deposit box."
