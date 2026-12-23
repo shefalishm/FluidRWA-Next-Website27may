@@ -21,13 +21,16 @@ for (const event of events) {
     assert.equal(Number(event.startDate.slice(0, 4)), event.year);
   } else assert.notEqual(event.status, "Confirmed dates");
   if (eventPeriod(event) !== "Past") {
-    assert.ok(["2026-11-07", "2026-12-22"].includes(event.checkedDate), `${event.slug}: future listings require review`);
+    assert.ok(["2026-11-07", "2026-12-22", "2026-12-23"].includes(event.checkedDate), `${event.slug}: future listings require review`);
     assert.ok(event.organizerUrl.startsWith("https://"));
     assert.ok(event.venue && event.access);
     assert.equal(new URL(organizerTrackingUrl(event)).searchParams.get("utm_source"), "fluidrwa");
   }
 }
 const bySlug = slug => events.find(e => e.slug === slug);
+assert.equal(events.filter(e=>e.slug==='blockdown-dubai-2027').length, 1);
+assert.equal(bySlug('blockdown-dubai-2027').startDate,'2027-01-26');
+assert.equal(bySlug('blockdown-dubai-2027').endDate,'2027-01-27');
 const organizerEvents = events.filter(event => event.organizerUrl);
 for (const event of organizerEvents) {
   const clean = new URL(event.organizerUrl);

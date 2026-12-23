@@ -26,7 +26,7 @@ export default function Web3EventsPage() {
     name: "Web3 & Crypto Conferences 2027: Global Events Calendar",
     url: pageUrl,
     description: metadata.description,
-    dateModified: "2026-12-22",
+    dateModified: "2026-12-23",
     mainEntity: {
       "@type": "ItemList",
       itemListElement: calendarEvents.map((event, index) => ({
@@ -49,7 +49,7 @@ export default function Web3EventsPage() {
             <p>
               Organizer-announced Web3, RWA, digital-asset, AI and private-capital gatherings through March 2028, with confirmed dates kept separate from pending announcements.
             </p>
-            <p>Newly added on December 22: Blockchain Central Davos, Proof of Talk Paris and Bitcoin Nashville. Individual listings retain their organizer-check dates.</p>
+            <p>Recent additions include BlockDown Festival Dubai, Blockchain Central Davos, Proof of Talk Paris and Bitcoin Nashville. Individual listings show their organizer-check dates.</p>
           </div>
         </div>
       </section>
