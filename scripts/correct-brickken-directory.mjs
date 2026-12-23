@@ -6,7 +6,6 @@ const { parse } = createRequire(import.meta.url)('next/dist/compiled/node-html-p
 const description = 'Brickken provides tokenization infrastructure for real-world assets and agentic capital markets, enabling financial institutions, asset managers and enterprises to issue and manage tokenized financial instruments and real-world assets. Brickken reports $660M+ in tokenized assets supported and 150+ institutional clients, including regulated entities and asset managers, across 40+ countries.';
 const spanish = 'Brickken proporciona infraestructura de tokenización para activos del mundo real y mercados de capitales agénticos, que permite a instituciones financieras, gestores de activos y empresas emitir y gestionar instrumentos financieros tokenizados y activos del mundo real. Brickken informa de más de 660 millones de USD en activos tokenizados y más de 150 clientes institucionales, incluidas entidades reguladas y gestores de activos, en más de 40 países.';
 const tags = ['RWA infrastructure', 'Token issuance', 'API', 'Lifecycle management'];
-const source = 'https://www.brickken.com/post/q2-2026-brickken-tokenization-infrastructure-recap';
 const paths = ['vendors/tokenization-platforms/index.html','vendor-ecosystem.html','content/es-full/vendors__tokenization-platforms.html','content/es-full/web3vendorecosystem.html'];
 
 for (const file of paths) {
@@ -28,14 +27,14 @@ for (const file of paths) {
     card.querySelector('.bc-best').set_content(es ? '<span>Puede encajar con</span>Instituciones financieras, gestores de activos y empresas que evalúan infraestructura de emisión y gestión de activos tokenizados.' : '<span>Best for</span>Financial institutions, asset managers and enterprises evaluating issuance and lifecycle infrastructure for tokenized assets.');
     const type = card.querySelectorAll('dl > div').find(n => /Platform type|Tipo de plataforma/.test(n.querySelector('dt')?.text || ''));
     assert.ok(type, file); type.querySelector('dd').set_content(role);
-    card.querySelector('.bc-details p').set_content(es ? `Brickken ofrece infraestructura de emisión, gestión y distribución. Las cifras son declaraciones de la empresa correspondientes al segundo trimestre de 2026, no una medición independiente del valor actual. Contacto público: sales@brickken.com. <a href="${source}" rel="nofollow noopener noreferrer">Fuente de las cifras</a>.` : `Brickken offers issuer workflows, white-label infrastructure and API integrations. The figures are company-reported Q2 2026 metrics, not an independent measure of current assets under management or outstanding value. Public contact: sales@brickken.com. <a href="${source}" rel="nofollow noopener noreferrer">Source for reported figures</a>.`);
+    card.querySelector('.bc-details p').set_content(es ? 'Brickken ofrece infraestructura de emisión, gestión y distribución. Las cifras son declaraciones de la empresa correspondientes al segundo trimestre de 2026, no una medición independiente del valor actual. Contacto público: sales@brickken.com.' : 'Brickken offers issuer workflows, white-label infrastructure and API integrations. The figures are company-reported Q2 2026 metrics, not an independent measure of current assets under management or outstanding value. Public contact: sales@brickken.com.');
   }
   // Replace only the targeted card and structured records, leaving unrelated listings intact.
   let updated = html.replace(/<article\b[^>]*\bid="brickken"[^>]*>[\s\S]*?<\/article>/, card.outerHTML);
   updated = updated.replace(/(<script type="application\/ld\+json">)([\s\S]*?)(<\/script>)/g, (all,start,raw,end)=>{
     const schema=JSON.parse(raw); let changed=false;
     for(const node of schema['@graph'] || [schema]) for(const entry of node.itemListElement || []) if(entry.item?.name === 'Brickken') {
-      entry.item.description=desc; entry.item.additionalType=role; entry.item.knowsAbout=labels; changed=true;
+      entry.item.description=desc; entry.item.additionalType=role; entry.item.knowsAbout=labels; delete entry.item.url; delete entry.item.sameAs; changed=true;
     }
     return changed ? start+JSON.stringify(schema)+end : all;
   });
@@ -47,6 +46,7 @@ for (const file of paths) {
   });
   const check = parse(updated).querySelector('#brickken');
   assert.doesNotMatch(check.outerHTML,/no.code|sin c[oó]digo/i);
+  assert.doesNotMatch(updated,/https?:\/\/(?:[^/"\s<]+\.)?brickken\.com\b/i);
   if(process.argv.includes('--check')) assert.equal(updated,html,`${file} needs correction`);
   else fs.writeFileSync(file,updated);
 }

@@ -182,6 +182,6 @@ Start with asset readiness, then shortlist platforms. If you do not yet know the
 - Tokeny: https://tokeny.com/
 - Taurus: https://www.taurushq.com/
 - Zoniqx: https://zoniqx.com/
-- Brickken: https://www.brickken.com/
+- Brickken: issuer platform documentation
 - Centrifuge: https://centrifuge.io/
 - Maple Finance: https://maple.finance/
