@@ -7,22 +7,25 @@ import { calendarEvents, eventRegions, eventPeriod, organizerTrackingUrl, calend
 const themes: Array<"All events" | EventTheme> = ["All events", "Web3 & digital assets", "Family offices & private capital", "AI & infrastructure"];
 
 function EventCard({ event }: { event: ReviewedCalendarEvent }) {
-  const [hasEventVisual, setHasEventVisual] = useState(Boolean(event.imageUrl));
+  const [imageState, setImageState] = useState<"primary" | "fallback" | "missing">("primary");
+  const imageUrl = imageState === "primary" ? event.imageUrl : event.fallbackImageUrl;
+  const hasEventVisual = imageState !== "missing" && Boolean(imageUrl);
+  const isOrganizerImage = hasEventVisual && imageState === "primary" && Boolean(event.imageSourceUrl);
 
   return (
     <article className="events-card" id={event.slug}>
-      <div className={`events-card-media ${hasEventVisual ? "has-image" : ""}`}>
-        {hasEventVisual && event.imageUrl ? <img src={event.imageUrl} alt={event.imageAlt} width={480} height={270} loading="lazy" decoding="async" onError={() => setHasEventVisual(false)} /> : null}
+      <div className={`events-card-media ${hasEventVisual ? "has-image" : ""} ${isOrganizerImage ? "has-organizer-image" : ""}`}>
+        {hasEventVisual && imageUrl ? <img key={imageUrl} src={imageUrl} alt={imageState === "primary" ? event.imageAlt : event.fallbackImageAlt} width={480} height={270} loading="lazy" decoding="async" onError={() => setImageState(imageState === "primary" && event.imageSourceUrl ? "fallback" : "missing")} /> : null}
         <div className="events-card-media-fallback" aria-hidden={hasEventVisual}>
           <span>{event.city}</span>
           <b>{event.country}</b>
         </div>
-        <span className="events-card-theme">{event.theme === "Family offices & private capital" ? "Private capital" : event.track}</span>
-        <span className="events-illustration-label">Illustration</span>
+        {!isOrganizerImage && <span className="events-card-theme">{event.theme === "Family offices & private capital" ? "Private capital" : event.track}</span>}
+        {hasEventVisual && !isOrganizerImage && <span className="events-illustration-label">Illustration</span>}
       </div>
       <div className="events-card-body">
         <div className="events-card-topline">
-          <span className={`events-track events-track--${event.track.toLowerCase()}`}>{event.region}</span>
+          <span className={`events-track events-track--${event.track.toLowerCase()}`}>{event.region}{isOrganizerImage ? ` · ${event.track}` : ""}</span>
           <span className={`events-status ${event.status === "Confirmed dates" ? "is-confirmed" : "is-month"}`}>{event.status}</span>
         </div>
         <div className="events-date" aria-label={`Date: ${event.dateLabel}`}>

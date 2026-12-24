@@ -7183,6 +7183,20 @@ body {
   background: linear-gradient(180deg, transparent 35%, rgba(10, 28, 53, .56));
 }
 
+.events-card .events-card-media.has-organizer-image {
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #141e2d;
+}
+
+.events-card-media.has-organizer-image img {
+  object-fit: contain;
+}
+
+.events-card-media.has-organizer-image::after {
+  content: none;
+}
+
 .events-card-media-fallback {
   position: absolute;
   inset: 0;

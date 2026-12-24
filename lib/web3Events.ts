@@ -642,7 +642,30 @@ export type EventReview = {
   updates?: Partial<Web3Event>;
 };
 
-export type ReviewedCalendarEvent = CalendarEvent & Omit<EventReview, "updates"> & { imageAlt: string };
+export type ReviewedCalendarEvent = CalendarEvent & Omit<EventReview, "updates"> & {
+  imageAlt: string;
+  imageSourceUrl?: string;
+  fallbackImageUrl: string;
+  fallbackImageAlt: string;
+};
+
+// Public artwork or venue imagery selected by the organizer for this event page.
+const organizerArtwork: Record<string, { source: string; alt: string }> = {
+  "blockdown-dubai-2027": { source: "https://blockdownfestival.com/web/block-down/photos/hero-plaza.webp", alt: "The Plaza at Uptown Dubai, shown on the BlockDown Festival Dubai website" },
+  "consensus-hong-kong-2027": { source: "https://consensus-hongkong.coindesk.com/site/consensusasia2027/images/userfiles/metadata/hk-27/C27HK_Opengraph-Generic.png", alt: "CoinDesk's Consensus Hong Kong 2027 event artwork" },
+  "consensus-miami-2027": { source: "https://consensus.coindesk.com/site/consensus2027/images/userfiles/metadata/2027/C27_Opengraph-Generic-mia.png", alt: "CoinDesk's Consensus Miami 2027 event artwork" },
+  "ethcc-2027": { source: "https://ethcc.io/ethcc-10-og.png", alt: "Official artwork for the tenth Ethereum Community Conference in Cannes" },
+  "proof-of-talk-paris-2027": { source: "https://proofoftalk.io/paris/opengraph-image-12mz0h?d3a459f7d3e02e64", alt: "Official Proof of Talk Paris event artwork" },
+  "signal-week-2027": { source: "https://cdn.prod.website-files.com/6a8e6c17bc08d2a43f608adf/6adef40017dc6bcaf1e466a9_Signal%20Week.webp", alt: "Official Signal Week event artwork" },
+  "token2049-dubai-2027": { source: "https://cdn.prod.website-files.com/6756df8f05088bc3e51c64c0/6b1bf69ca40e2bbf539a9f06_DXB_2027_-_Opengraph.png", alt: "Official TOKEN2049 Dubai 2027 event artwork" },
+  "token2049-new-york-2027": { source: "https://cdn.prod.website-files.com/6756df8f05088bc3e51c64c0/6b1bf9594ee00e4fc28d5cb2_f3beb81ec3345cdf0a54bc3fb6b4415b_New_York_2027_-_Opengraph.png", alt: "Official TOKEN2049 New York 2027 event artwork" },
+  "token2049-singapore-2027": { source: "https://cdn.prod.website-files.com/6756df8f05088bc3e51c64c0/6b1bf7a5ed0775560f5dcc78_SGP_2027_-_Opengraph.png", alt: "Official TOKEN2049 Singapore 2027 event artwork" },
+  "unchained-summit-dubai-2027": { source: "https://unchainedsummit.com/dubai/wp-content/uploads/sites/8/2026/11/unchained-summit-dubai-2027-featured-image.png", alt: "Official Unchained Summit Dubai 2027 event artwork" },
+  "vienna-blockchain-week-2027": { source: "https://viennablockchainweek.org/preview-vbw27.jpg", alt: "Official Vienna Blockchain Week 2027 event artwork" },
+  "dc-blockchain-summit-2027": { source: "https://static1.squarespace.com/static/66c6171d65f1fc197d8b9dc2/t/6a62bc582863cf53bc46f39f/1784855640721/Untitled+design+-+2026-07-23T181340.427.png?format=1500w", alt: "Official DC Blockchain Summit event artwork" },
+  "bitblockboom-2027": { source: "https://static.wixstatic.com/media/f1b84b_39a26f344655495a8846a0607d0bb4dc%7Emv2.jpg/v1/fit/w_2500,h_1330,al_c/f1b84b_39a26f344655495a8846a0607d0bb4dc%7Emv2.jpg", alt: "Official BitBlockBoom event artwork" },
+  "nzcryptocon-2027": { source: "https://nzcryptocon.com/wp-content/uploads/2026/11/NZ-CC-Social-share-image.png", alt: "Official NZ CryptoCon event artwork" },
+};
 
 const cityImages: Record<string, string> = {
   Mumbai: "mumbai", London: "london", Dubai: "dubai", Zurich: "zurich",
@@ -654,6 +677,11 @@ export const calendarEvents: ReviewedCalendarEvent[] = [...originalCalendarEvent
   const review = eventReviews[event.slug];
   const updated = { ...event, ...review?.updates };
   const image = cityImages[updated.city] || (updated.theme === "AI & infrastructure" ? "ai" : "capital");
+  const artwork = organizerArtwork[event.slug];
+  const fallbackImageUrl = `/assets/events/${image}.webp`;
+  const fallbackImageAlt = cityImages[updated.city]
+    ? `Illustration of ${updated.city} architecture; not a photograph of ${updated.name}`
+    : `Illustration of ${updated.theme === "AI & infrastructure" ? "AI circuitry" : "finance and connected markets"}; not an event photograph`;
   return {
     ...updated,
     organizerUrl: review?.organizerUrl || "",
@@ -661,10 +689,11 @@ export const calendarEvents: ReviewedCalendarEvent[] = [...originalCalendarEvent
     access: review?.access || "Historical listing; check organizer archive",
     checkedDate: review?.checkedDate || "2026-09-02",
     note: review?.note,
-    imageUrl: `/assets/events/${image}.webp`,
-    imageAlt: cityImages[updated.city]
-      ? `Illustration of ${updated.city} architecture; not a photograph of ${updated.name}`
-      : `Illustration of ${updated.theme === "AI & infrastructure" ? "AI circuitry" : "finance and connected markets"}; not an event photograph`
+    imageUrl: artwork ? `/assets/events/${event.slug}.webp` : fallbackImageUrl,
+    imageAlt: artwork?.alt || fallbackImageAlt,
+    imageSourceUrl: artwork?.source,
+    fallbackImageUrl,
+    fallbackImageAlt,
   };
 }).sort((a, b) => (a.startDate || `${a.year}-12-31`).localeCompare(b.startDate || `${b.year}-12-31`));
 

@@ -13,7 +13,17 @@ assert.equal(new Set(events.map(e => e.slug)).size, events.length);
 for (const event of events) {
   assert.ok(fs.existsSync(`public${event.imageUrl}`), event.slug);
   assert.ok(fs.statSync(`public${event.imageUrl}`).size < 80000);
-  assert.match(event.imageAlt, /Illustration/);
+  assert.match(event.fallbackImageAlt, /Illustration/);
+  assert.ok(fs.existsSync(`public${event.fallbackImageUrl}`), event.slug);
+  if (event.imageSourceUrl) {
+    assert.equal(new URL(event.imageSourceUrl).protocol, "https:");
+    assert.ok(event.organizerUrl);
+    assert.equal(event.imageUrl, `/assets/events/${event.slug}.webp`);
+    assert.doesNotMatch(event.imageAlt, /Illustration/);
+  } else {
+    assert.equal(event.imageUrl, event.fallbackImageUrl);
+    assert.equal(event.imageAlt, event.fallbackImageAlt);
+  }
   if (event.startDate) {
     assert.match(event.startDate, /^\d{4}-\d{2}-\d{2}$/);
     assert.equal(new Date(event.startDate).toISOString().slice(0, 10), event.startDate);
@@ -31,6 +41,9 @@ const bySlug = slug => events.find(e => e.slug === slug);
 assert.equal(events.filter(e=>e.slug==='blockdown-dubai-2027').length, 1);
 assert.equal(bySlug('blockdown-dubai-2027').startDate,'2027-01-26');
 assert.equal(bySlug('blockdown-dubai-2027').endDate,'2027-01-27');
+assert.equal(new URL(bySlug("blockdown-dubai-2027").imageSourceUrl).hostname, "blockdownfestival.com");
+assert.ok(bySlug("consensus-miami-2027").imageSourceUrl);
+assert.ok(!bySlug("mea-finance-forum-2028").imageSourceUrl);
 const organizerEvents = events.filter(event => event.organizerUrl);
 for (const event of organizerEvents) {
   const clean = new URL(event.organizerUrl);
