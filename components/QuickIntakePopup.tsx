@@ -56,7 +56,7 @@ export function QuickIntakePopup() {
 
   const hidden = ["/submit-requirement", "/apply", "/vendor-membership", "/apply-as-vendor", "/conversion-analytics", "/auth"].some(
     (route) => pathname === route || pathname.startsWith(`${route}/`)
-  ) || pathname.startsWith("/network-preview");
+  ) || pathname.startsWith("/network-preview") || pathname === "/reports/web3-ai-outlook-2027";
 
   useEffect(() => {
     if (!open) return;
