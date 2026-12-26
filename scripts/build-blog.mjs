@@ -13,6 +13,16 @@ const reviewedDate = "2026-06-06";
 const reviewedLabel = "June 6, 2026";
 const reports = [
   {
+    title: "Web3 & AI Outlook 2027",
+    author: "FluidRWA",
+    description: "Follow the money from repo trades to AI funding rounds and compare the operating records of 26 tokenized funds.",
+    href: "/reports/web3-ai-outlook-2027",
+    label: "FluidRWA report",
+    date: "2026-12-15",
+    dateLabel: "December 2026",
+    cover: "/research/outlook-2027/share.jpg"
+  },
+  {
     title: "100 Questions Answered About Asset Tokenization in 2026 and Beyond",
     author: "FluidRWA",
     description: "A FluidRWA report for issuers, funds and infrastructure teams evaluating tokenization services, vendor categories, legal readiness and market structure.",
