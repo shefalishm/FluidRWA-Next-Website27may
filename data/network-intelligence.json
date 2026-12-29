@@ -1,6 +1,6 @@
 {
-  "version": "2026-12-21.1",
-  "updated": "2026-12-21",
+  "version": "2026-12-29.1",
+  "updated": "2026-12-29",
   "reviewed": "2026-10-19",
   "assets": [
     {
@@ -9,10 +9,10 @@
       "issuer": "Circle",
       "category": "Stablecoins",
       "metric": "Reported circulation",
-      "value": 68000000000,
+      "value": 67900000000,
       "currency": "USD",
-      "asOf": "2026-12-17",
-      "sourceReviewed": "2026-12-21",
+      "asOf": "2026-12-24",
+      "sourceReviewed": "2026-12-29",
       "source": "https://www.circle.com/usdc",
       "sourceLabel": "Circle USDC disclosure",
       "scope": "Rounded issuer-reported circulation, not independently calculated supply or total stablecoin market value.",
@@ -43,14 +43,14 @@
       "issuer": "WisdomTree",
       "category": "Digital funds",
       "metric": "Reported assets under management",
-      "value": 708861060,
+      "value": 708976510,
       "currency": "USD",
-      "asOf": "2026-12-18",
-      "sourceReviewed": "2026-12-21",
+      "asOf": "2026-12-24",
+      "sourceReviewed": "2026-12-29",
       "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
       "sourceLabel": "WisdomTree Onchain fund table, AUM in USD thousands",
       "scope": "Issuer-reported fund AUM, converted from the table's USD-thousands unit. Not token circulation or a network allocation.",
-      "notes": "Issuer fund table reports 708,861.06 in USD thousands as of 18 December 2026. NAV, yield and holdings dates are separate; no chain allocation or net flows inferred.",
+      "notes": "Issuer fund table reports 708,976.51 in USD thousands as of 24 December 2026. NAV, yield and holdings dates are separate; no chain allocation or net flows inferred.",
       "logo": null,
       "freshnessDays": 35
     }

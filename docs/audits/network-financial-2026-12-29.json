@@ -1,0 +1,286 @@
+{
+  "checked": "2026-12-29",
+  "scope": "USD. Circle rounded circulation in billions; WisdomTree fund AUM in USD thousands multiplied by 1000; Superstate headline fund AUM as captured, not token supply. USTB fluctuated within the displayed date; use only as a point observation. No flows, network allocations or reserve totals inferred.",
+  "claims": [
+    {
+      "assetId": "usdc",
+      "metric": "Reported circulation",
+      "currency": "USD",
+      "value": 67900000000,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.circle.com/usdc",
+      "previous": 68000000000,
+      "previousDate": "2026-12-17"
+    },
+    {
+      "assetId": "wtgxx",
+      "metric": "Reported assets under management",
+      "currency": "USD",
+      "value": 708976510,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 708861060,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-wtsyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1058510,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 1058310,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-flttx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1896490,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 1895110,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-wtpix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1601590,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 1593770,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-wttsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1242270,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 1243450,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-wtstx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 907220,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 909480,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-wtlgx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 740640,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 746770,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-tipsx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 916170,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 917100,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-spxux",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 18668060,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 18332740,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-techx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 6582630,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 6502510,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-wtsix",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1296130,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 1294230,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-eqtyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 1303710,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 1278660,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-lngvx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 568830,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 560340,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-modrx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 519170,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 513430,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "wisdomtree-crdyx",
+      "metric": "Reported fund assets under management",
+      "currency": "USD",
+      "value": 555270,
+      "reportedAsOf": "2026-12-24",
+      "checked": "2026-12-29",
+      "source": "https://www.wisdomtree.com/onchain/tokenized-funds",
+      "previous": 539960,
+      "previousDate": "2026-12-18"
+    },
+    {
+      "assetId": "vbdc",
+      "reportedAsOf": "2026-12-27",
+      "value": 9661009,
+      "checked": "2026-12-29",
+      "source": "https://superstate.com/assets/vbdc",
+      "previous": 9832437,
+      "previousDate": "2026-12-03"
+    },
+    {
+      "assetId": "iroxx",
+      "reportedAsOf": "2026-12-27",
+      "value": 2151469,
+      "checked": "2026-12-29",
+      "source": "https://superstate.com/assets/iroxx",
+      "previous": 4885486,
+      "previousDate": "2026-12-17"
+    },
+    {
+      "assetId": "cushy",
+      "reportedAsOf": "2026-12-16",
+      "value": 28583190,
+      "checked": "2026-12-29",
+      "source": "https://superstate.com/assets/cushy",
+      "previous": 27885595,
+      "previousDate": "2026-11-01"
+    },
+    {
+      "assetId": "uscc",
+      "reportedAsOf": "2026-12-27",
+      "value": 54020440,
+      "checked": "2026-12-29",
+      "source": "https://superstate.com/assets/uscc",
+      "previous": 76240386,
+      "previousDate": "2026-12-17"
+    },
+    {
+      "assetId": "aprime",
+      "reportedAsOf": "2026-12-27",
+      "value": 110581717,
+      "checked": "2026-12-29",
+      "source": "https://superstate.com/assets/aprime",
+      "previous": 110438149,
+      "previousDate": "2026-12-17"
+    },
+    {
+      "assetId": "ustb",
+      "reportedAsOf": "2026-12-27",
+      "value": 731781778,
+      "checked": "2026-12-29",
+      "source": "https://superstate.com/assets/ustb",
+      "previous": 761245216,
+      "previousDate": "2026-12-17"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "vbdc",
+      "excerpt": "Assets under management $9,661,009 $9,661,009 $9.7M NAV per share $9.561902 30-Day return - Management fee ⁠ 2 1.25% As of Dec 27, 2026",
+      "captured": "2026-12-29T04:23:41.119Z"
+    },
+    {
+      "id": "iroxx",
+      "excerpt": "Assets under management $2,151,469 $2,151,469 $2.2M NAV per share $1.00 7-Day SEC yield 4.00% 7-Day unsubsidized yield 3.84% Expense Ratio (Gross/Net) ⁠ 1 0.36%/0.20% As of Dec 27, 2026",
+      "captured": "2026-12-29T04:23:41.210Z"
+    },
+    {
+      "id": "cushy",
+      "excerpt": "Assets under management $28,583,190 $28,583,190 $28.6M NAV per share $104.013912 30-Day yield 7.61% Management fee 0.75% As of Dec 16, 2026",
+      "captured": "2026-12-29T04:23:41.284Z"
+    },
+    {
+      "id": "uscc",
+      "excerpt": "Assets under management $54,020,440 $54,020,440 $54M NAV per share $11.808600 30-Day yield ⁠ 1 -0.58% Management fee ⁠ 2 0.75% As of Dec 27, 2026",
+      "captured": "2026-12-29T04:23:41.309Z"
+    },
+    {
+      "id": "aprime",
+      "excerpt": "Assets under management $110,581,717 $110,581,717 $110.6M NAV per share $10.045127 30-Day yield - Management fee ⁠ 2 0.15% As of Dec 27, 2026",
+      "captured": "2026-12-29T04:23:41.547Z"
+    },
+    {
+      "id": "ustb",
+      "excerpt": "Assets under management $731,781,778 $731,781,778 $731.8M NAV per share - 30-Day yield ⁠ 1 3.77% Management fee ⁠ 2 ≤ 0.15% As of Dec 27, 2026",
+      "captured": "2026-12-29T04:23:42.254Z"
+    }
+  ],
+  "retained": {
+    "id": "fobxx",
+    "name": "FOBXX",
+    "issuer": "Franklin Templeton",
+    "category": "Digital funds",
+    "metric": "Reported total net assets",
+    "value": 833550000,
+    "currency": "USD",
+    "asOf": "2026-10-31",
+    "sourceReviewed": "2026-12-07",
+    "source": "https://www.franklintempleton.com/investments/options/money-market-funds/products/29386",
+    "sourceLabel": "Franklin OnChain U.S. Government Money Fund product disclosure",
+    "scope": "Dated fund-level total net assets. Not token circulating market capitalization or a current on-chain balance.",
+    "notes": "Historical publisher snapshot. Not a synchronized comparison with another fund's reporting date. Investment risks and offering documents apply.",
+    "logo": null,
+    "freshnessDays": 35
+  },
+  "reason": "Issuer still displays October 31 total net assets. No other review dates advanced."
+}
