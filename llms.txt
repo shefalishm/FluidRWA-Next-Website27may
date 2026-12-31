@@ -426,6 +426,11 @@ FluidRWA exists because finding a Web3 vendor is not easy. It gives teams a simp
 - AWS Textract vs Azure Document Intelligence vs Google Document AI for Invoices: https://www.fluidrwa.com/blog/aws-textract-vs-azure-document-intelligence-vs-google-document-ai-invoices
 - Stripe vs Adyen vs Checkout.com: Multiple Partial Captures: https://www.fluidrwa.com/blog/stripe-vs-adyen-vs-checkout-com-multiple-partial-captures
 - What Happens to Tokenized Stocks After a Stock Split?: https://www.fluidrwa.com/blog/what-happens-to-tokenized-stocks-after-a-stock-split
+- DocSend vs Digify vs FirmRoom: Investor Data Rooms: https://www.fluidrwa.com/blog/docsend-vs-digify-vs-firmroom-investor-data-rooms
+- ElevenLabs vs Azure Speech vs Google Cloud Text-to-Speech: Pronunciation Controls: https://www.fluidrwa.com/blog/elevenlabs-vs-azure-vs-google-cloud-text-to-speech-pronunciation
+- How Much Rent Do Tokenized Real Estate Investors Actually Receive?: https://www.fluidrwa.com/blog/tokenized-real-estate-rental-income-expenses-reserves
+- USDC Deposit Confirmed but Not Credited: What to Check First: https://www.fluidrwa.com/blog/usdc-deposit-confirmed-not-credited-exchange
+- Wise vs Airwallex vs Revolut Business: Comparing FX Quotes: https://www.fluidrwa.com/blog/wise-vs-airwallex-vs-revolut-business-fx-quotes
 
 ## Core vendor categories
 
