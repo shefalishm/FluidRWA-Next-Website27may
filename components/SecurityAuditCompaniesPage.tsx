@@ -12,6 +12,7 @@ type SecurityVendor = {
   services: string;
   coverage: string;
   website: string;
+  profile?: string;
   tags: string[];
   logo?: string;
 };
@@ -29,6 +30,18 @@ const securityVendors: SecurityVendor[] = [
     website: "https://surestack.tech/",
     logo: "/assets/company-logos/surestack.png",
     tags: ["Vetted", "Risk intelligence", "Threat monitoring", "Tokenization security", "Atlas Intelligence"]
+  },
+  {
+    name: "Verdict Machine",
+    role: "Onchain Risk Monitoring",
+    bestFor: "Treasury, protocol and payments teams with their own rules for who can change a recipient or authorize a payment.",
+    summary: "Verdict Machine maps wallets, permissions and dependencies, then develops controls for the organization. With the API, the customer enforces the decision. A required co-signer can withhold a signature on covered routes.",
+    services: "Risk assessments, tailored policies, alerts and transaction screening",
+    coverage: "Confirm supported networks and signing arrangements",
+    website: "https://verdictmachine.com/",
+    profile: "/fluidrwa/verdict-machine",
+    logo: "/assets/company-logos/verdict-machine.png",
+    tags: ["Onchain monitoring", "Treasury controls", "Payment risk"]
   },
   {
     name: "Trail of Bits",
@@ -182,7 +195,7 @@ export function SecurityAuditCompaniesPage() {
           item: {
             "@type": "Organization",
             name: vendor.name,
-            url: vendor.website,
+            url: vendor.profile ? siteUrl + vendor.profile : vendor.website,
             description: vendor.summary,
             additionalType: vendor.role,
             knowsAbout: vendor.tags
@@ -313,9 +326,13 @@ export function SecurityAuditCompaniesPage() {
                     ))}
                   </div>
                   <div className="security-action-row">
-                    <a className="btn btn-primary light-primary" href={vendor.website} target="_blank" rel="noopener noreferrer">
-                      Visit Website
-                    </a>
+                    {vendor.profile ? (
+                      <Link className="btn btn-primary light-primary" href={vendor.profile}>View company profile</Link>
+                    ) : (
+                      <a className="btn btn-primary light-primary" href={vendor.website} target="_blank" rel="noopener noreferrer">
+                        Visit Website
+                      </a>
+                    )}
                     <Link
                       className="btn btn-soft"
                       href={`/submit-requirement?vendor=${encodeURIComponent(vendor.name)}&category=Security%20Audit%20Companies`}
@@ -365,7 +382,7 @@ export function SecurityAuditCompaniesPage() {
         <strong>How listings, logos and counts work</strong>
         <p>FluidRWA organizes companies for discovery and comparison. Company names and logos are shown for identification only; inclusion does not imply endorsement. The 1,000+ vendor count includes Web3 and AI listings plus vendors tracked across blockchain-project ecosystems, and a company may appear in more than one relevant category. Vetted indicates that a listing has passed our baseline review. Vetted Plus is reserved for companies that complete FluidRWA&apos;s enhanced review process. No company currently holds Vetted Plus status. Buyers should complete their own diligence.</p>
       </aside>
-      <p className="page-last-updated">Last updated: September 14, 2026</p>
+      <p className="page-last-updated">Last updated: December 31, 2026</p>
     </main>
   );
 }

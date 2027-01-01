@@ -1,11 +1,11 @@
 ---
 title: "Blowfish vs Blockaid vs Hypernative: Scam Detection and Web3 Security"
 seoTitle: "Blowfish vs Blockaid vs Hypernative: Web3 Scam Security"
-description: "Compare Blowfish, Blockaid and Hypernative for scam detection, transaction simulation, wallet warnings, policy enforcement and protocol monitoring."
+description: "Compare Blockaid, Blowfish and Hypernative for Web3 security. See where Verdict Machine fits when a treasury needs controls tailored to its own payment rules."
 date: "2026-08-21"
 reviewedDate: "2026-10-02"
 reviewedLabel: "October 2, 2026"
-modifiedDate: "2026-10-25"
+modifiedDate: "2026-12-31"
 category: "Security"
 slug: "blockaid-vs-blowfish-vs-hypernative-web3-security"
 infographicImage: "/assets/infographics/blockaid-vs-blowfish-vs-hypernative-web3-security-comparison.png"
@@ -17,7 +17,7 @@ infographicWidth: "1600"
 infographicHeight: "1050"
 image: "/assets/blog-images/blockaid-vs-blowfish-vs-hypernative-web3-security.svg"
 imageAlt: "Blowfish, Blockaid and Hypernative comparison for scam detection, wallet security and protocol monitoring"
-answer: "Blowfish documents pre-signing simulation and wallet warnings. Blockaid describes application and wallet threat detection. Hypernative describes continuous monitoring and response. Their coverage overlaps, so test the exact chains, detection quality and response controls against your threat model. None replaces secure engineering or an independent smart contract audit."
+answer: "Blockaid focuses on protecting wallets and applications. Blowfish is a reference for pre-signing previews following its acquisition by Phantom. Hypernative combines monitoring with transaction controls. Verdict Machine is another option for teams that need policies built around their own transactions and permissions. These tools do not replace an independent smart contract audit."
 topCtaLabel: "Compare Security Providers"
 topCtaText: "Match wallet, transaction and protocol risks to the right security layer."
 topCtaUrl: "/vendors/security-audit-companies/?source=blog-shortlist&topic=web3-security"
@@ -28,11 +28,11 @@ ctaUrl: "/vendors/security-audit-companies/"
 ctaSecondaryLabel: "Compare Vendors"
 ctaSecondaryUrl: "/tools/vendor-comparison"
 faq1q: "Which is better: Blockaid, Blowfish or Hypernative?"
-faq1a: "There is no general winner. Start with the control you need: wallet signing warnings, broader application screening, or live monitoring and response. The providers overlap, so test each against the same transactions, chains and incident scenarios."
+faq1a: "Test Blockaid for application and wallet screening and Hypernative for continuous monitoring and policy enforcement. Phantom acquired Blowfish, so confirm availability for a new standalone integration. For policies specific to a treasury or protocol, also consider Verdict Machine."
 faq2q: "Do these tools replace a smart contract audit?"
 faq2a: "No. Audits review code before deployment, while these platforms primarily help detect, simulate, block or respond to threats during user and production activity."
 faq3q: "Which provider is best for a wallet?"
-faq3a: "Blowfish and Blockaid are natural wallet candidates. The decision depends on chain coverage, simulation accuracy, warning UX, latency and the types of scams the wallet must detect."
+faq3a: "For a new wallet deployment, first confirm which products accept new integrations. Phantom acquired Blowfish. Test Blockaid and any available alternatives against the same sample transfers, measuring warning clarity, simulation accuracy and latency."
 faq4q: "Which provider is best for protocol and treasury monitoring?"
 faq4a: "Hypernative is one candidate to test for continuous protocol and treasury monitoring with automated response. Buyers should separately test Transaction Guard for pre-signing policy and the monitoring platform for post-deployment detection."
 faq5q: "Can transaction simulation guarantee safety?"
@@ -62,7 +62,7 @@ Blowfish is best understood as a pre-signing transaction-security layer for wall
 
 | Buyer need | Natural starting point |
 |---|---|
-| Explain a transaction before the user signs | Blowfish |
+| Explain a transaction before the user signs | Blockaid or an available pre-signing integration; confirm Blowfish access following the acquisition |
 | Screen dApps, tokens, entities and transactions across an application | Blockaid |
 | Monitor protocol or treasury risk and trigger governed responses | Hypernative |
 | Prove smart-contract correctness before deployment | None of these; commission an independent audit and testing program |
@@ -118,11 +118,21 @@ Hypernative's platform is oriented toward continuous detection and response. Its
 
 **Not sufficient for:** eliminating the need for human incident ownership or safe governance. Automated responses can limit damage, but poorly designed automation can also halt valid activity.
 
+## Where Verdict Machine fits: rules for a particular treasury
+
+A treasury can have two legitimate receiving wallets and still send money to the wrong one. The account approved for one fund may have no authority to collect redemptions for a different fund. Screening both addresses for known threats leaves that question unanswered.
+
+[Verdict Machine](/fluidrwa/verdict-machine) describes an approach that starts with the organization’s wallets, permissions and dependencies. Its team develops risk assessments and tailored transaction policies. A buyer can request an API decision for its own application to enforce, or explore a required co-signer arrangement for supported workflows.
+
+**How to compare it:** Give Verdict Machine and Hypernative the same permitted change, the same exception with an expiry date and the same outdated instruction. Ask who writes the rule, where the decision takes effect and what a reviewer can retrieve after the rule changes. Blockaid’s transaction simulation can help show what a proposed action does. The treasury must also establish whether the affected fund authorized that action.
+
+Read [how Verdict Machine approaches a change of recipient](/blog/verdict-machine-onchain-risk-monitoring) for a worked example. This vendor spotlight is separate from the three-product comparison above. FluidRWA has not benchmarked these controls.
+
 ## Three Buyer Scenarios
 
 ### A consumer wallet
 
-Start with Blowfish and Blockaid. Run the same malicious and legitimate transaction corpus through both, then compare latency, decoded state changes, warning clarity and false-positive rates.
+Begin with the wallet’s existing preview and a candidate such as Blockaid. Phantom announced its acquisition of Blowfish. Confirm whether a standalone Blowfish integration is available for your team. Compare the warnings on the same set of legitimate and malicious transactions.
 
 ### A DeFi protocol
 
@@ -130,7 +140,7 @@ Hypernative is one candidate to pilot when continuous monitoring and response ar
 
 ### An institutional treasury
 
-Evaluate Hypernative Guardian for transaction policies and simulation, then compare its controls with existing custody or MPC approval policies. Avoid creating contradictory policy layers.
+Ask Hypernative to demonstrate Transaction Guard and compare the decision with your custodian’s existing rules. Where you need a check specific to your treasury, test Verdict Machine against the same request. Identify who can withhold approval in each setup.
 
 ## A proof of concept that produces useful evidence
 
@@ -163,15 +173,15 @@ Measure detection rate by threat type, false-positive rate, median and p95 respo
 
 ## Verdict
 
-If users need a clearer view before signing, test Blowfish and Blockaid against the same wallet transactions. If the problem is monitoring a live protocol or controlling treasury transactions, include Hypernative in the shortlist. Blockaid also covers risks beyond transaction previews, and Hypernative offers pre-signing controls, so these are starting points rather than exclusive lanes or a ranking. Give each control an owner and test what happens when it fails.
+For a consumer wallet, evaluate warning quality and confirm access to any legacy Blowfish service. For a live protocol, test Hypernative’s detection and response. When a treasury needs a control built for a particular operating policy, ask Verdict Machine and the incumbent provider to demonstrate that policy side by side. Record which system can intervene before execution.
 
 Need to talk through your security workflow? Email [contact@fluidrwa.com](mailto:contact@fluidrwa.com) with your chains, signing flow and incident-response requirements.
 
 ## Primary Sources
 
 - [Blockaid transaction security](https://blockaid.io/transaction-security)
-- [Blowfish](https://blowfish.xyz/)
-- [Blowfish developer documentation](https://docs.blowfish.xyz/)
+- [Phantom’s acquisition of Blowfish](https://phantom.com/learn/blog/phantom-acquires-blowfish)
+- [Verdict Machine: API and co-signer options](https://verdictmachine.com/faq)
 - [Hypernative Transaction Guard](https://www.hypernative.io/product/transaction-guard)
 - [Hypernative platform](https://www.hypernative.io/products/hypernative-platform)
 - [Hypernative security for financial institutions](https://www.hypernative.io/industry/financial-institutions)

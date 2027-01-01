@@ -5,6 +5,12 @@
     "domain": "onino.io",
     "source": "official"
   },
+  "verdict-machine": {
+    "name": "Verdict Machine",
+    "logo": "/assets/company-logos/verdict-machine.png",
+    "domain": "verdictmachine.com",
+    "source": "official"
+  },
   "tokenizer-estate": {
     "name": "Tokenizer.Estate",
     "logo": "/assets/vendor-logos/tokenizer-estate.png",

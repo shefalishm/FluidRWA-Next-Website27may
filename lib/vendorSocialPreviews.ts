@@ -1,6 +1,12 @@
 import categories from '@/data/vendor-social-previews.json';
 
 export function vendorSocialPreview(canonicalPath: string) {
+  if (canonicalPath.replace(/\/$/, '') === '/fluidrwa/verdict-machine') {
+    return {
+      image: '/assets/social/verdict-machine-glass-v1.jpg',
+      alt: 'Verdict Machine: Onchain Risk Monitoring | FluidRWA Company Profile'
+    };
+  }
   if (canonicalPath.replace(/\/$/, '') === '/fluidrwa/onino') {
     return {
       image: '/assets/social/onino-glass-v1.jpg',
