@@ -1390,7 +1390,7 @@ if (vendorSearch) {
   let activeFilter = "all";
 
   const updateVendorDirectory = () => {
-    const query = vendorSearch.value.trim().toLowerCase();
+    const query = vendorSearch.value.trim().toLowerCase().replace(/\bverdict?[\s-]*machine\b/g, "verdict machine");
     let visibleCount = 0;
 
     vendorCards.forEach((card) => {
